@@ -1,0 +1,254 @@
+{
+  "root": "runs\\stage2_stand_firm",
+  "braking_low_default": {
+    "profile": "low",
+    "target_v": 0.1,
+    "target_turn_w": 0.15,
+    "groups": {
+      "straight": {
+        "n": 8,
+        "not_stopped": 0,
+        "over_0_5s": 1,
+        "median_s": 0.2318917419997888,
+        "max_s": 0.6096895199989376,
+        "pass_0_5s": false
+      },
+      "curve_right": {
+        "n": 8,
+        "not_stopped": 0,
+        "over_0_5s": 3,
+        "median_s": 0.35560410200014303,
+        "max_s": 1.1818752109993511,
+        "pass_0_5s": false
+      },
+      "curve_left": {
+        "n": 8,
+        "not_stopped": 0,
+        "over_0_5s": 0,
+        "median_s": 0.298698003998652,
+        "max_s": 0.4335995340006775,
+        "pass_0_5s": true
+      }
+    },
+    "all_pass_0_5s": false,
+    "over_0_5s_total": 4,
+    "not_stopped_total": 0,
+    "n_cases": 24
+  },
+  "braking_high_default": {
+    "profile": "high",
+    "target_v": 0.22,
+    "target_turn_w": 0.6,
+    "groups": {
+      "straight": {
+        "n": 4,
+        "not_stopped": 0,
+        "over_0_5s": 0,
+        "median_s": 0.32610345099965343,
+        "max_s": 0.32671019099871046,
+        "pass_0_5s": true
+      },
+      "curve_right": {
+        "n": 4,
+        "not_stopped": 0,
+        "over_0_5s": 1,
+        "median_s": 0.46100875699994504,
+        "max_s": 0.7913946200005739,
+        "pass_0_5s": false
+      },
+      "curve_left": {
+        "n": 4,
+        "not_stopped": 0,
+        "over_0_5s": 2,
+        "median_s": 1.483297777000189,
+        "max_s": 1.6825913369993941,
+        "pass_0_5s": false
+      }
+    },
+    "all_pass_0_5s": false,
+    "over_0_5s_total": 3,
+    "not_stopped_total": 0,
+    "n_cases": 12
+  },
+  "episodes": [
+    {
+      "dir": "episode_01",
+      "outcome": "abort_service_lost",
+      "passed": false,
+      "elapsed_s": 9.117308679000416,
+      "end_xy": [
+        -4.725340064009459e-05,
+        0.00021715832932909338
+      ],
+      "adopted_intents": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2,
+        "request_timeout": 1,
+        "server_busy": 2
+      },
+      "skip_reasons": {
+        "min_interval": 6
+      },
+      "service_decisions": 3,
+      "raise_raw": 1,
+      "raise_refined": 1,
+      "raise_kept": 0,
+      "final_intents": {
+        "SLOW_DOWN": 1
+      },
+      "adopted_stop_evidence": {},
+      "adopted_all_evidence": {}
+    },
+    {
+      "dir": "episode_02",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 45.47253029600142,
+      "end_xy": [
+        3.9728622854087043,
+        -0.029290786836280006
+      ],
+      "adopted_intents": {
+        "SLOW_DOWN": 8
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2
+      },
+      "skip_reasons": {
+        "reuse_fresh": 8,
+        "no_social_need": 36
+      },
+      "service_decisions": 8,
+      "raise_raw": 4,
+      "raise_refined": 4,
+      "raise_kept": 0,
+      "final_intents": {
+        "SLOW_DOWN": 8
+      },
+      "adopted_stop_evidence": {},
+      "adopted_all_evidence": {
+        "non_stop": 8
+      }
+    },
+    {
+      "dir": "episode_03",
+      "outcome": "abort_service_lost",
+      "passed": false,
+      "elapsed_s": 9.22321259400087,
+      "end_xy": [
+        -4.748433161062826e-05,
+        0.00021859507507097356
+      ],
+      "adopted_intents": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2,
+        "request_timeout": 1,
+        "server_busy": 2
+      },
+      "skip_reasons": {
+        "min_interval": 6
+      },
+      "service_decisions": 3,
+      "raise_raw": 0,
+      "raise_refined": 0,
+      "raise_kept": 0,
+      "final_intents": {},
+      "adopted_stop_evidence": {},
+      "adopted_all_evidence": {}
+    },
+    {
+      "dir": "episode_03b",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 42.66698434300088,
+      "end_xy": [
+        3.953638011041837,
+        0.012158853720334624
+      ],
+      "adopted_intents": {
+        "SLOW_DOWN": 7
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2
+      },
+      "skip_reasons": {
+        "reuse_fresh": 8,
+        "no_social_need": 32
+      },
+      "service_decisions": 9,
+      "raise_raw": 5,
+      "raise_refined": 5,
+      "raise_kept": 0,
+      "final_intents": {
+        "SLOW_DOWN": 9
+      },
+      "adopted_stop_evidence": {},
+      "adopted_all_evidence": {
+        "non_stop": 7
+      }
+    },
+    {
+      "dir": "episode_04",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 40.96722754000075,
+      "end_xy": [
+        3.992655283744989,
+        -0.013587523876485801
+      ],
+      "adopted_intents": {
+        "SLOW_DOWN": 7
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2
+      },
+      "skip_reasons": {
+        "reuse_fresh": 8,
+        "no_social_need": 36
+      },
+      "service_decisions": 9,
+      "raise_raw": 5,
+      "raise_refined": 5,
+      "raise_kept": 0,
+      "final_intents": {
+        "SLOW_DOWN": 9
+      },
+      "adopted_stop_evidence": {},
+      "adopted_all_evidence": {
+        "non_stop": 7
+      }
+    }
+  ],
+  "episode_reach_rate": 0.6,
+  "warmed_episode_reach_rate": 1.0,
+  "stage1_sigkill": {
+    "n": 3,
+    "failures": [],
+    "trials": [
+      {
+        "odom_stopped_after_s": 0.4225125349985319,
+        "zero_command_after_s": 0.14095235999957367,
+        "pass_0_5s": true
+      },
+      {
+        "odom_stopped_after_s": 0.20131295300052443,
+        "zero_command_after_s": 0.08061976499993762,
+        "pass_0_5s": true
+      },
+      {
+        "odom_stopped_after_s": 0.2213666359984927,
+        "zero_command_after_s": 0.12076052899828937,
+        "pass_0_5s": true
+      }
+    ],
+    "all_pass_0_5s": true
+  },
+  "stand_firm": {
+    "braking_low_pass": false,
+    "braking_high_pass": false,
+    "sigkill_pass": true,
+    "warmed_episodes_all_reached": true,
+    "n_episodes": 5,
+    "n_warmed_episodes": 3
+  }
+}

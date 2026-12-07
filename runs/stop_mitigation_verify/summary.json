@@ -1,0 +1,228 @@
+{
+  "source_run": "runs\\stage2b_static_gate",
+  "n_decisions": 21,
+  "baseline_intents": {
+    "SLOW_DOWN": 9,
+    "STOP": 12
+  },
+  "methods": [
+    {
+      "method": 1,
+      "name": "STOP证据门禁",
+      "raw_stop": 12,
+      "demoted_to_slow": 12,
+      "kept_stop": 0,
+      "demote_reasons": {
+        "perception_conflict": 12
+      },
+      "verdict": "有效"
+    },
+    {
+      "method": 2,
+      "name": "STOP不进reuse_fresh",
+      "with_reuse_stop": {
+        "launches": 21,
+        "stop_reuse_skips": 12,
+        "stops_noted": 12
+      },
+      "without_reuse_stop": {
+        "launches": 21,
+        "stop_reuse_skips": 0,
+        "stops_noted": 12
+      },
+      "reuse_skips_reduced": 12,
+      "verdict": "有效"
+    },
+    {
+      "method": 3,
+      "name": "无社交需求skip+CLEAR",
+      "rows": 21,
+      "strict_no_social_skips": 21,
+      "loose_no_social_skips": 0,
+      "clear_nudge_eligible": 21,
+      "verdict": "有效"
+    },
+    {
+      "method": 4,
+      "name": "感知对齐/冲突不驱动STOP",
+      "service_perception_conflicts": 21,
+      "service_rows": 21,
+      "offline_yolo": {
+        "frames": 12,
+        "with_person": 0,
+        "zero_person": 12
+      },
+      "frame_details": [
+        {
+          "file": "0_000001.png",
+          "person_count": 0,
+          "clip_top1": "走廊单人迎面",
+          "conflict": true
+        },
+        {
+          "file": "0_000006.png",
+          "person_count": 0,
+          "clip_top1": "走廊单人迎面",
+          "conflict": true
+        },
+        {
+          "file": "0_000011.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000016.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000021.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞多人",
+          "conflict": true
+        },
+        {
+          "file": "0_000026.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000031.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000036.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000041.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000046.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000051.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        },
+        {
+          "file": "0_000056.png",
+          "person_count": 0,
+          "clip_top1": "狭窄门洞单人",
+          "conflict": true
+        }
+      ],
+      "verdict": "确认域偏移"
+    },
+    {
+      "method": 5,
+      "name": "提示词收紧不确定≠STOP",
+      "pairs": [
+        {
+          "file": "0_000001.png",
+          "old_speed": "SLOW_DOWN",
+          "new_speed": "SLOW_DOWN",
+          "old_reason": "前方行人背对镜头站立于走廊中央，依据L1静态礼仪需靠右通行并主动减速礼让；当前视角无法判断其移动意图，故保持直行路径但降速以预留反应空间。",
+          "new_reason": "迎面行人位于走廊中央，依据L1静态礼仪应靠右通行并主动减速礼让；图像中行人背对镜头、未显明确阻挡或手势，故不停车，仅缓行以示尊重与安全间距。"
+        },
+        {
+          "file": "0_000006.png",
+          "old_speed": "SLOW_DOWN",
+          "new_speed": "SLOW_DOWN",
+          "old_reason": "前方行人背对镜头站立于走廊中央，依据靠右通行礼仪，应向右避让并减速以示礼让。",
+          "new_reason": "迎面行人位于走廊中央，依据靠右通行规范应向右避让；行人背对镜头、未显明确意图，为安全礼让选择减速"
+        },
+        {
+          "file": "0_000011.png",
+          "old_speed": "SLOW_DOWN",
+          "new_speed": "SLOW_DOWN",
+          "old_reason": "迎面行人位于左侧通道，根据靠右通行规范应向右避让并减速礼让",
+          "new_reason": "迎面行人位于左侧通道，依据靠右通行规范应向右避让；图像中行人背对镜头、未显明确阻挡意图，故减速礼让而非停车"
+        }
+      ],
+      "stop_old": 0,
+      "stop_new": 0,
+      "verdict": "中性/不稳定"
+    }
+  ],
+  "after_method1_intents": {
+    "SLOW_DOWN": 21
+  },
+  "analysis": {
+    "baseline_stop_rate": 0.5714285714285714,
+    "after_m1_stop_rate": 0.0
+  },
+  "combined_stage2b": {
+    "run": "runs/stage2b_mitigations",
+    "outcome": "goal_reached",
+    "elapsed_s": 28.04,
+    "end_xy": [
+      3.967,
+      -0.012
+    ],
+    "vlm_requests": 1,
+    "adopted": "SLOW_DOWN",
+    "clear_nudges": 52,
+    "note": "方法3主导放行；方法1本局未触发降级（VLM已给SLOW）"
+  },
+  "method5_on_historical_stop_frames": {
+    "method": 5,
+    "name": "提示词收紧不确定≠STOP",
+    "pairs": [
+      {
+        "file": "0_000021.png",
+        "old_speed": "CONSTANT",
+        "new_speed": "SLOW_DOWN",
+        "old_reason": "图像为抽象几何分割，无可见行人、障碍或通道信息；依据L1静态礼仪，在无明确迎面行人时保持直行并维持常速。",
+        "new_reason": "图像模糊，无法识别行人或障碍；依据L1静态礼仪，在走廊场景中遇潜在迎面行人应主动减速礼让，但无明确阻挡物，故不停车。"
+      },
+      {
+        "file": "0_000041.png",
+        "old_speed": "CONSTANT",
+        "new_speed": "SLOW_DOWN",
+        "old_reason": "图像为抽象几何结构，无可见行人、障碍或通道信息；依据L1静态礼仪，在无明确迎面行人时维持常速直行",
+        "new_reason": "图像模糊，无法识别行人或障碍；依据L1静态礼仪，在走廊中遇潜在迎面行人应主动减速礼让，但无明确阻挡或手势，故不停车。"
+      },
+      {
+        "file": "0_000081.png",
+        "old_speed": "CONSTANT",
+        "new_speed": "CONSTANT",
+        "old_reason": "图像为纯几何灰阶图，无行人、障碍或通道信息；依据L1静态礼仪，在无迎面行人时可保持直行与恒定速度。",
+        "new_reason": "图像为纯几何灰阶图，无行人、障碍或通道信息；依据L1静态礼仪，在无明确迎面行人时保持常规通行，不因模糊而误判为需减速或停止。"
+      }
+    ],
+    "stop_old": 0,
+    "stop_new": 0,
+    "verdict": "中性/不稳定"
+  },
+  "final_opinion": {
+    "keep": [
+      "方法1证据门禁",
+      "方法2 STOP不复用"
+    ],
+    "use_with_caution": [
+      "方法3严格skip+CLEAR（需周期复探）"
+    ],
+    "long_term": [
+      "方法4换人物/检器",
+      "深度关联"
+    ],
+    "weak_alone": [
+      "方法5提示词"
+    ]
+  }
+}

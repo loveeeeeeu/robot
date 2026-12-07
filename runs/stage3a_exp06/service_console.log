@@ -1,0 +1,440 @@
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 1181.50it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[adapters] 已加载真实向量模型: bge:BAAI/bge-small-zh-v1.5 (dim=512)
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+cognition service listening at 127.0.0.1:18773 (real, warm=False, writable=True)
+cognition warmup starting: runs\stage2_mesh_yolo\rgb.png
+21:12:42.564 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:12:42 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:12:42.614 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:12:42 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:12:46.630 openai._base_client Encountered a timeout exception: ConnectTimeout
+[2026-12-07 21:12:46 - openai._base_client:1194 - DEBUG] Encountered a timeout exception: ConnectTimeout
+21:12:46.630 openai._base_client 2 retries left
+[2026-12-07 21:12:46 - openai._base_client:1274 - DEBUG] 2 retries left
+21:12:46.631 openai._base_client Retrying request in 0.491447 seconds (retry 1 of 2)
+[2026-12-07 21:12:46 - openai._base_client:1277 - INFO] Retrying request in 0.491447 seconds (retry 1 of 2)
+21:12:47.123 openai._base_client Building HTTP request: method=POST retries_taken=1
+[2026-12-07 21:12:47 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=1
+21:12:47.123 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:12:47 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:12:50.301 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:12:50 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:12:50.302 openai._base_client request_id: d78fb1fc-f395-98fa-bf3d-7211d007b048
+[2026-12-07 21:12:50 - openai._base_client:1230 - DEBUG] request_id: d78fb1fc-f395-98fa-bf3d-7211d007b048
+cognition warmup done: {"ok": true, "elapsed_s": 8.35, "intent": "SLOW_DOWN", "a2_ms": 7902.36880001612, "source": "qwen_vl"}
+cognition service ready at 127.0.0.1:18773 (real)
+21:12:57.020 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:12:57 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:12:57.020 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:12:57 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:00.021 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:00 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:00.022 openai._base_client request_id: a0868515-7d7b-9c30-a8ee-506998d7248d
+[2026-12-07 21:13:00 - openai._base_client:1230 - DEBUG] request_id: a0868515-7d7b-9c30-a8ee-506998d7248d
+21:13:02.333 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:02 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:02.334 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:02 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:04.331 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:04 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:04.331 openai._base_client request_id: 4e1e7d24-de95-951a-a6bb-6e51491b9edb
+[2026-12-07 21:13:04 - openai._base_client:1230 - DEBUG] request_id: 4e1e7d24-de95-951a-a6bb-6e51491b9edb
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:09.106 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:09 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:09.107 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:09 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:12.495 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:12 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:12.495 openai._base_client request_id: 7df18ab9-33f4-91a2-b4df-06d31eba18d6
+[2026-12-07 21:13:12 - openai._base_client:1230 - DEBUG] request_id: 7df18ab9-33f4-91a2-b4df-06d31eba18d6
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:15.278 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:15 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:15.279 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:15 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:17.362 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:17 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:17.362 openai._base_client request_id: 60e0aabd-41f9-9e75-81f4-e42cd9ba2fe7
+[2026-12-07 21:13:17 - openai._base_client:1230 - DEBUG] request_id: 60e0aabd-41f9-9e75-81f4-e42cd9ba2fe7
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:21.644 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:21 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:21.644 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:21 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:24.140 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:24 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:24.141 openai._base_client request_id: a3259fe8-8d6b-93e0-a514-b8ce670596f1
+[2026-12-07 21:13:24 - openai._base_client:1230 - DEBUG] request_id: a3259fe8-8d6b-93e0-a514-b8ce670596f1
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:27.924 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:27 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:27.924 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:27 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:29.886 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:29 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:29.886 openai._base_client request_id: e79518bc-d5d8-9bca-b365-b15fcbeb932f
+[2026-12-07 21:13:29 - openai._base_client:1230 - DEBUG] request_id: e79518bc-d5d8-9bca-b365-b15fcbeb932f
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:34.165 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:34 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:34.166 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:34 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:36.609 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:36 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:36.609 openai._base_client request_id: 6a7ef3ab-e593-9b27-9690-73a54d656590
+[2026-12-07 21:13:36 - openai._base_client:1230 - DEBUG] request_id: 6a7ef3ab-e593-9b27-9690-73a54d656590
+21:13:49.649 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:49 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:49.649 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:49 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:51.836 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:51 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:51.836 openai._base_client request_id: 98c26033-f400-9547-ba2e-ce9e4d4497bb
+[2026-12-07 21:13:51 - openai._base_client:1230 - DEBUG] request_id: 98c26033-f400-9547-ba2e-ce9e4d4497bb
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+21:13:54.116 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:54 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:54.117 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:54 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:55.861 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:55 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:55.861 openai._base_client request_id: 4a1244ac-2cb8-9607-8c7a-dccfc3de464f
+[2026-12-07 21:13:55 - openai._base_client:1230 - DEBUG] request_id: 4a1244ac-2cb8-9607-8c7a-dccfc3de464f
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:13:56.140 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:13:56 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:13:56.141 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:13:56 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:13:58.706 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:13:58 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:13:58.706 openai._base_client request_id: 2e5f72d2-a41c-9d06-8fd0-4c3312a59a7d
+[2026-12-07 21:13:58 - openai._base_client:1230 - DEBUG] request_id: 2e5f72d2-a41c-9d06-8fd0-4c3312a59a7d
+  [A4 后台进化] 不确定场景不回填语义缓存。
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:02.467 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:02 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:02.468 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:02 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:04.188 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:04 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:04.188 openai._base_client request_id: 9e514504-350c-9a9a-8eef-d1c285ce3b81
+[2026-12-07 21:14:04 - openai._base_client:1230 - DEBUG] request_id: 9e514504-350c-9a9a-8eef-d1c285ce3b81
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:08.955 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:08 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:08.956 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:08 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:11.452 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:11 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:11.452 openai._base_client request_id: 51cb058b-0235-9e44-b8ed-2fb21d7839e3
+[2026-12-07 21:14:11 - openai._base_client:1230 - DEBUG] request_id: 51cb058b-0235-9e44-b8ed-2fb21d7839e3
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:15.204 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:15 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:15.204 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:15 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:17.849 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:17 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:17.849 openai._base_client request_id: 5c4bcb42-4c25-985c-aad9-8987c360fac5
+[2026-12-07 21:14:17 - openai._base_client:1230 - DEBUG] request_id: 5c4bcb42-4c25-985c-aad9-8987c360fac5
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:21.625 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:21 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:21.626 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:21 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:23.536 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:23 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:23.536 openai._base_client request_id: 7062109e-440c-9b64-8677-2f6895d979f7
+[2026-12-07 21:14:23 - openai._base_client:1230 - DEBUG] request_id: 7062109e-440c-9b64-8677-2f6895d979f7
+21:14:31.385 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:31 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:31.385 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:31 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:33.476 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:33 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:33.476 openai._base_client request_id: 3ea7df1c-ad04-912d-9244-28e6378ed061
+[2026-12-07 21:14:33 - openai._base_client:1230 - DEBUG] request_id: 3ea7df1c-ad04-912d-9244-28e6378ed061
+21:14:35.628 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:35 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:35.629 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:35 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:38.754 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:38 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:38.754 openai._base_client request_id: 52c07191-cac3-9a68-94f4-9af700e1e4cc
+[2026-12-07 21:14:38 - openai._base_client:1230 - DEBUG] request_id: 52c07191-cac3-9a68-94f4-9af700e1e4cc
+  [A4 后台进化] 不确定场景不回填语义缓存。
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:43.402 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:43 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:43.402 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:43 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:46.048 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:46 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:46.049 openai._base_client request_id: 387e20f7-b901-9644-af5b-3f42458c7ca5
+[2026-12-07 21:14:46 - openai._base_client:1230 - DEBUG] request_id: 387e20f7-b901-9644-af5b-3f42458c7ca5
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:49.717 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:49 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:49.717 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:49 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:52.644 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:52 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:52.645 openai._base_client request_id: aab3537c-b1d9-91cb-be25-8785c3dce632
+[2026-12-07 21:14:52 - openai._base_client:1230 - DEBUG] request_id: aab3537c-b1d9-91cb-be25-8785c3dce632
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:14:55.800 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:14:55 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:14:55.800 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:14:55 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:14:58.392 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:14:58 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:14:58.392 openai._base_client request_id: 4639ed57-da16-995b-86ee-6f92b9eaf43b
+[2026-12-07 21:14:58 - openai._base_client:1230 - DEBUG] request_id: 4639ed57-da16-995b-86ee-6f92b9eaf43b
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:02.037 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:02 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:02.037 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:02 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:04.070 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:04 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:04.071 openai._base_client request_id: 3b4d46b5-a00c-9c7d-9d6c-59516ecb1aea
+[2026-12-07 21:15:04 - openai._base_client:1230 - DEBUG] request_id: 3b4d46b5-a00c-9c7d-9d6c-59516ecb1aea
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:08.204 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:08 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:08.204 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:08 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:09.932 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:09 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:09.932 openai._base_client request_id: d76f2e54-40b9-96a4-b3db-9493f9cfefd2
+[2026-12-07 21:15:09 - openai._base_client:1230 - DEBUG] request_id: d76f2e54-40b9-96a4-b3db-9493f9cfefd2
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:14.592 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:14 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:14.592 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:14 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:16.442 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:16 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:16.442 openai._base_client request_id: 0cd0d78d-3b3b-9e8d-8653-d8fecc129197
+[2026-12-07 21:15:16 - openai._base_client:1230 - DEBUG] request_id: 0cd0d78d-3b3b-9e8d-8653-d8fecc129197
+21:15:24.868 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:24 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:24.869 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:24 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:26.905 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:26 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:26.905 openai._base_client request_id: 9e11562f-6e13-9936-b038-a452d22cfdeb
+[2026-12-07 21:15:26 - openai._base_client:1230 - DEBUG] request_id: 9e11562f-6e13-9936-b038-a452d22cfdeb
+21:15:29.240 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:29 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:29.241 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:29 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:30.824 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:30 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:30.824 openai._base_client request_id: 0320800b-cb3c-9e7c-a20d-2e5d3c9f0ace
+[2026-12-07 21:15:30 - openai._base_client:1230 - DEBUG] request_id: 0320800b-cb3c-9e7c-a20d-2e5d3c9f0ace
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:31.598 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:31 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:31.599 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:31 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:34.275 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:34 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:34.275 openai._base_client request_id: edc1a526-8526-93d4-a916-ff7455faef50
+[2026-12-07 21:15:34 - openai._base_client:1230 - DEBUG] request_id: edc1a526-8526-93d4-a916-ff7455faef50
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:36.583 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:36 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:36.584 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:36 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:40.248 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:40 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:40.248 openai._base_client request_id: 5be23468-bc79-941b-83f7-9099558a71cb
+[2026-12-07 21:15:40 - openai._base_client:1230 - DEBUG] request_id: 5be23468-bc79-941b-83f7-9099558a71cb
+  [A4 后台进化] 不确定场景不回填语义缓存。
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:43.017 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:43 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:43.017 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:43 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:46.287 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:46 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:46.287 openai._base_client request_id: ce886824-136f-9e05-9c6a-4c2fde07f74c
+[2026-12-07 21:15:46 - openai._base_client:1230 - DEBUG] request_id: ce886824-136f-9e05-9c6a-4c2fde07f74c
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:49.052 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:49 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:49.053 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:49 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:51.165 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:51 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:51.165 openai._base_client request_id: cc480087-6274-9cb0-9ade-3cc736864660
+[2026-12-07 21:15:51 - openai._base_client:1230 - DEBUG] request_id: cc480087-6274-9cb0-9ade-3cc736864660
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:15:55.450 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:15:55 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:15:55.451 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:15:55 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:15:57.339 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:15:57 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:15:57.339 openai._base_client request_id: e1169f48-08a0-9017-b3b9-0326dfb1650b
+[2026-12-07 21:15:57 - openai._base_client:1230 - DEBUG] request_id: e1169f48-08a0-9017-b3b9-0326dfb1650b
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:16:07.623 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:07 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:07.623 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:07 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:10.037 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:10 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:10.037 openai._base_client request_id: 729699f2-ad5b-9e53-8b91-dad20cd27d5a
+[2026-12-07 21:16:10 - openai._base_client:1230 - DEBUG] request_id: 729699f2-ad5b-9e53-8b91-dad20cd27d5a
+21:16:15.718 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:15 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:15.719 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:15 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:19.556 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:19 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:19.556 openai._base_client request_id: 97a16a17-21f5-987b-a1ed-ba5a0c01cd24
+[2026-12-07 21:16:19 - openai._base_client:1230 - DEBUG] request_id: 97a16a17-21f5-987b-a1ed-ba5a0c01cd24
+21:16:21.788 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:21 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:21.789 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:21 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:23.652 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:23 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:23.652 openai._base_client request_id: 0edad674-4805-9f5f-89e0-1787acb509bd
+[2026-12-07 21:16:23 - openai._base_client:1230 - DEBUG] request_id: 0edad674-4805-9f5f-89e0-1787acb509bd
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:23.662 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:23 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:23.662 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:23 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:25.073 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:25 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:25.073 openai._base_client request_id: 04b8c71d-f829-954b-86eb-55333ab3d9e1
+[2026-12-07 21:16:25 - openai._base_client:1230 - DEBUG] request_id: 04b8c71d-f829-954b-86eb-55333ab3d9e1
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:16:25.901 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:25 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:25.903 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:25 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:27.988 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:27 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:27.988 openai._base_client request_id: 91f5e1df-c2e1-979c-a345-9af1a988b624
+[2026-12-07 21:16:27 - openai._base_client:1230 - DEBUG] request_id: 91f5e1df-c2e1-979c-a345-9af1a988b624
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:28.004 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:28 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:28.009 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:28 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:29.446 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:29 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:29.447 openai._base_client request_id: 15a0d2f3-fe7e-9b8c-87e9-57ab6b811036
+[2026-12-07 21:16:29 - openai._base_client:1230 - DEBUG] request_id: 15a0d2f3-fe7e-9b8c-87e9-57ab6b811036
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:16:30.157 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:30 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:30.158 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:30 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:33.155 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:33 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:33.156 openai._base_client request_id: cfe95083-a81f-98fa-8004-823883625165
+[2026-12-07 21:16:33 - openai._base_client:1230 - DEBUG] request_id: cfe95083-a81f-98fa-8004-823883625165
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:33.164 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:33 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:33.164 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:33 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:34.665 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:34 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:34.665 openai._base_client request_id: 33b0508a-73bf-9afd-a422-e7bdebd26028
+[2026-12-07 21:16:34 - openai._base_client:1230 - DEBUG] request_id: 33b0508a-73bf-9afd-a422-e7bdebd26028
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:16:35.288 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:35 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:35.288 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:35 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:40.113 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:40 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:40.113 openai._base_client request_id: a57d323f-a06e-9799-9fea-6a80aad3645b
+[2026-12-07 21:16:40 - openai._base_client:1230 - DEBUG] request_id: a57d323f-a06e-9799-9fea-6a80aad3645b
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:40.124 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:40 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:40.124 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:40 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:41.520 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:41 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:41.521 openai._base_client request_id: f6d0b95b-9a02-940b-acc1-e5ac0999dd29
+[2026-12-07 21:16:41 - openai._base_client:1230 - DEBUG] request_id: f6d0b95b-9a02-940b-acc1-e5ac0999dd29
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:16:41.865 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:41 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:41.866 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:41 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:43.844 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:43 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:43.845 openai._base_client request_id: cd010b7c-eb67-9652-bca3-53a8f6e456c9
+[2026-12-07 21:16:43 - openai._base_client:1230 - DEBUG] request_id: cd010b7c-eb67-9652-bca3-53a8f6e456c9
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:43.859 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:43 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:43.860 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:43 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:45.243 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:45 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:45.243 openai._base_client request_id: 5add03a3-3704-9625-b034-b7e541bd152b
+[2026-12-07 21:16:45 - openai._base_client:1230 - DEBUG] request_id: 5add03a3-3704-9625-b034-b7e541bd152b
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:45.862 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:45 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:45.863 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:45 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:47.579 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:47 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:47.579 openai._base_client request_id: 34d42baf-6a85-9aaf-b795-54e667fba2f6
+[2026-12-07 21:16:47 - openai._base_client:1230 - DEBUG] request_id: 34d42baf-6a85-9aaf-b795-54e667fba2f6
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:16:48.097 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:48 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:48.098 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:48 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:49.877 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:49 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:49.878 openai._base_client request_id: 7257c442-798e-9385-b590-e94c5afe4291
+[2026-12-07 21:16:49 - openai._base_client:1230 - DEBUG] request_id: 7257c442-798e-9385-b590-e94c5afe4291
+  [A4 后台进化] 不确定场景不回填语义缓存。
+21:16:54.154 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:54 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:54.155 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:54 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:16:56.127 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:16:56 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:16:56.128 openai._base_client request_id: 36d33c33-d1e3-9952-bed6-fab6440ae750
+[2026-12-07 21:16:56 - openai._base_client:1230 - DEBUG] request_id: 36d33c33-d1e3-9952-bed6-fab6440ae750
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+21:16:58.142 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:16:58 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:16:58.143 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:16:58 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:17:00.375 openai._base_client Building HTTP request: method=POST retries_taken=0
+[2026-12-07 21:17:00 - openai._base_client:606 - DEBUG] Building HTTP request: method=POST retries_taken=0
+21:17:00.375 openai._base_client Sending HTTP Request: POST
+[2026-12-07 21:17:00 - openai._base_client:1184 - DEBUG] Sending HTTP Request: POST
+21:17:00.452 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:17:00 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:17:00.452 openai._base_client request_id: dec232f0-0ef1-9b80-a43e-df156afa756a
+[2026-12-07 21:17:00 - openai._base_client:1230 - DEBUG] request_id: dec232f0-0ef1-9b80-a43e-df156afa756a
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+21:17:03.273 openai._base_client HTTP Response: POST 200
+[2026-12-07 21:17:03 - openai._base_client:1225 - DEBUG] HTTP Response: POST 200
+21:17:03.273 openai._base_client request_id: c7996707-7cd3-9d2f-a91e-b25f2cefc8f7
+[2026-12-07 21:17:03 - openai._base_client:1230 - DEBUG] request_id: c7996707-7cd3-9d2f-a91e-b25f2cefc8f7

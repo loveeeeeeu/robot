@@ -1,0 +1,12 @@
+# 本地密钥与运行产物（勿提交）
+.env
+set_env.ps1
+memory_store.json
+decision_metrics.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pt
+*.bin
+.cache/

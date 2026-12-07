@@ -1,0 +1,3 @@
+policy,frames,warmup_calls,calls,skips,accepted,discarded_over_gate,acceptance_rate,first_accepted_at_s,preemptive_slow_ticks,usable_frame_hits,usable_ratio_approx
+naive,12,0,12,0,4,8,0.3333,3.138,12,4,0.3333
+combo,12,1,1,11,0,1,0.0,,12,0,0.0

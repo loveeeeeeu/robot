@@ -1,0 +1,9 @@
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+[0m[INFO] [1796617602.708271986]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1796617602.709282822]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[33m[WARN] [1796617605.470606693, 0.601000000]: global_costmap: Parameter "plugins" not provided, loading pre-Hydro parameters[0m
+[33m[WARN] [1796617605.826062435, 0.955000000]: local_costmap: Parameter "plugins" not provided, loading pre-Hydro parameters[0m

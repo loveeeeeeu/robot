@@ -1,0 +1,47 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "outcome": "timeout",
+  "elapsed_s": 90.54759255599856,
+  "end_xy": [
+    0.3050926462928852,
+    -0.062229148726372085
+  ],
+  "client_event_counts": {
+    "drop": 2,
+    "policy_config": 1,
+    "control": 1836,
+    "request": 38,
+    "adopted": 37,
+    "exec_window_open": 37,
+    "preemptive_slow": 5,
+    "skip_request": 27,
+    "exec_window_close": 36,
+    "feedback_ack": 36
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 2
+  },
+  "adopted_intents": {
+    "SLOW_DOWN": 1,
+    "STOP": 36
+  },
+  "skip_reasons": {
+    "reuse_fresh": 4,
+    "min_interval": 23
+  },
+  "preemptive_slow_count": 5,
+  "adopted_static_context": 37,
+  "adopted_mono_limits": {
+    "7.0": 37
+  },
+  "states": {
+    "clock_stalled": 11,
+    "scan_stale": 5,
+    "nav_stale": 14,
+    "HOLD_STOP": 131,
+    "SLOW_DOWN": 75,
+    "STOP": 1601
+  },
+  "passed": false
+}

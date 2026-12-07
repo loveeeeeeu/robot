@@ -1,0 +1,211 @@
+{
+  "root": "runs\\stage3a_exp05",
+  "health": {
+    "status": "ready",
+    "mode": "real",
+    "busy": false,
+    "writable": true,
+    "cache_size": 0,
+    "a4_backlog": 0,
+    "persist_inflight": 0
+  },
+  "memory_exists": true,
+  "episodes": [
+    {
+      "dir": "episode_01",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 40.87632751199999,
+      "adopted_intents": {
+        "SLOW_DOWN": 7
+      },
+      "sources": {
+        "qwen_vl": 7
+      },
+      "a2_ms": [
+        3040.032200020505,
+        2896.157899987884,
+        2612.5062000064645,
+        1809.7184000071138,
+        2252.0721000037156,
+        2362.8596999915317,
+        2419.7245000104886
+      ],
+      "cache_hits_adopted": 0,
+      "vlm_adopted": 7,
+      "feedback_acks": 7,
+      "a4_queued": 7,
+      "service_decisions": 7,
+      "docker_exit": 0,
+      "host_mono_start": 137515.7817686,
+      "host_mono_end": 137563.7909326,
+      "idle_before": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 0,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      },
+      "idle_after": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      }
+    },
+    {
+      "dir": "episode_02",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 47.67686986999979,
+      "adopted_intents": {
+        "SLOW_DOWN": 5
+      },
+      "sources": {
+        "qwen_vl": 5
+      },
+      "a2_ms": [
+        2193.34960001288,
+        2378.035000001546,
+        2350.995899992995,
+        2546.5089000063017,
+        2026.3413000211585
+      ],
+      "cache_hits_adopted": 0,
+      "vlm_adopted": 5,
+      "feedback_acks": 5,
+      "a4_queued": 5,
+      "service_decisions": 15,
+      "docker_exit": 0,
+      "host_mono_start": 137563.8238337,
+      "host_mono_end": 137618.7729214,
+      "idle_before": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      },
+      "idle_after": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      }
+    },
+    {
+      "dir": "episode_03",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 41.266062693001004,
+      "adopted_intents": {
+        "SLOW_DOWN": 7,
+        "STOP": 2
+      },
+      "sources": {
+        "cache": 2,
+        "qwen_vl": 7
+      },
+      "a2_ms": [
+        0.0,
+        0.0,
+        1550.7443000096828,
+        1962.3966000217479,
+        3757.0197000168264,
+        2136.4306999894325,
+        2005.4454000201076,
+        2579.1734000085853,
+        2100.883800012525
+      ],
+      "cache_hits_adopted": 2,
+      "vlm_adopted": 7,
+      "feedback_acks": 9,
+      "a4_queued": 5,
+      "service_decisions": 25,
+      "docker_exit": 0,
+      "host_mono_start": 137618.8117928,
+      "host_mono_end": 137667.118605,
+      "idle_before": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      },
+      "idle_after": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      }
+    },
+    {
+      "dir": "episode_04",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 37.981773864998104,
+      "adopted_intents": {
+        "SLOW_DOWN": 7,
+        "STOP": 1
+      },
+      "sources": {
+        "cache": 2,
+        "qwen_vl": 6
+      },
+      "a2_ms": [
+        0.0,
+        0.0,
+        2532.800799992401,
+        2222.85560000455,
+        2313.110399991274,
+        2305.5080999911297,
+        2834.350999997696,
+        2986.261399986688
+      ],
+      "cache_hits_adopted": 2,
+      "vlm_adopted": 6,
+      "feedback_acks": 8,
+      "a4_queued": 7,
+      "service_decisions": 33,
+      "docker_exit": 0,
+      "host_mono_start": 137667.1440813,
+      "host_mono_end": 137712.2912333,
+      "idle_before": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      },
+      "idle_after": {
+        "status": "ready",
+        "mode": "real",
+        "busy": false,
+        "writable": true,
+        "cache_size": 1,
+        "a4_backlog": 0,
+        "persist_inflight": 0
+      }
+    }
+  ],
+  "reach_rate": 1.0,
+  "cache_entries": 1,
+  "l2_lessons": 0
+}

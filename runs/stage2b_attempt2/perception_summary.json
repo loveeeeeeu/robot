@@ -1,0 +1,28 @@
+{
+  "episode_id": "stage2b_retry",
+  "host_decisions": 27,
+  "host_server_busy": 0,
+  "yolo_person_count_distribution": {
+    "0": 27
+  },
+  "clip_top1_distribution": {
+    "走廊单人迎面": 4,
+    "狭窄门洞单人": 20,
+    "狭窄门洞多人": 2,
+    "行人横穿": 1
+  },
+  "gate_reasons": {
+    "clip_margin_below_threshold": 22,
+    "None": 5
+  },
+  "a2_ms": {
+    "median": 1908.962800000154,
+    "max": 4766.884500000742
+  },
+  "received_decision_responses": 27,
+  "client_adopted": 23,
+  "client_mono_age_drops": 4,
+  "mono_age_drop_fraction_of_received_responses": 0.14814814814814814,
+  "client_http_timeouts": 0,
+  "note": "Client log may include shutdown-tail events after the episode result snapshot; timed-out requests and host replies after shutdown are separate from received-response drop fraction."
+}

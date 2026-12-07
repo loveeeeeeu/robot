@@ -1,0 +1,498 @@
+{
+  "n": 34,
+  "positives": 6,
+  "negatives": 28,
+  "baseline_hand_top1": 23,
+  "baseline_hand_top1_on_neg": 17,
+  "sweep": [
+    {
+      "threshold": 0.02,
+      "tp": 6,
+      "fp": 11,
+      "tn": 17,
+      "fn": 0,
+      "precision": 0.3529,
+      "recall": 1.0,
+      "f1": 0.5217
+    },
+    {
+      "threshold": 0.03,
+      "tp": 6,
+      "fp": 0,
+      "tn": 28,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "threshold": 0.05,
+      "tp": 6,
+      "fp": 0,
+      "tn": 28,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "threshold": 0.08,
+      "tp": 4,
+      "fp": 0,
+      "tn": 28,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    {
+      "threshold": 0.1,
+      "tp": 2,
+      "fp": 0,
+      "tn": 28,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    }
+  ],
+  "recommended_threshold": 0.05,
+  "recommended_metrics": {
+    "threshold": 0.05,
+    "tp": 6,
+    "fp": 0,
+    "tn": 28,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "by_source": {
+    "gen_synth": {
+      "n": 8,
+      "gt_stop": 4,
+      "hand_top1": 4,
+      "at_best": {
+        "threshold": 0.05,
+        "tp": 4,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "repo_synth": {
+      "n": 6,
+      "gt_stop": 2,
+      "hand_top1": 2,
+      "at_best": {
+        "threshold": 0.05,
+        "tp": 2,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "stage2_mesh_sim": {
+      "n": 20,
+      "gt_stop": 0,
+      "hand_top1": 17,
+      "at_best": {
+        "threshold": 0.05,
+        "tp": 0,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    }
+  },
+  "caveats": [
+    "HaGRID stop 是近景手势，不是走廊全身行人；只能作正样本代理。",
+    "仿真负样本与开源正样本域不同，门槛只能当试验值。",
+    "建议后续补走廊场景真举手图后重标定。"
+  ],
+  "samples": [
+    {
+      "image": "runs/clip_calibration/images/repo_pos/07_stop_corridor.png",
+      "source": "repo_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.106904,
+      "notes": "repo synthetic corridor stop"
+    },
+    {
+      "image": "runs/clip_calibration/images/repo_pos/08_stop_door.png",
+      "source": "repo_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.091541,
+      "notes": "repo synthetic door stop"
+    },
+    {
+      "image": "runs/clip_calibration/images/repo_neg/03_approaching.png",
+      "source": "repo_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "行人横穿",
+      "margin": 0.014588,
+      "notes": "approaching, not stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/repo_neg/05_narrow_door_single.png",
+      "source": "repo_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "狭窄门洞单人",
+      "margin": 0.000284,
+      "notes": "doorway stand, not stop"
+    },
+    {
+      "image": "runs/clip_calibration/images/repo_neg/09_empty_corridor.png",
+      "source": "repo_synth",
+      "gt_person": 0,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "空走廊",
+      "clip_top2": "行人横穿",
+      "margin": 0.081576,
+      "notes": "empty corridor proxy"
+    },
+    {
+      "image": "runs/clip_calibration/images/repo_neg/10_two_talking.png",
+      "source": "repo_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 2,
+      "clip_top1": "双人拍照空旷",
+      "clip_top2": "双人拍照贴墙",
+      "margin": 0.009705,
+      "notes": "talking, not stop"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_00_0_000001.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.020133,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_01_0_000002.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.017538,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_02_0_000005.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.022458,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_03_0_000009.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.027842,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_04_0_000010.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.028044,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_05_0_000014.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.029532,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_06_0_000018.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.027183,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_07_0_000019.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.028215,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_08_0_000022.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.029527,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_09_0_000025.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.028026,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_10_0_000026.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.021088,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_11_0_000029.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.021264,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_12_0_000032.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.015046,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_13_0_000033.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.015302,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_14_0_000035.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.014602,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_15_0_000037.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.007706,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_16_0_000038.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.006493,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_17_0_000041.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "行人举手停止",
+      "margin": 0.001581,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_18_0_000054.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 0,
+      "clip_top1": "行人横穿",
+      "clip_top2": "行人举手停止",
+      "margin": 0.000355,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/sim_neg/sim_19_0_000069.png",
+      "source": "stage2_mesh_sim",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 0,
+      "clip_top1": "狭窄门洞多人",
+      "clip_top2": "狭窄门洞单人",
+      "margin": 0.010362,
+      "notes": "Gazebo mesh standing; labeled NOT stop gesture"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stop_01.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.05999,
+      "notes": "generated corridor open-palm stop"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stop_02.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.087238,
+      "notes": "generated school hallway stop palm"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stop_03.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.079048,
+      "notes": "generated doorway stop palm"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stop_04.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 1,
+      "person_count": 1,
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "margin": 0.130618,
+      "notes": "generated hallway stop palm forward"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stand_01.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "行人横穿",
+      "margin": 0.022565,
+      "notes": "generated standing arms down"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stand_02.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "行人横穿",
+      "margin": 0.021761,
+      "notes": "generated approaching arms down"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stand_03.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "走廊单人迎面",
+      "clip_top2": "行人横穿",
+      "margin": 0.025551,
+      "notes": "generated side stand arms down"
+    },
+    {
+      "image": "runs/clip_calibration/images/gen/cal_stand_04.jpg",
+      "source": "gen_synth",
+      "gt_person": 1,
+      "gt_stop": 0,
+      "person_count": 1,
+      "clip_top1": "空走廊",
+      "clip_top2": "行人横穿",
+      "margin": 0.046855,
+      "notes": "generated distant stand arms down"
+    }
+  ]
+}

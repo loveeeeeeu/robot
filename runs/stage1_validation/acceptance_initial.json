@@ -1,0 +1,54 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "faults": {
+    "scan": {
+      "override_after_s": 0.6837617880000835,
+      "zero_command_after_s": 0.6837687030001689,
+      "odom_stopped_after_s": 0.9253511850001814
+    },
+    "odom": {
+      "override_after_s": 0.8248125889999756,
+      "zero_command_after_s": 0.844904354999926,
+      "odom_stopped_after_s": 1.9113952200000313
+    },
+    "nav": {
+      "override_after_s": 0.723758584999814,
+      "zero_command_after_s": 0.7438571529996807,
+      "odom_stopped_after_s": 1.5282582369995907
+    }
+  },
+  "cmd_vel_publishers": [
+    "/base_command_watchdog"
+  ],
+  "baseline": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 22.635588638000172
+  },
+  "stop_hold": true,
+  "slow": {
+    "nav_v": 0.2199999988079071,
+    "nav_w": -0.5158483982086182,
+    "cmd_v": 0.08,
+    "cmd_w": -0.18758123672865326,
+    "within_cap": true
+  },
+  "manual": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 46.471585674999915
+  },
+  "sigkill": {
+    "zero_command_after_s": 0.3019063560000177,
+    "odom_stopped_after_s": 0.482834591000028,
+    "physical_stop_within_0_5s": true
+  },
+  "control_period_s": {
+    "count": 1994,
+    "median": 0.05010451499992996,
+    "p95": 0.050188254000204324,
+    "max": 0.05051527299974623
+  },
+  "passed": true
+}

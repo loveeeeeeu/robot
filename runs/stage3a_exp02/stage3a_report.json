@@ -1,0 +1,148 @@
+{
+  "root": "runs\\stage3a_exp02",
+  "health": {
+    "status": "ready",
+    "mode": "real",
+    "writable": true,
+    "cache_size": 0
+  },
+  "memory_exists": true,
+  "episodes": [
+    {
+      "dir": "episode_01",
+      "outcome": "timeout",
+      "passed": false,
+      "elapsed_s": 90.54759255599856,
+      "adopted_intents": {
+        "SLOW_DOWN": 1,
+        "STOP": 36
+      },
+      "sources": {
+        "qwen_vl": 37
+      },
+      "a2_ms": [
+        3695.5881000030786,
+        1631.4851999923121,
+        1646.8694999930449,
+        1781.267399986973,
+        1478.885899996385,
+        2014.029699988896,
+        1857.5042000156827,
+        1575.6172999972478,
+        1709.2696000181604,
+        1748.4032000065781,
+        1709.0702999848872,
+        1931.2890000001062,
+        2069.8184999928344,
+        1762.17919998453,
+        1636.3404000003356,
+        2170.363700017333,
+        1643.7404000025708,
+        1724.237099988386,
+        1767.0941000105813,
+        1627.6687000063248,
+        2026.360999996541,
+        1510.5887999816332,
+        1880.328900006134,
+        1511.4591000019573,
+        2380.2584999939427,
+        1598.7848000077065,
+        1926.8225000123493,
+        2060.445699986303,
+        2550.1519999816082,
+        1664.734199992381,
+        2709.609699988505,
+        1836.160100006964,
+        2206.4056000090204,
+        1954.5912999892607,
+        1625.8126999891829,
+        1849.7059000073932,
+        2296.558999980334
+      ],
+      "cache_hits_adopted": 0,
+      "vlm_adopted": 37,
+      "feedback_acks": 36,
+      "a4_queued": 36,
+      "service_decisions": 38,
+      "docker_exit": 1
+    },
+    {
+      "dir": "episode_02",
+      "outcome": "abort_service_lost",
+      "passed": false,
+      "elapsed_s": 9.113897139999608,
+      "adopted_intents": {},
+      "sources": {},
+      "a2_ms": [],
+      "cache_hits_adopted": 0,
+      "vlm_adopted": 0,
+      "feedback_acks": 0,
+      "a4_queued": 0,
+      "service_decisions": 39,
+      "docker_exit": 1
+    },
+    {
+      "dir": "episode_03",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 43.873304206001194,
+      "adopted_intents": {
+        "SLOW_DOWN": 7,
+        "STOP": 1
+      },
+      "sources": {
+        "qwen_vl": 8
+      },
+      "a2_ms": [
+        3192.08969999454,
+        2233.02689997945,
+        2177.19180000131,
+        4184.54779998865,
+        2008.5711000137962,
+        2372.80969999847,
+        1897.4740000267047,
+        2058.5240999935195
+      ],
+      "cache_hits_adopted": 0,
+      "vlm_adopted": 8,
+      "feedback_acks": 8,
+      "a4_queued": 8,
+      "service_decisions": 48,
+      "docker_exit": 0
+    },
+    {
+      "dir": "episode_04",
+      "outcome": "goal_reached",
+      "passed": true,
+      "elapsed_s": 43.27263360000143,
+      "adopted_intents": {
+        "SLOW_DOWN": 8,
+        "STOP": 1
+      },
+      "sources": {
+        "qwen_vl": 8,
+        "cache": 1
+      },
+      "a2_ms": [
+        3024.5825000165496,
+        0.0,
+        2190.5535999976564,
+        2216.6587999963667,
+        3459.763999999268,
+        2348.472799989395,
+        2303.586499998346,
+        5395.389800018165,
+        2212.066000007326
+      ],
+      "cache_hits_adopted": 1,
+      "vlm_adopted": 8,
+      "feedback_acks": 9,
+      "a4_queued": 9,
+      "service_decisions": 57,
+      "docker_exit": 0
+    }
+  ],
+  "reach_rate": 0.5,
+  "cache_entries": 1,
+  "l2_lessons": 0
+}

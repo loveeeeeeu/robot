@@ -1,0 +1,6 @@
+policy,frames,duration_s,calls_started,warmup_calls,decision_calls,accepted,discarded_over_gate,acceptance_rate,first_accepted_at_s,frames_with_usable,usable_frame_ratio,mean_decision_latency_s,p50_decision_latency_s
+A_naive,200,20.0,16,0,16,15,1,0.9375,5.5,144,0.72,1.219,1.0
+B_warmup,200,20.0,20,1,19,19,0,1.0,1.0,189,0.945,1.0,1.0
+C_less,200,20.0,11,1,10,10,0,1.0,1.0,189,0.945,1.0,1.0
+D_targeted,200,20.0,10,1,9,9,0,1.0,1.0,179,0.895,1.0,1.0
+E_combo,200,20.0,6,1,5,5,0,1.0,1.0,129,0.645,1.0,1.0

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="static_person">
+    <static>true</static>
+    <link name="person">
+      <!-- 可见几何为简化人形，碰撞柱覆盖激光高度；仅供仿真测试。 -->
+      <collision name="body_collision"><pose>0 0 0.85 0 0 0</pose><geometry><cylinder><radius>0.20</radius><length>1.70</length></cylinder></geometry></collision>
+      <visual name="torso"><pose>0 0 1.12 0 0 0</pose><geometry><box><size>0.24 0.36 0.65</size></box></geometry><material><ambient>0.1 0.2 0.8 1</ambient><diffuse>0.1 0.2 0.8 1</diffuse></material></visual>
+      <visual name="head"><pose>0 0 1.58 0 0 0</pose><geometry><sphere><radius>0.14</radius></sphere></geometry><material><ambient>0.9 0.6 0.4 1</ambient></material></visual>
+      <visual name="leg_left"><pose>0 0.10 0.38 0 0 0</pose><geometry><cylinder><radius>0.075</radius><length>0.76</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient></material></visual>
+      <visual name="leg_right"><pose>0 -0.10 0.38 0 0 0</pose><geometry><cylinder><radius>0.075</radius><length>0.76</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient></material></visual>
+      <visual name="arm_left"><pose>0 0.24 1.10 0 0 0</pose><geometry><cylinder><radius>0.055</radius><length>0.58</length></cylinder></geometry><material><ambient>0.9 0.6 0.4 1</ambient></material></visual>
+      <visual name="arm_right"><pose>0 -0.24 1.10 0 0 0</pose><geometry><cylinder><radius>0.055</radius><length>0.58</length></cylinder></geometry><material><ambient>0.9 0.6 0.4 1</ambient></material></visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,35 @@
+image,has_person,is_stop_gesture,source,notes
+runs/clip_calibration/images/repo_pos/07_stop_corridor.png,1,1,repo_synth,repo synthetic corridor stop
+runs/clip_calibration/images/repo_pos/08_stop_door.png,1,1,repo_synth,repo synthetic door stop
+runs/clip_calibration/images/repo_neg/03_approaching.png,1,0,repo_synth,"approaching, not stop gesture"
+runs/clip_calibration/images/repo_neg/05_narrow_door_single.png,1,0,repo_synth,"doorway stand, not stop"
+runs/clip_calibration/images/repo_neg/09_empty_corridor.png,0,0,repo_synth,empty corridor proxy
+runs/clip_calibration/images/repo_neg/10_two_talking.png,1,0,repo_synth,"talking, not stop"
+runs/clip_calibration/images/sim_neg/sim_00_0_000001.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_01_0_000002.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_02_0_000005.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_03_0_000009.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_04_0_000010.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_05_0_000014.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_06_0_000018.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_07_0_000019.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_08_0_000022.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_09_0_000025.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_10_0_000026.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_11_0_000029.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_12_0_000032.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_13_0_000033.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_14_0_000035.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_15_0_000037.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_16_0_000038.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_17_0_000041.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_18_0_000054.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_19_0_000069.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/gen/cal_stop_01.jpg,1,1,gen_synth,generated corridor open-palm stop
+runs/clip_calibration/images/gen/cal_stop_02.jpg,1,1,gen_synth,generated school hallway stop palm
+runs/clip_calibration/images/gen/cal_stop_03.jpg,1,1,gen_synth,generated doorway stop palm
+runs/clip_calibration/images/gen/cal_stop_04.jpg,1,1,gen_synth,generated hallway stop palm forward
+runs/clip_calibration/images/gen/cal_stand_01.jpg,1,0,gen_synth,generated standing arms down
+runs/clip_calibration/images/gen/cal_stand_02.jpg,1,0,gen_synth,generated approaching arms down
+runs/clip_calibration/images/gen/cal_stand_03.jpg,1,0,gen_synth,generated side stand arms down
+runs/clip_calibration/images/gen/cal_stand_04.jpg,1,0,gen_synth,generated distant stand arms down

@@ -1,0 +1,26 @@
+{
+  "episode_id": "stage2b_liveness",
+  "host_decisions": 6,
+  "host_server_busy": 0,
+  "yolo_person_count_distribution": {
+    "0": 6
+  },
+  "clip_top1_distribution": {
+    "走廊单人迎面": 4,
+    "狭窄门洞单人": 1,
+    "行人横穿": 1
+  },
+  "gate_reasons": {
+    "clip_margin_below_threshold": 6
+  },
+  "a2_ms": {
+    "median": 1930.174299999635,
+    "max": 2890.639500001271
+  },
+  "received_decision_responses": 6,
+  "client_adopted": 5,
+  "client_mono_age_drops": 1,
+  "mono_age_drop_fraction_of_received_responses": 0.16666666666666666,
+  "client_http_timeouts": 0,
+  "note": "Client log may include shutdown-tail events after the episode result snapshot; timed-out requests and host replies after shutdown are separate from received-response drop fraction."
+}

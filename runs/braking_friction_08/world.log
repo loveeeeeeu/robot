@@ -1,0 +1,10 @@
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+INFO: cannot create a symlink to latest log directory: [Errno 2] No such file or directory: '/root/.ros/log/latest'
+[0m[INFO] [1796617311.049184729]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1796617311.050091469]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+Couldn't find a preferred IP via the getifaddrs() call; I'm assuming that your IP address is 127.0.0.1.  This should work for local processes, but will almost certainly not work if you have remote processes.Report to the disc-zmq development team to seek a fix.
+[33m[WARN] [1796617313.712223791, 0.570000000]: global_costmap: Parameter "plugins" not provided, loading pre-Hydro parameters[0m
+[33m[WARN] [1796617314.061887149, 0.918000000]: local_costmap: Parameter "plugins" not provided, loading pre-Hydro parameters[0m

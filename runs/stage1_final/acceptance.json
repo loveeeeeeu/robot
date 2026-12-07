@@ -1,0 +1,98 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "faults": {
+    "scan": {
+      "override_after_s": 0.6636861709998811,
+      "zero_command_after_s": 0.6636924200001886,
+      "odom_stopped_after_s": 0.9852003440000772
+    },
+    "odom": {
+      "override_after_s": 0.844798394999998,
+      "zero_command_after_s": 0.8648872959997789,
+      "odom_stopped_after_s": 1.6495593829999962
+    },
+    "nav": {
+      "override_after_s": 0.8247989899996355,
+      "zero_command_after_s": 0.8248043489998054,
+      "odom_stopped_after_s": 1.8303763459998663
+    }
+  },
+  "cmd_vel_publishers": [
+    "/base_command_watchdog"
+  ],
+  "baseline": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 23.435573530000056
+  },
+  "stop_hold": true,
+  "slow": {
+    "nav_v": 0.2199999988079071,
+    "nav_w": -0.5253186225891113,
+    "cmd_v": 0.08,
+    "cmd_w": -0.19102495470385636,
+    "within_cap": true
+  },
+  "manual": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 37.05506520799963
+  },
+  "sigkill_trials": [
+    {
+      "trial": 1,
+      "zero_command_after_s": 0.2012214030000905,
+      "odom_stopped_after_s": 0.38211368400016,
+      "physical_stop_within_0_5s": true
+    },
+    {
+      "trial": 2,
+      "zero_command_after_s": 0.18175171599978057,
+      "odom_stopped_after_s": 0.362899662000018,
+      "physical_stop_within_0_5s": true
+    },
+    {
+      "trial": 3,
+      "zero_command_after_s": 0.20126078599969333,
+      "odom_stopped_after_s": 0.3622714059997634,
+      "physical_stop_within_0_5s": true
+    }
+  ],
+  "control_period_s": {
+    "count": 1929,
+    "median": 0.05010345699975005,
+    "p95": 0.05018535499993959,
+    "max": 0.955689454000094,
+    "observed_over_75ms": 2
+  },
+  "trajectory": {
+    "baseline": {
+      "samples": 472,
+      "duration_wall_s": 23.610569572999793,
+      "start_xy": [
+        -1.825018352731491e-05,
+        2.754771439729203e-05
+      ],
+      "end_xy": [
+        3.9873820715760417,
+        -0.008559919489118738
+      ],
+      "path_length_m": 4.365273514574968
+    },
+    "manual": {
+      "samples": 842,
+      "duration_wall_s": 42.158727721000105,
+      "start_xy": [
+        -0.0002463617987362972,
+        1.4617245861168622e-05
+      ],
+      "end_xy": [
+        4.0260715649743055,
+        -0.0051391135429723084
+      ],
+      "path_length_m": 4.502015499174358
+    }
+  },
+  "passed": true
+}

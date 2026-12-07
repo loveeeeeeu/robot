@@ -1,0 +1,22 @@
+{
+  "sim_only": true,
+  "failures": [
+    "timeout: pause safety override; last status={'wall_monotonic': 15188.84097838, 'sim_time': 12.943, 'state': 'SAFETY_OVERRIDE', 'substate': 'scan_stale', 'v': 0.0, 'w': 0.0, 'sectors': None, 'correlation': {'episode_id': 'second', 'epoch_id': 0, 'request_seq': 12}, 'clear_count': 0}"
+  ],
+  "checks": {
+    "on_time_clear": true,
+    "delay_dropped_mono_age": true,
+    "old_seq": true,
+    "future_seq": true,
+    "wrong_episode": true,
+    "old_episode_in_flight": true
+  },
+  "delay_period_s": {
+    "count": 99,
+    "p50": 0.050112937000449165,
+    "p95": 0.0501738259990816,
+    "max": 0.0502037289988948,
+    "over_75ms": 0
+  },
+  "passed": false
+}

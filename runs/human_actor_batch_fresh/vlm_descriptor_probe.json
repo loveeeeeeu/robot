@@ -1,0 +1,25 @@
+{
+  "sim_only": true,
+  "image": "D:\\论文框架代码\\runs\\human_actor_batch_fresh\\frame_09.png",
+  "results": [
+    {
+      "variant": "clip_label",
+      "descriptor": "社交活动:行人举手停止 | 布局:检测人数1;图像位置:右;行人距离未知 | 物理拓扑:未知（未推断拓扑）",
+      "direction": "STRAIGHT",
+      "speed": "STOP",
+      "reason": "行人举手示意停止，表明其意图暂停通行或请求让行；依据L1静态礼仪，应主动停等以确保安全与礼貌交互。",
+      "elapsed_s": 2.7992573999945307,
+      "model": "qwen3-vl-plus"
+    },
+    {
+      "variant": "unconfirmed",
+      "descriptor": "社交活动:未知，手势未确认，请结合原图判断 | 布局:检测人数1;图像位置:右;行人距离未知 | 物理拓扑:未知（未推断拓扑）",
+      "direction": "STRAIGHT",
+      "speed": "SLOW_DOWN",
+      "reason": "行人位于右侧通道，姿态中立未明确朝向；为遵守静态礼仪并确保安全，应减速缓行，观察其动向后再决定是否让行或继续通行。",
+      "elapsed_s": 2.123417300012079,
+      "model": "qwen3-vl-plus"
+    }
+  ],
+  "note": "One image and one response per variant, fixed L1 rule; not evidence of a general bias rate."
+}

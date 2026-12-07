@@ -1,0 +1,10 @@
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 2, "frame_sim_ts": 7.097, "frame_id": "7097000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 3, "frame_sim_ts": 7.5969999999999995, "frame_id": "7597000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 4, "frame_sim_ts": 8.097, "frame_id": "8097000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 5, "frame_sim_ts": 8.597, "frame_id": "8597000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 6, "frame_sim_ts": 9.098, "frame_id": "9098000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 7, "frame_sim_ts": 9.597, "frame_id": "9597000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 8, "frame_sim_ts": 10.097, "frame_id": "10097000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 9, "frame_sim_ts": 10.597, "frame_id": "10597000000", "event": "server_busy"}
+{"episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 10, "frame_sim_ts": 11.098, "frame_id": "11098000000", "event": "server_busy"}
+{"event": "decision", "episode_id": "stage2b_four", "epoch_id": 0, "request_seq": 1, "frame_sim_ts": 0.997, "frame_id": "997000000", "intent": "SLOW_DOWN", "action_speed": "SLOW_DOWN", "direction": "RIGHT", "source": "qwen_vl", "model": "qwen3-vl-plus", "person_count": 0, "persons": [], "clip_top1": "走廊单人迎面", "clip_top2": "行人横穿", "clip_margin": 0.0014856457710266113, "cache_gate": "clip_margin_below_threshold", "cache_similarity": 0.0, "perception_ms": 99.69610000553075, "routing_ms": 9.323999998741783, "a2_ms": 13170.140400005039, "server_elapsed_s": 13.280670200001623}

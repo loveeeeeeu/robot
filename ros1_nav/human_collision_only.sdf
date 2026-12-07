@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<sdf version="1.6"><model name="static_person"><static>true</static><link name="person">
+  <collision name="body_collision"><pose>0 0 0.85 0 0 0</pose><geometry><cylinder><radius>0.20</radius><length>1.70</length></cylinder></geometry></collision>
+</link></model></sdf>

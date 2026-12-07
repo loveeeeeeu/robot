@@ -1,0 +1,54 @@
+{
+  "dataset": {
+    "neg_count": 24,
+    "pos_proxy_count": 2
+  },
+  "method1_secondary_gate": {
+    "desc": "举手二级门控（需yolo>0且margin过门）",
+    "neg_hand_top1_baseline": 21,
+    "pos_hand_top1_baseline": 2,
+    "hand_accept_at_0.05_neg": 0,
+    "hand_accept_at_0.05_pos": 2
+  },
+  "method2_prompt_tuning": {
+    "desc": "严格举手提示 + 站立手臂下垂负类",
+    "neg_hand_top1_baseline": 21,
+    "neg_hand_top1_tuned": 21,
+    "pos_hand_top1_baseline": 2,
+    "pos_hand_top1_tuned": 2,
+    "neg_top1_dist_tuned": {
+      "行人举手停止": 21,
+      "狭窄门洞单人": 1,
+      "行人横穿": 1,
+      "狭窄门洞多人": 1
+    }
+  },
+  "method3_margin_sweep": {
+    "neg": {
+      "0.02": 13,
+      "0.03": 1,
+      "0.05": 0,
+      "0.08": 0,
+      "0.10": 0
+    },
+    "pos_proxy": {
+      "0.02": 2,
+      "0.03": 2,
+      "0.05": 2,
+      "0.08": 2,
+      "0.10": 1
+    }
+  },
+  "method4_no_auto_stop": {
+    "raw_intents": {
+      "STOP": 28,
+      "SLOW_DOWN": 5
+    },
+    "after_gate": {
+      "SLOW_DOWN": 33
+    },
+    "demote_reasons": {
+      "person_without_stop_cue": 28
+    }
+  }
+}

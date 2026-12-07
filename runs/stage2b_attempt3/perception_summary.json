@@ -1,0 +1,24 @@
+{
+  "episode_id": "stage2b_final",
+  "host_decisions": 1,
+  "host_server_busy": 9,
+  "yolo_person_count_distribution": {
+    "0": 1
+  },
+  "clip_top1_distribution": {
+    "走廊单人迎面": 1
+  },
+  "gate_reasons": {
+    "clip_margin_below_threshold": 1
+  },
+  "a2_ms": {
+    "median": 12644.867499999236,
+    "max": 12644.867499999236
+  },
+  "received_decision_responses": 0,
+  "client_adopted": 0,
+  "client_mono_age_drops": 0,
+  "mono_age_drop_fraction_of_received_responses": null,
+  "client_http_timeouts": 1,
+  "note": "Client log may include shutdown-tail events after the episode result snapshot; timed-out requests and host replies after shutdown are separate from received-response drop fraction."
+}

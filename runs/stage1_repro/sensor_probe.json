@@ -1,0 +1,38 @@
+{
+  "rgb_shape": [
+    240,
+    320,
+    3
+  ],
+  "depth_shape": [
+    240,
+    320
+  ],
+  "rgb_encoding": "rgb8",
+  "depth_encoding": "32FC1",
+  "projected_person_pixel": [
+    200,
+    102
+  ],
+  "projected_person_depth_m": 1.6711620739215332,
+  "blue_person_pixels": 3621,
+  "person_blue_depth_median_m": 1.5280169248580933,
+  "laser_person_sector_min_m": 1.3336169719696045,
+  "laser_frame": "base_scan",
+  "expected_person_surface_range_m": 1.3508988492393326,
+  "laser_tf_base_xy": [
+    -0.032,
+    0.0
+  ],
+  "laser_pitch_rad": 0.0077218018078893825,
+  "rgb_time": 2.002,
+  "depth_time": 2.002,
+  "scan_time": 1.9649999999999999,
+  "sim_time": 2.129,
+  "rgb_depth_skew_s": 0.0,
+  "rgb_scan_skew_s": 0.03699999999999992,
+  "clock_nonzero": true,
+  "tf_available": true,
+  "rgb_path": "/tmp/stage1_rgb.png",
+  "pass": true
+}

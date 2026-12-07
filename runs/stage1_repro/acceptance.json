@@ -1,0 +1,85 @@
+{
+  "sim_only": true,
+  "failures": [
+    "SIGKILL physical stop exceeds 0.5 s"
+  ],
+  "faults": {
+    "scan": {
+      "override_after_s": 0.6835928430000422,
+      "zero_command_after_s": 0.7037352729998929,
+      "odom_stopped_after_s": 1.0051746829999502
+    },
+    "odom": {
+      "override_after_s": 0.8243474420000894,
+      "zero_command_after_s": 0.8444707680000647,
+      "odom_stopped_after_s": 1.1057486060003612
+    },
+    "nav": {
+      "override_after_s": 0.7642282769998019,
+      "zero_command_after_s": 0.764244614999825,
+      "odom_stopped_after_s": 1.0657419229996776
+    }
+  },
+  "cmd_vel_publishers": [
+    "/base_command_watchdog"
+  ],
+  "baseline": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 24.738172296999892
+  },
+  "stop_hold": true,
+  "slow": {
+    "nav_v": 0.2199999988079071,
+    "nav_w": -0.4123263359069824,
+    "cmd_v": 0.08,
+    "cmd_w": -0.14993685023316933,
+    "within_cap": true
+  },
+  "manual": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 54.581804044000364
+  },
+  "sigkill": {
+    "zero_command_after_s": 0.3220317229997818,
+    "odom_stopped_after_s": 0.5029182869998294,
+    "physical_stop_within_0_5s": false
+  },
+  "control_period_s": {
+    "count": 2161,
+    "median": 0.05010355200010963,
+    "p95": 0.05019384600018384,
+    "max": 0.05044869199991808,
+    "observed_over_75ms": 0
+  },
+  "trajectory": {
+    "baseline": {
+      "samples": 499,
+      "duration_wall_s": 24.96709300900011,
+      "start_xy": [
+        -1.8225660628181685e-05,
+        2.7403432125082467e-05
+      ],
+      "end_xy": [
+        3.9889632079015636,
+        -0.006693875968098381
+      ],
+      "path_length_m": 4.37655530815145
+    },
+    "manual": {
+      "samples": 1192,
+      "duration_wall_s": 59.70280901700016,
+      "start_xy": [
+        -0.00025539059526627755,
+        4.9743586771035905e-06
+      ],
+      "end_xy": [
+        4.000721885886975,
+        -0.0061611886522123455
+      ],
+      "path_length_m": 4.596359353035651
+    }
+  },
+  "passed": false
+}

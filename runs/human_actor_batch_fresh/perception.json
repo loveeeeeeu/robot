@@ -1,0 +1,225 @@
+{
+  "sim_only": true,
+  "frame_count": 10,
+  "detected_at_least_one": 10,
+  "clip_top1_counts": {
+    "行人举手停止": 10
+  },
+  "cache_gate_counts": {
+    "None": 5,
+    "clip_margin_below_threshold": 5
+  },
+  "note": "Consecutive frames of one actor; not an independent dataset or real-world accuracy estimate.",
+  "frames": [
+    {
+      "image": "runs\\human_actor_batch_fresh\\mesh_rgb.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            138.07,
+            24.29,
+            245.17,
+            238.96
+          ],
+          "confidence": 0.9241,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.024312973022460938,
+      "cache_gate_reason": null,
+      "perception_ms": 180.3070000023581
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_01.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            137.78,
+            25.36,
+            246.07,
+            239.1
+          ],
+          "confidence": 0.925,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.02686181664466858,
+      "cache_gate_reason": null,
+      "perception_ms": 84.76680000603665
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_02.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            140.17,
+            26.61,
+            246.29,
+            238.9
+          ],
+          "confidence": 0.9152,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.021336138248443604,
+      "cache_gate_reason": null,
+      "perception_ms": 67.19219998922199
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_03.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            143.04,
+            25.61,
+            247.9,
+            239.09
+          ],
+          "confidence": 0.9185,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.021898716688156128,
+      "cache_gate_reason": null,
+      "perception_ms": 66.93850000738166
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_04.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            146.92,
+            26.29,
+            251.21,
+            239.65
+          ],
+          "confidence": 0.9284,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.020432770252227783,
+      "cache_gate_reason": null,
+      "perception_ms": 61.27279999782331
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_05.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            152.18,
+            27.05,
+            257.22,
+            239.4
+          ],
+          "confidence": 0.9275,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.016604870557785034,
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "perception_ms": 75.1072999992175
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_06.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            159.01,
+            28.43,
+            263.9,
+            239.24
+          ],
+          "confidence": 0.9296,
+          "position": "中"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.00797620415687561,
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "perception_ms": 74.85279999673367
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_07.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            163.34,
+            29.04,
+            269.52,
+            239.37
+          ],
+          "confidence": 0.9157,
+          "position": "右"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.015997856855392456,
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "perception_ms": 81.15110000653658
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_08.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            166.92,
+            30.61,
+            273.34,
+            239.43
+          ],
+          "confidence": 0.9143,
+          "position": "右"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.013362795114517212,
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "perception_ms": 77.02850000350736
+    },
+    {
+      "image": "runs\\human_actor_batch_fresh\\frame_09.png",
+      "person_count": 1,
+      "persons": [
+        {
+          "xyxy": [
+            168.87,
+            30.98,
+            275.41,
+            239.3
+          ],
+          "confidence": 0.9256,
+          "position": "右"
+        }
+      ],
+      "clip_top1": "行人举手停止",
+      "clip_top2": "走廊单人迎面",
+      "clip_margin": 0.008163660764694214,
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "perception_ms": 76.67100000253413
+    }
+  ]
+}

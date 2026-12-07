@@ -1,0 +1,96 @@
+{
+  "sim_only": true,
+  "samples": {
+    "simplified": {
+      "snapshot": {
+        "activity_tag": "走廊单人迎面",
+        "layout_desc": "检测人数0;图像位置:无;行人距离未知",
+        "topology_desc": "未知（未推断拓扑）（来源:Gazebo）",
+        "ego_state": "直行, 0.35m/s",
+        "image_ref": "D:\\论文框架代码\\runs\\stage1_v2\\rgb.png",
+        "clip_margin": 0.0008198022842407227,
+        "person_count": 0
+      },
+      "persons": [],
+      "clip_scores": {
+        "双人拍照空旷": 0.18033123016357422,
+        "双人拍照贴墙": 0.18336470425128937,
+        "走廊单人迎面": 0.2988508343696594,
+        "走廊多人迎面": 0.2255389392375946,
+        "狭窄门洞单人": 0.289196252822876,
+        "狭窄门洞多人": 0.22456344962120056,
+        "行人举手停止": 0.27847522497177124,
+        "行人交谈": 0.18492422997951508,
+        "行人横穿": 0.2980310320854187,
+        "空走廊": 0.20894581079483032
+      },
+      "clip_top1_label": "走廊单人迎面",
+      "clip_top1_score": 0.2988508343696594,
+      "clip_top2_label": "行人横穿",
+      "clip_top2_score": 0.2980310320854187,
+      "clip_margin": 0.0008198022842407227,
+      "prompt_mode": "ensemble",
+      "elapsed_ms": 367.05780000193045,
+      "image_read_ms": 18.722599998000078,
+      "yolo_pipeline_ms": 240.80810000305064,
+      "yolo_inference_ms": 119.61819999851286,
+      "clip_preprocess_ms": 9.010200010379776,
+      "clip_inference_ms": 86.65119999204762,
+      "assembly_ms": 11.865699998452328,
+      "sensor_source": "Gazebo",
+      "cache_gate_reason": "clip_margin_below_threshold",
+      "image_path": "D:\\论文框架代码\\runs\\stage1_v2\\rgb.png"
+    },
+    "actor": {
+      "snapshot": {
+        "activity_tag": "行人举手停止",
+        "layout_desc": "检测人数1;图像位置:中;行人距离未知",
+        "topology_desc": "未知（未推断拓扑）（来源:Gazebo）",
+        "ego_state": "直行, 0.35m/s",
+        "image_ref": "D:\\论文框架代码\\runs\\human_actor_probe\\mesh_rgb.png",
+        "clip_margin": 0.024349704384803772,
+        "person_count": 1
+      },
+      "persons": [
+        {
+          "xyxy": [
+            138.07,
+            24.29,
+            245.17,
+            238.96
+          ],
+          "confidence": 0.9242,
+          "position": "中"
+        }
+      ],
+      "clip_scores": {
+        "双人拍照空旷": 0.13229379057884216,
+        "双人拍照贴墙": 0.13009096682071686,
+        "走廊单人迎面": 0.24931608140468597,
+        "走廊多人迎面": 0.17104974389076233,
+        "狭窄门洞单人": 0.22980773448944092,
+        "狭窄门洞多人": 0.1604323387145996,
+        "行人举手停止": 0.27366578578948975,
+        "行人交谈": 0.16185781359672546,
+        "行人横穿": 0.23725618422031403,
+        "空走廊": 0.13568636775016785
+      },
+      "clip_top1_label": "行人举手停止",
+      "clip_top1_score": 0.27366578578948975,
+      "clip_top2_label": "走廊单人迎面",
+      "clip_top2_score": 0.24931608140468597,
+      "clip_margin": 0.024349704384803772,
+      "prompt_mode": "ensemble",
+      "elapsed_ms": 87.12440000090282,
+      "image_read_ms": 0.8417999924859032,
+      "yolo_pipeline_ms": 44.725100000505336,
+      "yolo_inference_ms": 34.047300010570325,
+      "clip_preprocess_ms": 1.4931999903637916,
+      "clip_inference_ms": 39.67019999981858,
+      "assembly_ms": 0.3941000177292153,
+      "sensor_source": "Gazebo",
+      "cache_gate_reason": null,
+      "image_path": "D:\\论文框架代码\\runs\\human_actor_probe\\mesh_rgb.png"
+    }
+  }
+}

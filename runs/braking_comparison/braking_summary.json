@@ -1,0 +1,71 @@
+{
+  "Original, mu=0.1": {
+    "straight": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.21707244400002423,
+      "max_s": 0.3384390680000138
+    },
+    "curve_right": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 2,
+      "median_s": 0.30984774000000925,
+      "max_s": 0.9222665169999686
+    },
+    "curve_left": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 3,
+      "median_s": 0.29260926450004376,
+      "max_s": 0.8419114530000229
+    }
+  },
+  "Candidate plugin, mu=0.1": {
+    "straight": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.22209100499998158,
+      "max_s": 0.3154027299999598
+    },
+    "curve_right": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 2,
+      "median_s": 0.3072393695000528,
+      "max_s": 1.0973094020000644
+    },
+    "curve_left": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.28295569200003,
+      "max_s": 0.42947181900001397
+    }
+  },
+  "Original, mu=0.8": {
+    "straight": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.19498941349996812,
+      "max_s": 0.21086460500009707
+    },
+    "curve_right": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.22663687150003398,
+      "max_s": 0.3341137559999652
+    },
+    "curve_left": {
+      "n": 8,
+      "not_stopped": 0,
+      "over_0_5s": 0,
+      "median_s": 0.22671267049997823,
+      "max_s": 0.48755352400007723
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "faults": {
+    "scan": {
+      "override_after_s": 0.764656847999504,
+      "zero_command_after_s": 0.7847804670000187,
+      "odom_stopped_after_s": 1.1063919509997504
+    },
+    "odom": {
+      "override_after_s": 0.8242093499993643,
+      "zero_command_after_s": 0.8443483279988868,
+      "odom_stopped_after_s": 1.2665434619993903
+    },
+    "nav": {
+      "override_after_s": 0.7440501009987202,
+      "zero_command_after_s": 0.744056563000413,
+      "odom_stopped_after_s": 0.9451396639997256
+    },
+    "scan_stamp": {
+      "override_after_s": 0.22127617400110466,
+      "zero_command_after_s": 0.22128163799970935,
+      "odom_stopped_after_s": 0.764083213000049
+    },
+    "odom_stamp": {
+      "override_after_s": 0.06042574200000672,
+      "zero_command_after_s": 0.08051842500026396,
+      "odom_stopped_after_s": 0.2011458760007372
+    }
+  },
+  "cmd_vel_publishers": [
+    "/base_command_watchdog"
+  ],
+  "baseline": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 23.134597342001143
+  },
+  "stop_hold": true,
+  "slow": {
+    "nav_v": 0.2199999988079071,
+    "nav_w": -0.2333532273769379,
+    "cmd_v": 0.08,
+    "cmd_w": -0.07757260624697321,
+    "within_cap": true,
+    "reduction_observed": true,
+    "proportional_angular": true
+  },
+  "manual": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 22.534507878001023
+  },
+  "sigkill_trials": [
+    {
+      "trial": 1,
+      "zero_command_after_s": 0.08057569499942474,
+      "odom_stopped_after_s": 0.20110736700007692,
+      "stop_dwell_s": 0.15,
+      "physical_stop_within_0_5s": true
+    },
+    {
+      "trial": 2,
+      "zero_command_after_s": 0.12092360699898563,
+      "odom_stopped_after_s": 0.26163941899903875,
+      "stop_dwell_s": 0.15,
+      "physical_stop_within_0_5s": true
+    },
+    {
+      "trial": 3,
+      "zero_command_after_s": 0.10073511399968993,
+      "odom_stopped_after_s": 0.38263989299957757,
+      "stop_dwell_s": 0.15,
+      "physical_stop_within_0_5s": true
+    }
+  ],
+  "control_period_s": {
+    "count": 1799,
+    "median": 0.050100759999622824,
+    "p95": 0.05018005400052061,
+    "max": 0.8601079370000662,
+    "observed_over_75ms": 2
+  },
+  "control_period_baseline_and_manual_s": {
+    "count": 1021,
+    "median": 0.050098996000087936,
+    "p95": 0.05017203599891218,
+    "max": 0.0503230150006857,
+    "observed_over_75ms": 0
+  },
+  "trajectory": {
+    "baseline": {
+      "samples": 467,
+      "duration_wall_s": 23.36084460300117,
+      "start_xy": [
+        -1.816107709952386e-05,
+        2.6961046009993702e-05
+      ],
+      "end_xy": [
+        3.965021969626081,
+        -0.027103885226285637
+      ],
+      "path_length_m": 4.335313277585126,
+      "near_goal_turn_reversals_above_0_2_rad_s": 1
+    },
+    "manual": {
+      "samples": 556,
+      "duration_wall_s": 27.82482025600075,
+      "start_xy": [
+        -2.1134433731988603e-05,
+        3.336538930052041e-05
+      ],
+      "end_xy": [
+        3.9689472712330804,
+        -0.013750373009347
+      ],
+      "path_length_m": 4.36327249677905,
+      "near_goal_turn_reversals_above_0_2_rad_s": 1
+    }
+  },
+  "passed": true
+}

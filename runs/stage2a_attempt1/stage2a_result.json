@@ -1,0 +1,8 @@
+{
+  "sim_only": true,
+  "failures": [
+    "timeout: two fresh CLEAR; last status={'wall_monotonic': 15158.716843801, 'sim_time': 24.978, 'state': 'SAFETY_OVERRIDE', 'substate': 'nav_stale', 'v': 0.0, 'w': 0.0, 'sectors': None, 'correlation': {'episode_id': 'stage2a', 'epoch_id': 0, 'request_seq': 49}, 'clear_count': 1}"
+  ],
+  "checks": {},
+  "passed": false
+}

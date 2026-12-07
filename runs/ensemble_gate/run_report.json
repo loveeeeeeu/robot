@@ -1,0 +1,29 @@
+{
+  "image_source": "generated",
+  "sensor_source": "simulated",
+  "telemetry_source": "simulated",
+  "cache_verification": "simulated, not real-world verified",
+  "embedding": "bge:BAAI/bge-small-zh-v1.5",
+  "cache_backend": "faiss.IndexFlatIP",
+  "calibration": {
+    "backend": "bge:BAAI/bge-small-zh-v1.5",
+    "sim_same_topology": 0.9966093380755082,
+    "sim_topology_change": 0.9495619361177152,
+    "similarity_gap": 0.047047401957793,
+    "suggested_theta_hit": 0.9731,
+    "needs_bge_recalibration": false,
+    "bge_note": "已使用真实 BGE，请以本次 suggested_theta_hit 更新 hit_threshold。"
+  },
+  "mode": "strict_vision",
+  "errors": 0,
+  "prompt_mode": "ensemble",
+  "min_clip_margin": 0.02,
+  "threshold_note": "未标定的试验值，分数差不是概率",
+  "device": "cpu",
+  "perception_ms": {
+    "count": 11,
+    "mean": 298.40320909186795,
+    "median": 290.94540000369307,
+    "max": 424.62499999965075
+  }
+}

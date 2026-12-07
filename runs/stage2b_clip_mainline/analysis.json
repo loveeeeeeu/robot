@@ -1,0 +1,26 @@
+{
+  "episode": "stage2b_clip_mainline",
+  "outcome": "goal_reached",
+  "elapsed_s": 51.18,
+  "end_xy": [3.968, -0.013],
+  "config": {
+    "vlm_policy": "combo",
+    "static_gate_s": 7.0,
+    "empty_reprobe_s": 6.0,
+    "router_min_clip_margin": 0.02,
+    "stop_gesture_min_margin": 0.05,
+    "clip_label_refine": true
+  },
+  "service_decisions": 10,
+  "raw_raise_top1": 3,
+  "raise_refined_low_margin": 2,
+  "raise_kept_high_margin": 1,
+  "kept_raise_margin": 0.1341,
+  "final_intents": {"SLOW_DOWN": 8, "STOP": 1},
+  "adopted_intents": {"SLOW_DOWN": 6, "STOP": 1},
+  "notes": [
+    "二级门槛把 2/3 仿真假举手（margin 0.020/0.045）降为走廊单人迎面后再问 VLM，两者均为 SLOW。",
+    "1 帧 margin=0.134 过门保留举手；客户端 STOP 证据同时含 laser_near（front≈1.06 m）与 stop_gesture_with_person，近障 alone 也可留住 STOP。",
+    "到达成功，但不能推广为社交语义已可靠；高分差假举手仍可能存在；制动复测仍未过。"
+  ]
+}

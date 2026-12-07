@@ -1,0 +1,7 @@
+{
+  "n_supervised": 40,
+  "positives": 14,
+  "negatives": 26,
+  "missing": [],
+  "n_uncertain": 2
+}

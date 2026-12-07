@@ -1,0 +1,19 @@
+{
+  "active_wheel_mu": 0.8,
+  "caster_mu": 0.1,
+  "note": "Gazebo contact realism fix only; not hardware tire calibration",
+  "low": {
+    "dir": "braking_low_mu08",
+    "n": 24,
+    "over_0_5s": 0,
+    "all_pass_0_5s": true,
+    "max_s": 0.396
+  },
+  "high": {
+    "dir": "braking_high_mu08",
+    "n": 12,
+    "over_0_5s": 0,
+    "all_pass_0_5s": true,
+    "max_s": 0.329
+  }
+}

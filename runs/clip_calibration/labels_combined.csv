@@ -1,0 +1,75 @@
+image,has_person,is_stop_gesture,source,notes
+runs/clip_calibration/images/repo_pos/07_stop_corridor.png,1,1,repo_synth,repo synthetic corridor stop
+runs/clip_calibration/images/repo_pos/08_stop_door.png,1,1,repo_synth,repo synthetic door stop
+runs/clip_calibration/images/repo_neg/03_approaching.png,1,0,repo_synth,"approaching, not stop gesture"
+runs/clip_calibration/images/repo_neg/05_narrow_door_single.png,1,0,repo_synth,"doorway stand, not stop"
+runs/clip_calibration/images/repo_neg/09_empty_corridor.png,0,0,repo_synth,empty corridor proxy
+runs/clip_calibration/images/repo_neg/10_two_talking.png,1,0,repo_synth,"talking, not stop"
+runs/clip_calibration/images/sim_neg/sim_00_0_000001.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_01_0_000002.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_02_0_000005.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_03_0_000009.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_04_0_000010.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_05_0_000014.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_06_0_000018.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_07_0_000019.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_08_0_000022.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_09_0_000025.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_10_0_000026.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_11_0_000029.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_12_0_000032.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_13_0_000033.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_14_0_000035.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_15_0_000037.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_16_0_000038.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_17_0_000041.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_18_0_000054.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/sim_neg/sim_19_0_000069.png,1,0,stage2_mesh_sim,Gazebo mesh standing; labeled NOT stop gesture
+runs/clip_calibration/images/gen/cal_stop_01.jpg,1,1,gen_synth,generated corridor open-palm stop
+runs/clip_calibration/images/gen/cal_stop_02.jpg,1,1,gen_synth,generated school hallway stop palm
+runs/clip_calibration/images/gen/cal_stop_03.jpg,1,1,gen_synth,generated doorway stop palm
+runs/clip_calibration/images/gen/cal_stop_04.jpg,1,1,gen_synth,generated hallway stop palm forward
+runs/clip_calibration/images/gen/cal_stand_01.jpg,1,0,gen_synth,generated standing arms down
+runs/clip_calibration/images/gen/cal_stand_02.jpg,1,0,gen_synth,generated approaching arms down
+runs/clip_calibration/images/gen/cal_stand_03.jpg,1,0,gen_synth,generated side stand arms down
+runs/clip_calibration/images/gen/cal_stand_04.jpg,1,0,gen_synth,generated distant stand arms down
+runs\clip_calibration\free_stock\images\01.jpg,1,1,free_stock,黑白背景男子举掌做停止手势
+runs\clip_calibration\free_stock\images\02.jpg,1,1,free_stock,暗光剪影人物举起手掌示意停止
+runs\clip_calibration\free_stock\images\03.jpg,1,1,free_stock,中性背景下成年男性手掌前伸做停止手势特写
+runs\clip_calibration\free_stock\images\04.jpg,1,1,free_stock,掌心写有STOP的人物举手停止肖像
+runs\clip_calibration\free_stock\images\05.jpg,1,1,free_stock,虚化背景下女性掌心朝前举手做停止手势
+runs\clip_calibration\free_stock\images\06.jpg,1,1,free_stock,户外阴天年轻女性举手做停止手势
+runs\clip_calibration\free_stock\images\07.jpg,1,1,free_stock,穿背心男性（背景虚化）伸手做停止手势
+runs\clip_calibration\free_stock\images\08.jpg,1,1,free_stock,穿连帽衫男性举手展示掌心Stop贴纸
+runs\clip_calibration\free_stock\images\09.jpg,1,1,free_stock,男性举手朝镜头做停止手势
+runs\clip_calibration\free_stock\images\10.jpg,1,1,free_stock,男性用手做停止手势
+runs\clip_calibration\free_stock\images\11.jpg,1,1,free_stock,黄衣男性一手捂脸、另一手做停止手势
+runs\clip_calibration\free_stock\images\12.jpg,1,1,free_stock,灰阶画面人物手掌朝镜头示意停止（人脸虚化）
+runs\clip_calibration\free_stock\images\13.jpg,1,1,free_stock,室内蓝衣男性双手张开朝前做停止手势
+runs\clip_calibration\free_stock\images\14.jpg,1,1,free_stock,室内儿童张开手掌做停止手势
+runs\clip_calibration\free_stock\images\15.jpg,1,0,free_stock,暗光走廊中站立人物剪影
+runs\clip_calibration\free_stock\images\16.jpg,1,0,free_stock,现代室内走廊站立女性
+runs\clip_calibration\free_stock\images\17.jpg,1,0,free_stock,室内走廊站立休闲装女性
+runs\clip_calibration\free_stock\images\18.jpg,1,0,free_stock,红柱建筑走廊内站立年轻男性
+runs\clip_calibration\free_stock\images\19.jpg,1,0,free_stock,教学楼长走廊内站立人物
+runs\clip_calibration\free_stock\images\20.jpg,1,0,free_stock,室内走廊中央站立男性
+runs\clip_calibration\free_stock\images\21.jpg,1,0,free_stock,黑白极简多道门洞后站立人物
+runs\clip_calibration\free_stock\images\22.jpg,1,0,free_stock,街头门洞口站立/进入的人物
+runs\clip_calibration\free_stock\images\23.jpg,1,0,free_stock,门洞内逆光站立人物剪影
+runs\clip_calibration\free_stock\images\24.jpg,1,0,free_stock,古建筑门洞口站立男性
+runs\clip_calibration\free_stock\images\25.jpg,1,0,free_stock,阳光洒入的门洞内站立男性剪影
+runs\clip_calibration\free_stock\images\26.jpg,1,0,free_stock,装饰门洞处站立女性
+runs\clip_calibration\free_stock\images\27.jpg,1,0,free_stock,暗光地铁走廊内行走男性背影
+runs\clip_calibration\free_stock\images\28.jpg,1,0,free_stock,建筑柱廊中背对镜头远去的行人
+runs\clip_calibration\free_stock\images\29.jpg,1,0,free_stock,地下停车场背对镜头站立人物
+runs\clip_calibration\free_stock\images\30.jpg,1,0,free_stock,晴天街头背对镜头远去的女性
+runs\clip_calibration\free_stock\images\31.jpg,1,0,free_stock,户外背对镜头站立男性
+runs\clip_calibration\free_stock\images\32.jpg,1,0,free_stock,林间道路背影行走男性
+runs\clip_calibration\free_stock\images\33.jpg,1,0,free_stock,现代室内走廊行走男性
+runs\clip_calibration\free_stock\images\34.jpg,1,0,free_stock,工业风走廊逆光行走人物剪影
+runs\clip_calibration\free_stock\images\35.jpg,1,0,free_stock,日落户外迎面朝镜头走来的女性
+runs\clip_calibration\free_stock\images\36.jpg,1,0,free_stock,阳光拱形走廊内行走的多名行人
+runs\clip_calibration\free_stock\images\37.jpg,0,0,free_stock,昏暗空走廊尽头关着的门
+runs\clip_calibration\free_stock\images\38.jpg,0,0,free_stock,现代建筑红色立柱空走廊
+runs\clip_calibration\free_stock\images\39.jpg,0,0,free_stock,办公楼两侧带门的狭长空走廊
+runs\clip_calibration\free_stock\images\40.jpg,0,0,free_stock,带安全出口标志的无人空走廊

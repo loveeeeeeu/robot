@@ -1,0 +1,24 @@
+{
+  "episode_id": "stage2b_restart",
+  "host_decisions": 3,
+  "host_server_busy": 0,
+  "yolo_person_count_distribution": {
+    "0": 3
+  },
+  "clip_top1_distribution": {
+    "走廊单人迎面": 3
+  },
+  "gate_reasons": {
+    "clip_margin_below_threshold": 3
+  },
+  "a2_ms": {
+    "median": 2657.778299995698,
+    "max": 4932.294900005218
+  },
+  "received_decision_responses": 2,
+  "client_adopted": 0,
+  "client_mono_age_drops": 2,
+  "mono_age_drop_fraction_of_received_responses": 1.0,
+  "client_http_timeouts": 0,
+  "note": "Client log may include shutdown-tail events after the episode result snapshot; timed-out requests and host replies after shutdown are separate from received-response drop fraction."
+}

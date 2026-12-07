@@ -1,0 +1,58 @@
+{
+  "original_mu_0_1": {
+    "profile": "high",
+    "target_v": 0.22,
+    "target_turn_w": 0.6,
+    "groups": {
+      "straight": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 0,
+        "not_stopped_in_2_2s": 0,
+        "max_measured_s": 0.3367458909999641
+      },
+      "curve_right": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 1,
+        "not_stopped_in_2_2s": 1,
+        "max_measured_s": 0.45927335299995775
+      },
+      "curve_left": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 2,
+        "not_stopped_in_2_2s": 0,
+        "max_measured_s": 0.6138105400000313
+      }
+    },
+    "censored_example": {
+      "case": "curve_right_02",
+      "observed_abs_travel_lower_bound_m": 0.19003911118598402,
+      "configured_dynamic_allowance_m": 0.13514285714285715,
+      "note": "Odometry integration only for first 2.2 s; allowance excludes fixed radius/margin and uses target speed, reaction=0.30 s, deceleration=0.35 m/s^2."
+    }
+  },
+  "experimental_mu_0_8": {
+    "profile": "high",
+    "target_v": 0.22,
+    "target_turn_w": 0.6,
+    "groups": {
+      "straight": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 0,
+        "not_stopped_in_2_2s": 0,
+        "max_measured_s": 0.28721391999999923
+      },
+      "curve_right": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 0,
+        "not_stopped_in_2_2s": 0,
+        "max_measured_s": 0.3777031680000391
+      },
+      "curve_left": {
+        "count": 4,
+        "over_0_5s_or_not_stopped": 0,
+        "not_stopped_in_2_2s": 0,
+        "max_measured_s": 0.38992143299992676
+      }
+    }
+  }
+}

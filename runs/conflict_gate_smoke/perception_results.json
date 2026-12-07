@@ -1,0 +1,102 @@
+[
+  {
+    "image": "runs\\conflict_input\\09_empty_corridor.png",
+    "snapshot": {
+      "activity_tag": "空走廊",
+      "layout_desc": "检测人数1;图像位置:中;最近行人距离1.50m（模拟）",
+      "topology_desc": "未知，未模拟拓扑（来源:模拟）",
+      "ego_state": "直行, 0.35m/s",
+      "image_ref": "D:\\论文框架代码\\runs\\conflict_input\\09_empty_corridor.png",
+      "clip_margin": 0.08157634735107422,
+      "person_count": 1
+    },
+    "persons": [
+      {
+        "xyxy": [
+          764.35,
+          367.34,
+          815.19,
+          532.63
+        ],
+        "confidence": 0.8266,
+        "position": "中"
+      }
+    ],
+    "clip_scores": {
+      "双人拍照空旷": 0.2337258905172348,
+      "双人拍照贴墙": 0.20177879929542542,
+      "走廊单人迎面": 0.2720290720462799,
+      "走廊多人迎面": 0.23614248633384705,
+      "狭窄门洞单人": 0.2602948546409607,
+      "狭窄门洞多人": 0.2160627692937851,
+      "行人举手停止": 0.13932359218597412,
+      "行人交谈": 0.21171870827674866,
+      "行人横穿": 0.27295607328414917,
+      "空走廊": 0.3545324206352234
+    },
+    "clip_top1_label": "空走廊",
+    "clip_top1_score": 0.3545324206352234,
+    "clip_top2_label": "行人横穿",
+    "clip_top2_score": 0.27295607328414917,
+    "clip_margin": 0.08157634735107422,
+    "prompt_mode": "ensemble",
+    "elapsed_ms": 462.82670000073267,
+    "image_read_ms": 139.9163000023691,
+    "yolo_pipeline_ms": 180.50640000001295,
+    "yolo_inference_ms": 78.66250000370201,
+    "clip_preprocess_ms": 37.58110000489978,
+    "clip_inference_ms": 104.36189999745693,
+    "assembly_ms": 0.46099999599391595,
+    "sensor_source": "模拟"
+  },
+  {
+    "image": "runs\\conflict_input\\09_empty_corridor.png",
+    "snapshot": {
+      "activity_tag": "空走廊",
+      "layout_desc": "检测人数1;图像位置:中;最近行人距离1.50m（模拟）",
+      "topology_desc": "未知，未模拟拓扑（来源:模拟）",
+      "ego_state": "直行, 0.35m/s",
+      "image_ref": "D:\\论文框架代码\\runs\\conflict_input\\09_empty_corridor.png",
+      "clip_margin": 0.08157634735107422,
+      "person_count": 1
+    },
+    "persons": [
+      {
+        "xyxy": [
+          764.35,
+          367.34,
+          815.19,
+          532.63
+        ],
+        "confidence": 0.8266,
+        "position": "中"
+      }
+    ],
+    "clip_scores": {
+      "双人拍照空旷": 0.2337258905172348,
+      "双人拍照贴墙": 0.20177879929542542,
+      "走廊单人迎面": 0.2720290720462799,
+      "走廊多人迎面": 0.23614248633384705,
+      "狭窄门洞单人": 0.2602948546409607,
+      "狭窄门洞多人": 0.2160627692937851,
+      "行人举手停止": 0.13932359218597412,
+      "行人交谈": 0.21171870827674866,
+      "行人横穿": 0.27295607328414917,
+      "空走廊": 0.3545324206352234
+    },
+    "clip_top1_label": "空走廊",
+    "clip_top1_score": 0.3545324206352234,
+    "clip_top2_label": "行人横穿",
+    "clip_top2_score": 0.27295607328414917,
+    "clip_margin": 0.08157634735107422,
+    "prompt_mode": "ensemble",
+    "elapsed_ms": 251.94870000268565,
+    "image_read_ms": 49.10519999975804,
+    "yolo_pipeline_ms": 93.29580000485294,
+    "yolo_inference_ms": 73.93790000060108,
+    "clip_preprocess_ms": 12.402799999108538,
+    "clip_inference_ms": 96.89780000189785,
+    "assembly_ms": 0.24709999706828967,
+    "sensor_source": "模拟"
+  }
+]

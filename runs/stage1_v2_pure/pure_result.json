@@ -1,0 +1,17 @@
+{
+  "status": 3,
+  "success": true,
+  "elapsed_wall_s": 24.457365115998982,
+  "samples": 488,
+  "start_xy": [
+    -1.6180196283385566e-05,
+    2.155648542154625e-05
+  ],
+  "end_xy": [
+    3.9645185086257344,
+    -0.015011459837435496
+  ],
+  "path_length_m": 4.344669105325206,
+  "minimum_center_to_person_m": 0.5305783226792451,
+  "note": "simulation-only pure DWA; no independent scan/odom safety arbiter; watchdog remains; ideal map/odom alignment"
+}

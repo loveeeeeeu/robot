@@ -1,0 +1,29 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "outcome": "abort_service_lost",
+  "elapsed_s": 9.11507606899977,
+  "end_xy": [
+    -4.7598093974763125e-05,
+    0.00021930276412338238
+  ],
+  "client_event_counts": {
+    "drop": 11,
+    "control": 211,
+    "request": 9
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 2,
+    "request_timeout": 1,
+    "server_busy": 8
+  },
+  "adopted_intents": {},
+  "states": {
+    "clock_stalled": 7,
+    "scan_stale": 4,
+    "nav_stale": 18,
+    "HOLD_STOP": 171,
+    "ABORT_SERVICE_LOST": 11
+  },
+  "passed": false
+}

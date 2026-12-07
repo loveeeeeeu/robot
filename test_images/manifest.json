@@ -1,0 +1,17 @@
+{
+  "origin": "AI-generated images using built-in imagegen; not photographs captured on a phone",
+  "shared_prompt": "Use case: photorealistic-natural. Generate one independent realistic casual smartphone photo, viewed at human height, for offline robot vision testing. Natural indoor lighting, ordinary Chinese university teaching building, realistic human anatomy. No text or collage.",
+  "scenes": {
+    "01_photo_open.png": "Two adult students standing together in the open center of a wide university corridor, one photographing the other with a phone.",
+    "02_photo_wall.png": "Two adult students standing close to a corridor wall taking a photo together, leaving center clear.",
+    "03_approaching.png": "One adult student walking directly toward the camera down a university corridor.",
+    "04_two_approaching.png": "A university corridor with two adult pedestrians walking toward the camera.",
+    "05_narrow_door_single.png": "A single adult standing in a narrow classroom doorway seen from the corridor.",
+    "06_narrow_door_two.png": "Two adult students standing side by side within a narrow doorway.",
+    "07_stop_corridor.png": "An adult facing camera in hallway raising an open palm to signal stop.",
+    "08_stop_door.png": "An adult by a doorway raising an open hand in a clear stop gesture.",
+    "09_empty_corridor.png": "An empty university teaching building corridor with doors along both sides.",
+    "10_two_talking.png": "Two adult students talking beside the wall in a school corridor with an unobstructed center."
+  },
+  "note": "Prompts describe intended scenes, not verified ground truth. Inspect images before using them as labels."
+}

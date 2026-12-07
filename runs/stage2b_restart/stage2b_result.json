@@ -1,0 +1,28 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "outcome": "abort_service_lost",
+  "elapsed_s": 8.513984698000002,
+  "end_xy": [
+    -4.553177329105328e-05,
+    0.00020643962399418067
+  ],
+  "client_event_counts": {
+    "drop": 5,
+    "control": 212,
+    "request": 3
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 3,
+    "mono_age": 2
+  },
+  "adopted_intents": {},
+  "states": {
+    "clock_stalled": 20,
+    "scan_stale": 4,
+    "nav_stale": 18,
+    "HOLD_STOP": 158,
+    "ABORT_SERVICE_LOST": 12
+  },
+  "passed": false
+}

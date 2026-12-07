@@ -1,0 +1,16 @@
+{
+  "n_images": 34,
+  "positives": 6,
+  "negatives": 28,
+  "by_source": {
+    "repo_synth": 6,
+    "stage2_mesh_sim": 20,
+    "gen_synth": 8
+  },
+  "notes": [
+    "HaGRID HF sample failed to load with current datasets lib",
+    "Added generated corridor stop/stand images for positive/negative balance",
+    "Sim mesh frames labeled NOT stop",
+    "Repo synthetic stop images kept as positives"
+  ]
+}

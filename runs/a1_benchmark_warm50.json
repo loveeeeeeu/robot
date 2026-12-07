@@ -1,0 +1,630 @@
+{
+  "created_utc": "2026-12-06T10:56:10.787579+00:00",
+  "image_source": "caller-supplied; default is AI-generated",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.5",
+  "torch": "2.15.0+cpu",
+  "prompt_mode": "ensemble",
+  "unique_images": 10,
+  "warmup_frames": 5,
+  "measured_frames": 50,
+  "model_load_ms": 9703.328900002816,
+  "definitions": {
+    "a1_total_ms": "read/decode + YOLO pipeline + box assembly + CLIP preprocess/inference + snapshot; excludes BGE/FAISS/VLM",
+    "yolo_inference_ms": "Ultralytics inference timer only; excludes its preprocess and postprocess",
+    "clip_inference_ms": "CLIP image encoder, normalization, text scoring and transfer to CPU; CUDA synchronized",
+    "combined_model_inference_ms": "YOLO inference timer + CLIP image encoder/scoring timer",
+    "workload": "same finite image set repeated; does not prove stability under other load"
+  },
+  "summary": {
+    "a1_total_ms": {
+      "count": 50,
+      "mean_ms": 116.20815000031143,
+      "p50_ms": 114.59069999909843,
+      "p95_ms": 128.28372999865678,
+      "max_ms": 146.40950000466546
+    },
+    "image_read_ms": {
+      "count": 50,
+      "mean_ms": 35.97497599985218,
+      "p50_ms": 35.964499998954125,
+      "p95_ms": 39.54281500264187,
+      "max_ms": 40.43039999669418
+    },
+    "yolo_pipeline_ms": {
+      "count": 50,
+      "mean_ms": 36.250566000526305,
+      "p50_ms": 35.36245000213967,
+      "p95_ms": 40.32044000377937,
+      "max_ms": 62.858900004357565
+    },
+    "yolo_inference_ms": {
+      "count": 50,
+      "mean_ms": 26.468415999552235,
+      "p50_ms": 25.559850000718143,
+      "p95_ms": 30.657344999417543,
+      "max_ms": 51.29980000492651
+    },
+    "clip_preprocess_ms": {
+      "count": 50,
+      "mean_ms": 8.884078000264708,
+      "p50_ms": 9.003800005302764,
+      "p95_ms": 9.972329999436623,
+      "max_ms": 11.692100000800565
+    },
+    "clip_inference_ms": {
+      "count": 50,
+      "mean_ms": 34.93144599968218,
+      "p50_ms": 34.040400001686066,
+      "p95_ms": 40.787169998293386,
+      "max_ms": 51.04690000007395
+    },
+    "assembly_ms": {
+      "count": 50,
+      "mean_ms": 0.16708399998606183,
+      "p50_ms": 0.1651499987929128,
+      "p95_ms": 0.20368000296002717,
+      "max_ms": 0.2443000048515387
+    },
+    "combined_model_inference_ms": {
+      "count": 50,
+      "mean_ms": 61.39986199923442,
+      "p50_ms": 59.84030000036,
+      "p95_ms": 72.9940400007763,
+      "max_ms": 85.84940000582719
+    }
+  },
+  "samples": [
+    {
+      "image": "test_images\\01_photo_open.png",
+      "a1_total_ms": 112.17559999931837,
+      "image_read_ms": 33.922100003110245,
+      "yolo_pipeline_ms": 36.11609999643406,
+      "yolo_inference_ms": 26.112599996849895,
+      "clip_preprocess_ms": 9.228300004906487,
+      "clip_inference_ms": 32.73300000000745,
+      "assembly_ms": 0.17609999486012384,
+      "combined_model_inference_ms": 58.845599996857345
+    },
+    {
+      "image": "test_images\\02_photo_wall.png",
+      "a1_total_ms": 120.98659999901429,
+      "image_read_ms": 39.19860000314657,
+      "yolo_pipeline_ms": 35.584899997047614,
+      "yolo_inference_ms": 24.509800001396798,
+      "clip_preprocess_ms": 11.692100000800565,
+      "clip_inference_ms": 34.33270000095945,
+      "assembly_ms": 0.17829999706009403,
+      "combined_model_inference_ms": 58.842500002356246
+    },
+    {
+      "image": "test_images\\03_approaching.png",
+      "a1_total_ms": 107.89249999652384,
+      "image_read_ms": 32.56790000159526,
+      "yolo_pipeline_ms": 34.10019999864744,
+      "yolo_inference_ms": 25.163799997244496,
+      "clip_preprocess_ms": 7.934599998407066,
+      "clip_inference_ms": 33.140999999886844,
+      "assembly_ms": 0.14879999798722565,
+      "combined_model_inference_ms": 58.30479999713134
+    },
+    {
+      "image": "test_images\\04_two_approaching.png",
+      "a1_total_ms": 114.05050000030315,
+      "image_read_ms": 36.20339999906719,
+      "yolo_pipeline_ms": 33.743100000720005,
+      "yolo_inference_ms": 24.866500003554393,
+      "clip_preprocess_ms": 8.679300000949297,
+      "clip_inference_ms": 35.276900001917966,
+      "assembly_ms": 0.1477999976486899,
+      "combined_model_inference_ms": 60.14340000547236
+    },
+    {
+      "image": "test_images\\05_narrow_door_single.png",
+      "a1_total_ms": 113.00710000068648,
+      "image_read_ms": 35.265099999378435,
+      "yolo_pipeline_ms": 34.568600000056904,
+      "yolo_inference_ms": 25.39969999634195,
+      "clip_preprocess_ms": 9.098700000322424,
+      "clip_inference_ms": 33.92629999871133,
+      "assembly_ms": 0.14840000221738592,
+      "combined_model_inference_ms": 59.32599999505328
+    },
+    {
+      "image": "test_images\\06_narrow_door_two.png",
+      "a1_total_ms": 112.8214000054868,
+      "image_read_ms": 36.871700001938734,
+      "yolo_pipeline_ms": 34.580699997604825,
+      "yolo_inference_ms": 24.27229999739211,
+      "clip_preprocess_ms": 9.396900000865571,
+      "clip_inference_ms": 31.727800000226125,
+      "assembly_ms": 0.2443000048515387,
+      "combined_model_inference_ms": 56.000099997618236
+    },
+    {
+      "image": "test_images\\07_stop_corridor.png",
+      "a1_total_ms": 117.9344000047422,
+      "image_read_ms": 39.52890000073239,
+      "yolo_pipeline_ms": 36.019600003783125,
+      "yolo_inference_ms": 25.558300003467593,
+      "clip_preprocess_ms": 9.162800000922289,
+      "clip_inference_ms": 33.05060000275262,
+      "assembly_ms": 0.17249999655177817,
+      "combined_model_inference_ms": 58.60890000622021
+    },
+    {
+      "image": "test_images\\08_stop_door.png",
+      "a1_total_ms": 146.40950000466546,
+      "image_read_ms": 39.922500000102445,
+      "yolo_pipeline_ms": 62.858900004357565,
+      "yolo_inference_ms": 51.29980000492651,
+      "clip_preprocess_ms": 8.92300000123214,
+      "clip_inference_ms": 34.54960000090068,
+      "assembly_ms": 0.15549999807262793,
+      "combined_model_inference_ms": 85.84940000582719
+    },
+    {
+      "image": "test_images\\09_empty_corridor.png",
+      "a1_total_ms": 129.03820000065025,
+      "image_read_ms": 37.532000002101995,
+      "yolo_pipeline_ms": 43.312399997375906,
+      "yolo_inference_ms": 34.08050000143703,
+      "clip_preprocess_ms": 8.82409999758238,
+      "clip_inference_ms": 39.216299999679904,
+      "assembly_ms": 0.1534000039100647,
+      "combined_model_inference_ms": 73.29680000111694
+    },
+    {
+      "image": "test_images\\10_two_talking.png",
+      "a1_total_ms": 113.13269999664044,
+      "image_read_ms": 35.52540000237059,
+      "yolo_pipeline_ms": 35.67240000120364,
+      "yolo_inference_ms": 25.612099998397753,
+      "clip_preprocess_ms": 8.165999999619089,
+      "clip_inference_ms": 33.59980000095675,
+      "assembly_ms": 0.16909999249037355,
+      "combined_model_inference_ms": 59.2118999993545
+    },
+    {
+      "image": "test_images\\01_photo_open.png",
+      "a1_total_ms": 114.60649999935413,
+      "image_read_ms": 34.621500002685934,
+      "yolo_pipeline_ms": 34.91849999409169,
+      "yolo_inference_ms": 26.250299997627735,
+      "clip_preprocess_ms": 8.590400000684895,
+      "clip_inference_ms": 36.26989999611396,
+      "assembly_ms": 0.20620000577764586,
+      "combined_model_inference_ms": 62.5201999937417
+    },
+    {
+      "image": "test_images\\02_photo_wall.png",
+      "a1_total_ms": 118.83959999977378,
+      "image_read_ms": 39.554200004204176,
+      "yolo_pipeline_ms": 36.107299994910136,
+      "yolo_inference_ms": 25.715100004163105,
+      "clip_preprocess_ms": 9.013500006403774,
+      "clip_inference_ms": 33.99209999770392,
+      "assembly_ms": 0.17249999655177817,
+      "combined_model_inference_ms": 59.70720000186702
+    },
+    {
+      "image": "test_images\\03_approaching.png",
+      "a1_total_ms": 102.99259999737842,
+      "image_read_ms": 32.404800003860146,
+      "yolo_pipeline_ms": 33.571499996469356,
+      "yolo_inference_ms": 24.301700002979487,
+      "clip_preprocess_ms": 9.050699998624623,
+      "clip_inference_ms": 27.813400003651623,
+      "assembly_ms": 0.15219999477267265,
+      "combined_model_inference_ms": 52.11510000663111
+    },
+    {
+      "image": "test_images\\04_two_approaching.png",
+      "a1_total_ms": 114.49569999967935,
+      "image_read_ms": 35.81319999648258,
+      "yolo_pipeline_ms": 35.22260000318056,
+      "yolo_inference_ms": 25.359799998113886,
+      "clip_preprocess_ms": 8.016499996301718,
+      "clip_inference_ms": 35.286600003018975,
+      "assembly_ms": 0.1568000006955117,
+      "combined_model_inference_ms": 60.64640000113286
+    },
+    {
+      "image": "test_images\\05_narrow_door_single.png",
+      "a1_total_ms": 113.19109999749344,
+      "image_read_ms": 32.765899995865766,
+      "yolo_pipeline_ms": 37.08159999951022,
+      "yolo_inference_ms": 25.454700000409503,
+      "clip_preprocess_ms": 8.032300000195391,
+      "clip_inference_ms": 35.17580000334419,
+      "assembly_ms": 0.13549999857787043,
+      "combined_model_inference_ms": 60.630500003753696
+    },
+    {
+      "image": "test_images\\06_narrow_door_two.png",
+      "a1_total_ms": 108.97870000189869,
+      "image_read_ms": 33.47899999789661,
+      "yolo_pipeline_ms": 34.00850000616629,
+      "yolo_inference_ms": 24.87699999619508,
+      "clip_preprocess_ms": 9.410899998329114,
+      "clip_inference_ms": 31.918200002110098,
+      "assembly_ms": 0.16209999739658087,
+      "combined_model_inference_ms": 56.79519999830518
+    },
+    {
+      "image": "test_images\\07_stop_corridor.png",
+      "a1_total_ms": 119.41970000043511,
+      "image_read_ms": 36.641999999119435,
+      "yolo_pipeline_ms": 34.18699999747332,
+      "yolo_inference_ms": 25.22379999572877,
+      "clip_preprocess_ms": 9.133700004895218,
+      "clip_inference_ms": 39.309100000537,
+      "assembly_ms": 0.14789999841013923,
+      "combined_model_inference_ms": 64.53289999626577
+    },
+    {
+      "image": "test_images\\08_stop_door.png",
+      "a1_total_ms": 120.4520000028424,
+      "image_read_ms": 37.425499998789746,
+      "yolo_pipeline_ms": 39.15640000195708,
+      "yolo_inference_ms": 29.73789999668952,
+      "clip_preprocess_ms": 8.975999997346662,
+      "clip_inference_ms": 34.73919999669306,
+      "assembly_ms": 0.15490000805584714,
+      "combined_model_inference_ms": 64.47709999338258
+    },
+    {
+      "image": "test_images\\09_empty_corridor.png",
+      "a1_total_ms": 113.6119000002509,
+      "image_read_ms": 37.34220000478672,
+      "yolo_pipeline_ms": 32.57060000032652,
+      "yolo_inference_ms": 22.200199993676506,
+      "clip_preprocess_ms": 9.69479999912437,
+      "clip_inference_ms": 33.803699996497016,
+      "assembly_ms": 0.20059999951627105,
+      "combined_model_inference_ms": 56.00389999017352
+    },
+    {
+      "image": "test_images\\10_two_talking.png",
+      "a1_total_ms": 115.10989999806043,
+      "image_read_ms": 35.28189999633469,
+      "yolo_pipeline_ms": 36.76660000201082,
+      "yolo_inference_ms": 26.71600000030594,
+      "clip_preprocess_ms": 8.772199995291885,
+      "clip_inference_ms": 34.088700005668215,
+      "assembly_ms": 0.20049999875482172,
+      "combined_model_inference_ms": 60.804700005974155
+    },
+    {
+      "image": "test_images\\01_photo_open.png",
+      "a1_total_ms": 107.94479999458417,
+      "image_read_ms": 32.79949999705423,
+      "yolo_pipeline_ms": 32.466199998452794,
+      "yolo_inference_ms": 23.30989999609301,
+      "clip_preprocess_ms": 8.109599999443162,
+      "clip_inference_ms": 34.41919999750098,
+      "assembly_ms": 0.1503000021330081,
+      "combined_model_inference_ms": 57.72909999359399
+    },
+    {
+      "image": "test_images\\02_photo_wall.png",
+      "a1_total_ms": 127.36159999622032,
+      "image_read_ms": 37.42099999362836,
+      "yolo_pipeline_ms": 38.398200005758554,
+      "yolo_inference_ms": 29.417199999443255,
+      "clip_preprocess_ms": 8.165200000803452,
+      "clip_inference_ms": 43.2068000009167,
+      "assembly_ms": 0.17039999511325732,
+      "combined_model_inference_ms": 72.62400000035996
+    },
+    {
+      "image": "test_images\\03_approaching.png",
+      "a1_total_ms": 114.36030000186292,
+      "image_read_ms": 34.16809999907855,
+      "yolo_pipeline_ms": 35.28370000276482,
+      "yolo_inference_ms": 26.401099996292032,
+      "clip_preprocess_ms": 9.050399996340275,
+      "clip_inference_ms": 35.68720000475878,
+      "assembly_ms": 0.170899998920504,
+      "combined_model_inference_ms": 62.08830000105081
+    },
+    {
+      "image": "test_images\\04_two_approaching.png",
+      "a1_total_ms": 135.62220000312664,
+      "image_read_ms": 37.15189999638824,
+      "yolo_pipeline_ms": 37.03900000255089,
+      "yolo_inference_ms": 26.90660000371281,
+      "clip_preprocess_ms": 10.199399999692105,
+      "clip_inference_ms": 51.04690000007395,
+      "assembly_ms": 0.18500000442145392,
+      "combined_model_inference_ms": 77.95350000378676
+    },
+    {
+      "image": "test_images\\05_narrow_door_single.png",
+      "a1_total_ms": 124.68050000461517,
+      "image_read_ms": 33.958500003791414,
+      "yolo_pipeline_ms": 39.17189999629045,
+      "yolo_inference_ms": 29.511200002161786,
+      "clip_preprocess_ms": 9.401199997228105,
+      "clip_inference_ms": 41.996499996457715,
+      "assembly_ms": 0.15240001084748656,
+      "combined_model_inference_ms": 71.5076999986195
+    },
+    {
+      "image": "test_images\\06_narrow_door_two.png",
+      "a1_total_ms": 117.59090000123251,
+      "image_read_ms": 35.19780000351602,
+      "yolo_pipeline_ms": 34.79130000050645,
+      "yolo_inference_ms": 25.369499999214895,
+      "clip_preprocess_ms": 8.893000005627982,
+      "clip_inference_ms": 38.53779999917606,
+      "assembly_ms": 0.17099999240599573,
+      "combined_model_inference_ms": 63.907299998390954
+    },
+    {
+      "image": "test_images\\07_stop_corridor.png",
+      "a1_total_ms": 115.6635000006645,
+      "image_read_ms": 38.36849999788683,
+      "yolo_pipeline_ms": 35.60260000085691,
+      "yolo_inference_ms": 25.805599994782824,
+      "clip_preprocess_ms": 8.994100004201755,
+      "clip_inference_ms": 32.504999995580874,
+      "assembly_ms": 0.19330000213813037,
+      "combined_model_inference_ms": 58.3105999903637
+    },
+    {
+      "image": "test_images\\08_stop_door.png",
+      "a1_total_ms": 120.10869999357965,
+      "image_read_ms": 37.62869999627583,
+      "yolo_pipeline_ms": 39.92799999832641,
+      "yolo_inference_ms": 29.92420000373386,
+      "clip_preprocess_ms": 8.202600001823157,
+      "clip_inference_ms": 34.214899998914916,
+      "assembly_ms": 0.13449999823933467,
+      "combined_model_inference_ms": 64.13910000264877
+    },
+    {
+      "image": "test_images\\09_empty_corridor.png",
+      "a1_total_ms": 116.72360000375193,
+      "image_read_ms": 36.90730000380427,
+      "yolo_pipeline_ms": 31.90549999999348,
+      "yolo_inference_ms": 21.52349999960279,
+      "clip_preprocess_ms": 9.238700004061684,
+      "clip_inference_ms": 38.53269999672193,
+      "assembly_ms": 0.13939999917056412,
+      "combined_model_inference_ms": 60.05619999632472
+    },
+    {
+      "image": "test_images\\10_two_talking.png",
+      "a1_total_ms": 112.70199999853503,
+      "image_read_ms": 35.6026999943424,
+      "yolo_pipeline_ms": 35.46500000084052,
+      "yolo_inference_ms": 26.337199997215066,
+      "clip_preprocess_ms": 8.182199999282602,
+      "clip_inference_ms": 33.27709999575745,
+      "assembly_ms": 0.17500000831205398,
+      "combined_model_inference_ms": 59.61429999297252
+    },
+    {
+      "image": "test_images\\01_photo_open.png",
+      "a1_total_ms": 115.94560000230558,
+      "image_read_ms": 33.93320000031963,
+      "yolo_pipeline_ms": 40.57370000373339,
+      "yolo_inference_ms": 31.07309999904828,
+      "clip_preprocess_ms": 10.20089999656193,
+      "clip_inference_ms": 31.018200003018137,
+      "assembly_ms": 0.2195999986724928,
+      "combined_model_inference_ms": 62.09130000206642
+    },
+    {
+      "image": "test_images\\02_photo_wall.png",
+      "a1_total_ms": 114.57489999884274,
+      "image_read_ms": 37.121000001206994,
+      "yolo_pipeline_ms": 34.31730000011157,
+      "yolo_inference_ms": 24.667999998200685,
+      "clip_preprocess_ms": 9.080900003027637,
+      "clip_inference_ms": 33.87759999895934,
+      "assembly_ms": 0.17809999553719535,
+      "combined_model_inference_ms": 58.545599997160025
+    },
+    {
+      "image": "test_images\\03_approaching.png",
+      "a1_total_ms": 111.33910000353353,
+      "image_read_ms": 33.59350000391714,
+      "yolo_pipeline_ms": 35.14700000232551,
+      "yolo_inference_ms": 25.959099999454338,
+      "clip_preprocess_ms": 9.196700004395097,
+      "clip_inference_ms": 33.23129999625962,
+      "assembly_ms": 0.170599996636156,
+      "combined_model_inference_ms": 59.19039999571396
+    },
+    {
+      "image": "test_images\\04_two_approaching.png",
+      "a1_total_ms": 113.13810000137892,
+      "image_read_ms": 36.19530000287341,
+      "yolo_pipeline_ms": 35.32170000107726,
+      "yolo_inference_ms": 26.413600004161708,
+      "clip_preprocess_ms": 8.18499999877531,
+      "clip_inference_ms": 33.271499996772036,
+      "assembly_ms": 0.16460000188089907,
+      "combined_model_inference_ms": 59.685100000933744
+    },
+    {
+      "image": "test_images\\05_narrow_door_single.png",
+      "a1_total_ms": 114.82869999599643,
+      "image_read_ms": 34.74109999660868,
+      "yolo_pipeline_ms": 37.258500000461936,
+      "yolo_inference_ms": 26.7496000014944,
+      "clip_preprocess_ms": 9.26890000118874,
+      "clip_inference_ms": 33.394500002032146,
+      "assembly_ms": 0.16569999570492655,
+      "combined_model_inference_ms": 60.144100003526546
+    },
+    {
+      "image": "test_images\\06_narrow_door_two.png",
+      "a1_total_ms": 116.05989999952726,
+      "image_read_ms": 34.47839999716962,
+      "yolo_pipeline_ms": 39.2924000043422,
+      "yolo_inference_ms": 28.73189999809256,
+      "clip_preprocess_ms": 8.024199996725656,
+      "clip_inference_ms": 34.10280000389321,
+      "assembly_ms": 0.16209999739658087,
+      "combined_model_inference_ms": 62.834700001985766
+    },
+    {
+      "image": "test_images\\07_stop_corridor.png",
+      "a1_total_ms": 113.13240000163205,
+      "image_read_ms": 35.852799999702256,
+      "yolo_pipeline_ms": 34.78290000202833,
+      "yolo_inference_ms": 25.561399997968692,
+      "clip_preprocess_ms": 8.810100000118837,
+      "clip_inference_ms": 33.53100000094855,
+      "assembly_ms": 0.15559999883407727,
+      "combined_model_inference_ms": 59.092399998917244
+    },
+    {
+      "image": "test_images\\08_stop_door.png",
+      "a1_total_ms": 122.7560999977868,
+      "image_read_ms": 40.43039999669418,
+      "yolo_pipeline_ms": 40.01090000383556,
+      "yolo_inference_ms": 30.14919999986887,
+      "clip_preprocess_ms": 8.06919999740785,
+      "clip_inference_ms": 34.09359999932349,
+      "assembly_ms": 0.1520000005257316,
+      "combined_model_inference_ms": 64.24279999919236
+    },
+    {
+      "image": "test_images\\09_empty_corridor.png",
+      "a1_total_ms": 113.13910000171745,
+      "image_read_ms": 36.411699999007396,
+      "yolo_pipeline_ms": 33.360400004312396,
+      "yolo_inference_ms": 22.901000003912486,
+      "clip_preprocess_ms": 9.549099995638244,
+      "clip_inference_ms": 33.663200003502425,
+      "assembly_ms": 0.15469999925699085,
+      "combined_model_inference_ms": 56.56420000741491
+    },
+    {
+      "image": "test_images\\10_two_talking.png",
+      "a1_total_ms": 108.09210000297753,
+      "image_read_ms": 35.08400000282563,
+      "yolo_pipeline_ms": 32.122500000696164,
+      "yolo_inference_ms": 23.37249999982305,
+      "clip_preprocess_ms": 8.04960000095889,
+      "clip_inference_ms": 32.68039999966277,
+      "assembly_ms": 0.15559999883407727,
+      "combined_model_inference_ms": 56.05289999948582
+    },
+    {
+      "image": "test_images\\01_photo_open.png",
+      "a1_total_ms": 111.96519999793964,
+      "image_read_ms": 34.6780999971088,
+      "yolo_pipeline_ms": 35.40320000320207,
+      "yolo_inference_ms": 24.58710000064457,
+      "clip_preprocess_ms": 9.071299995412119,
+      "clip_inference_ms": 32.63080000033369,
+      "assembly_ms": 0.18180000188294798,
+      "combined_model_inference_ms": 57.21790000097826
+    },
+    {
+      "image": "test_images\\02_photo_wall.png",
+      "a1_total_ms": 118.97480000334326,
+      "image_read_ms": 39.29520000383491,
+      "yolo_pipeline_ms": 34.130699998058844,
+      "yolo_inference_ms": 23.794599997927435,
+      "clip_preprocess_ms": 9.195400001772214,
+      "clip_inference_ms": 36.17880000092555,
+      "assembly_ms": 0.17469999875174835,
+      "combined_model_inference_ms": 59.97339999885298
+    },
+    {
+      "image": "test_images\\03_approaching.png",
+      "a1_total_ms": 107.35809999459889,
+      "image_read_ms": 32.788099997560494,
+      "yolo_pipeline_ms": 34.91260000009788,
+      "yolo_inference_ms": 23.751299995637964,
+      "clip_preprocess_ms": 7.9996999993454665,
+      "clip_inference_ms": 31.509599997662008,
+      "assembly_ms": 0.1480999999330379,
+      "combined_model_inference_ms": 55.26089999329997
+    },
+    {
+      "image": "test_images\\04_two_approaching.png",
+      "a1_total_ms": 116.95520000648685,
+      "image_read_ms": 36.83170000294922,
+      "yolo_pipeline_ms": 34.32969999994384,
+      "yolo_inference_ms": 25.023399997735396,
+      "clip_preprocess_ms": 9.123900003032759,
+      "clip_inference_ms": 36.48109999630833,
+      "assembly_ms": 0.18880000425269827,
+      "combined_model_inference_ms": 61.50449999404373
+    },
+    {
+      "image": "test_images\\05_narrow_door_single.png",
+      "a1_total_ms": 110.13829999865266,
+      "image_read_ms": 34.90159999637399,
+      "yolo_pipeline_ms": 33.80309999920428,
+      "yolo_inference_ms": 24.863200000254437,
+      "clip_preprocess_ms": 7.987700002558995,
+      "clip_inference_ms": 33.29379999922821,
+      "assembly_ms": 0.15210000128718093,
+      "combined_model_inference_ms": 58.15699999948265
+    },
+    {
+      "image": "test_images\\06_narrow_door_two.png",
+      "a1_total_ms": 116.45570000109728,
+      "image_read_ms": 34.06399999948917,
+      "yolo_pipeline_ms": 35.79560000071069,
+      "yolo_inference_ms": 26.86589999939315,
+      "clip_preprocess_ms": 9.130999998888,
+      "clip_inference_ms": 37.29919999750564,
+      "assembly_ms": 0.16590000450378284,
+      "combined_model_inference_ms": 64.16509999689879
+    },
+    {
+      "image": "test_images\\07_stop_corridor.png",
+      "a1_total_ms": 118.83300000044983,
+      "image_read_ms": 36.19610000168905,
+      "yolo_pipeline_ms": 36.06919999583624,
+      "yolo_inference_ms": 26.087500002176967,
+      "clip_preprocess_ms": 9.191299999656621,
+      "clip_inference_ms": 37.198499994701706,
+      "assembly_ms": 0.1779000085662119,
+      "combined_model_inference_ms": 63.28599999687867
+    },
+    {
+      "image": "test_images\\08_stop_door.png",
+      "a1_total_ms": 119.69410000165226,
+      "image_read_ms": 38.255699997534975,
+      "yolo_pipeline_ms": 39.17399999772897,
+      "yolo_inference_ms": 29.444400002830662,
+      "clip_preprocess_ms": 8.282800001325086,
+      "clip_inference_ms": 33.83649999886984,
+      "assembly_ms": 0.14510000619338825,
+      "combined_model_inference_ms": 63.2809000017005
+    },
+    {
+      "image": "test_images\\09_empty_corridor.png",
+      "a1_total_ms": 110.86320000322303,
+      "image_read_ms": 36.74889999820152,
+      "yolo_pipeline_ms": 30.082800003583543,
+      "yolo_inference_ms": 21.26719999796478,
+      "clip_preprocess_ms": 8.263600000645965,
+      "clip_inference_ms": 35.6270999982371,
+      "assembly_ms": 0.14080000255489722,
+      "combined_model_inference_ms": 56.89429999620188
+    },
+    {
+      "image": "test_images\\10_two_talking.png",
+      "a1_total_ms": 114.25959999905899,
+      "image_read_ms": 36.07619999820599,
+      "yolo_pipeline_ms": 36.44120000535622,
+      "yolo_inference_ms": 24.938900001870934,
+      "clip_preprocess_ms": 9.289400004490744,
+      "clip_inference_ms": 32.27799999876879,
+      "assembly_ms": 0.17479999223724008,
+      "combined_model_inference_ms": 57.216900000639725
+    }
+  ]
+}

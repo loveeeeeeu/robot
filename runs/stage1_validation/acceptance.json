@@ -1,0 +1,83 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "faults": {
+    "scan": {
+      "override_after_s": 0.7644379190001018,
+      "zero_command_after_s": 0.7644741019998946,
+      "odom_stopped_after_s": 1.2270775840001988
+    },
+    "odom": {
+      "override_after_s": 0.8244371779996982,
+      "zero_command_after_s": 0.8445276479997119,
+      "odom_stopped_after_s": 1.1259038160001182
+    },
+    "nav": {
+      "override_after_s": 0.7441661800003203,
+      "zero_command_after_s": 0.7441725500002576,
+      "odom_stopped_after_s": 0.96548821100032
+    }
+  },
+  "cmd_vel_publishers": [
+    "/base_command_watchdog"
+  ],
+  "baseline": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 24.938160376999804
+  },
+  "stop_hold": true,
+  "slow": {
+    "nav_v": 0.2199999988079071,
+    "nav_w": -0.3721981346607209,
+    "cmd_v": 0.08,
+    "cmd_w": -0.13485091455877327,
+    "within_cap": true
+  },
+  "manual": {
+    "state": 3,
+    "text": "Goal reached.",
+    "elapsed_wall_s": 21.63399491300015
+  },
+  "sigkill": {
+    "zero_command_after_s": 0.28161289200033934,
+    "odom_stopped_after_s": 0.44235770000022967,
+    "physical_stop_within_0_5s": true
+  },
+  "control_period_s": {
+    "count": 1515,
+    "median": 0.05010541599995122,
+    "p95": 0.0501957799997399,
+    "max": 0.050383019000037166,
+    "observed_over_75ms": 0
+  },
+  "trajectory": {
+    "baseline": {
+      "samples": 506,
+      "duration_wall_s": 25.316796188000353,
+      "start_xy": [
+        -0.002696415766725988,
+        -3.165574655930695e-05
+      ],
+      "end_xy": [
+        3.9902026667369537,
+        -0.011873552619158737
+      ],
+      "path_length_m": 4.376770991503012
+    },
+    "manual": {
+      "samples": 535,
+      "duration_wall_s": 26.771062513999823,
+      "start_xy": [
+        0.00017074280423580706,
+        2.7636086176364975e-05
+      ],
+      "end_xy": [
+        3.9900965330709717,
+        -0.0137758455352542
+      ],
+      "path_length_m": 4.371947996888554
+    }
+  },
+  "passed": true
+}

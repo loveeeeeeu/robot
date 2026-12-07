@@ -1,0 +1,290 @@
+{
+  "created_utc": "2026-12-07T05:48:07.457999+00:00",
+  "mode": "real",
+  "gate_s": 3.0,
+  "static_gate_s": 7.0,
+  "frames": 12,
+  "hold_frames": 6,
+  "note": "combo=打热/少打/打对/复用+待决策慢行；慢行/停车时采用 static_gate_s 墙钟上限（仍假设位移很小）；naive=几乎每空闲帧都打",
+  "results": [
+    {
+      "policy": "naive",
+      "frames": 12,
+      "warmup_calls": 0,
+      "calls": 12,
+      "skips": 0,
+      "accepted": 11,
+      "accepted_via_static_extension": 10,
+      "discarded_over_gate": 1,
+      "acceptance_rate": 0.9167,
+      "first_accepted_at_s": 3.271,
+      "preemptive_slow_ticks": 12,
+      "usable_frame_hits": 11,
+      "usable_ratio_approx": 0.9167,
+      "gate_s": 3.0,
+      "static_gate_s": 7.0,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 15.796,
+          "adopted": false,
+          "adopt_reason": "mono_age",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.1,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 3.171,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.2,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 3.479,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.3,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 3.249,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.4,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 3.213,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.5,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 3.831,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.6,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 3.077,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        },
+        {
+          "t": 0.7,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 3.237,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        },
+        {
+          "t": 0.8,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 2.94,
+          "adopted": true,
+          "adopt_reason": "ok",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        },
+        {
+          "t": 0.9,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 3.261,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        },
+        {
+          "t": 1.0,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 3.128,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        },
+        {
+          "t": 1.1,
+          "event": "call",
+          "image": "02_photo_wall.png",
+          "latency_s": 3.141,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "走廊单人迎面"
+        }
+      ]
+    },
+    {
+      "policy": "combo",
+      "frames": 12,
+      "warmup_calls": 1,
+      "calls": 1,
+      "skips": 11,
+      "accepted": 1,
+      "accepted_via_static_extension": 1,
+      "discarded_over_gate": 0,
+      "acceptance_rate": 1.0,
+      "first_accepted_at_s": 4.499,
+      "preemptive_slow_ticks": 12,
+      "usable_frame_hits": 12,
+      "usable_ratio_approx": 1.0,
+      "gate_s": 3.0,
+      "static_gate_s": 7.0,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "warmup",
+          "latency_s": 5.014,
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.0,
+          "event": "call",
+          "image": "01_photo_open.png",
+          "latency_s": 4.499,
+          "adopted": true,
+          "adopt_reason": "ok_static",
+          "age_limit_s": 7.0,
+          "static_context": true,
+          "intent": "SLOW_DOWN",
+          "person_count": 2,
+          "clip_top1": "双人拍照空旷"
+        },
+        {
+          "t": 0.1,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.2,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.3,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.4,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.5,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "01_photo_open.png"
+        },
+        {
+          "t": 0.6,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        },
+        {
+          "t": 0.7,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        },
+        {
+          "t": 0.8,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        },
+        {
+          "t": 0.9,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        },
+        {
+          "t": 1.0,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        },
+        {
+          "t": 1.1,
+          "event": "skip",
+          "reason": "min_interval",
+          "image": "02_photo_wall.png"
+        }
+      ]
+    }
+  ]
+}

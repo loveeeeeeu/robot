@@ -1,0 +1,22 @@
+{
+  "goal_map_m": [
+    4.0,
+    0.0
+  ],
+  "status": 3,
+  "status_text": "Goal reached.",
+  "succeeded": true,
+  "elapsed_wall_s": 21.628130331999955,
+  "start_odom_m": [
+    -1.1472430812679152e-05,
+    2.1187136569972185e-05
+  ],
+  "end_odom_m": [
+    3.9863287493853816,
+    -0.007443812233199849
+  ],
+  "odometry_samples": 660,
+  "odom_path_length_m": 4.18882560438447,
+  "minimum_center_to_obstacle_box_m": 0.5805901896941023,
+  "limitations": "simulated ground-truth map/odom alignment; static obstacle; odometry-based distance; no camera, pedestrians, social controller or real robot"
+}

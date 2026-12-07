@@ -1,0 +1,36 @@
+{
+  "sim_only": true,
+  "image": "D:\\论文框架代码\\runs\\human_actor_batch_fresh\\frame_09.png",
+  "elapsed_s": 3.283083699992858,
+  "over_3s": true,
+  "decision": {
+    "intent": "STOP",
+    "action_speed": "STOP",
+    "direction": "STRAIGHT",
+    "reason": "行人举手示意停止，依据L1静态礼仪需立即原地制动并等待放行信号",
+    "source": "qwen_vl",
+    "model": "qwen3-vl-plus",
+    "person_count": 1,
+    "persons": [
+      {
+        "xyxy": [
+          168.87,
+          30.98,
+          275.41,
+          239.3
+        ],
+        "confidence": 0.9256,
+        "position": "右"
+      }
+    ],
+    "clip_top1": "行人举手停止",
+    "clip_top2": "走廊单人迎面",
+    "clip_margin": 0.008163660764694214,
+    "cache_gate": "clip_margin_below_threshold",
+    "cache_similarity": 0.0,
+    "perception_ms": 204.78970000112895,
+    "routing_ms": 10.966500005451962,
+    "a2_ms": 3064.376900001662
+  },
+  "note": "One image only; standalone host timing excludes ROS and network transfer."
+}

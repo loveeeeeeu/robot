@@ -1,0 +1,25 @@
+{
+  "pure": {
+    "near_goal_cmd_angular_peak_rad_s": 0.6549798862168997,
+    "near_goal_turn_reversals_above_0_2_rad_s": 1,
+    "turn_sign_sequence": [
+      1,
+      -1
+    ],
+    "minimum_odom_center_to_person_center_m": 0.5305783226792451,
+    "minimum_odom_center_to_box_m": 0.6541306760061045,
+    "minimum_odom_center_to_wall_m": 0.41293689788324583
+  },
+  "manual": {
+    "near_goal_cmd_angular_peak_rad_s": 0.45036095092827766,
+    "near_goal_turn_reversals_above_0_2_rad_s": 1,
+    "turn_sign_sequence": [
+      1,
+      -1
+    ],
+    "minimum_odom_center_to_person_center_m": 0.5404422620705881,
+    "minimum_odom_center_to_box_m": 0.6585995333821991,
+    "minimum_odom_center_to_wall_m": 0.4047771899611555
+  },
+  "note": "Odometry geometry proxy only, not contact detection or a safety guarantee; sign-change metric is exploratory."
+}

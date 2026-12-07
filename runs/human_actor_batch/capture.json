@@ -1,0 +1,64 @@
+{
+  "rgb_stamp": 2.4,
+  "depth_stamp": 2.724,
+  "scan_stamp": 2.795,
+  "rgb_size": [
+    320,
+    240
+  ],
+  "person_position": [
+    1.5,
+    -0.25,
+    0.0
+  ],
+  "person_spawned": true,
+  "robot_spawned": true,
+  "frames": [
+    {
+      "path": "mesh_rgb.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_01.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_02.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_03.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_04.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_05.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_06.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_07.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_08.png",
+      "stamp": 2.4
+    },
+    {
+      "path": "frame_09.png",
+      "stamp": 2.4
+    }
+  ],
+  "note": "snapshot only; image, depth, and scan are not synchronized",
+  "actor_position": [
+    1.5000000003897185,
+    -0.14143706443228454,
+    1.02354803875969
+  ]
+}

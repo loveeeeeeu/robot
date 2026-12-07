@@ -1,0 +1,25 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "checks": {
+    "on_time_clear": true,
+    "delay_dropped_mono_age": true,
+    "old_seq": true,
+    "future_seq": true,
+    "wrong_episode": true,
+    "old_episode_in_flight": true,
+    "pause_clock_and_mono": true,
+    "reset_old_epoch": true,
+    "slow_duplicate_clear_and_recovery": true,
+    "stop_disconnect_abort": true
+  },
+  "delay_period_s": {
+    "count": 99,
+    "p50": 0.050118056999053806,
+    "p95": 0.05019122299927403,
+    "max": 0.05029301400099939,
+    "over_75ms": 0
+  },
+  "duplicate_frame_drop_reason": "frame_or_pose_unavailable",
+  "passed": true
+}

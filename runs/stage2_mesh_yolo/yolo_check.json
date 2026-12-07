@@ -1,0 +1,19 @@
+{
+  "file": "runs\\stage2_mesh_yolo\\rgb.png",
+  "person_count": 1,
+  "persons": [
+    {
+      "xyxy": [
+        177.81,
+        171.6,
+        319.3,
+        239.85
+      ],
+      "confidence": 0.8368,
+      "position": "右"
+    }
+  ],
+  "clip_top1": "行人举手停止",
+  "clip_margin": 0.019692152738571167,
+  "conflict": false
+}

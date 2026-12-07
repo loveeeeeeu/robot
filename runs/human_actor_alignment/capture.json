@@ -1,0 +1,22 @@
+{
+  "rgb_stamp": 2.401,
+  "depth_stamp": 2.749,
+  "scan_stamp": 2.795,
+  "rgb_size": [
+    320,
+    240
+  ],
+  "person_position": [
+    1.5,
+    -0.25,
+    0.0
+  ],
+  "person_spawned": true,
+  "robot_spawned": true,
+  "note": "snapshot only; image, depth, and scan are not synchronized",
+  "actor_position": [
+    1.5000000003897185,
+    -0.14143706443228454,
+    1.02354803875969
+  ]
+}
