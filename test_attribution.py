@@ -36,7 +36,9 @@ class AttributionTests(unittest.TestCase):
         summary = summarize_window(window, close_reason="intent_expired_or_clear", now_mono=1.0)
         self.assertTrue(summary["attributable"])
         self.assertTrue(summary["physical_ok"])
-        self.assertEqual(summary["social_compliance"], "compliant")
+        self.assertEqual(summary["social_compliance"], "unknown")
+        self.assertIsNone(summary["min_human_dist_m"])
+        self.assertEqual(summary["front_distance_proxy"], "compliant")
 
     def test_empty_window_not_attributable(self):
         window = ExecutionWindow("e", 0, 3, "SLOW_DOWN", 0.0)
@@ -44,12 +46,12 @@ class AttributionTests(unittest.TestCase):
         self.assertFalse(summary["attributable"])
         self.assertFalse(summary["completed"])
 
-    def test_front_clear_window_compliant_and_completed(self):
+    def test_front_clear_does_not_prove_social_compliance(self):
         window = ExecutionWindow("e", 0, 4, "SLOW_DOWN", 0.0)
         for i in range(50):
             window.sample(mono=0.05 * i, v=0.08, front_min_m=None, state="ACTIVE_INTENT", substate="SLOW_DOWN")
         summary = summarize_window(window, close_reason="intent_expired_or_clear", now_mono=2.5)
-        self.assertEqual(summary["social_compliance"], "compliant")
+        self.assertEqual(summary["social_compliance"], "unknown")
         self.assertTrue(summary["front_clear"])
         self.assertTrue(summary["completed"])
 
@@ -64,7 +66,23 @@ class AttributionTests(unittest.TestCase):
         window = ExecutionWindow("e", 0, 6, "SLOW_DOWN", 0.0)
         window.sample(mono=0.1, v=0.08, front_min_m=1.2, state="ACTIVE_INTENT", substate="SLOW_DOWN")
         summary = summarize_window(window, close_reason="intent_switch", now_mono=1.0, proxemics_m=1.5)
-        self.assertEqual(summary["anomaly_type"], "Proxemics_Violation")
+        self.assertEqual(summary["anomaly_type"], "Obstacle_Too_Close")
+
+    def test_independent_sim_geometry_and_partial_data(self):
+        window = ExecutionWindow("e", 0, 7, "SLOW_DOWN", 0.0, direction="RIGHT")
+        for i in range(61):
+            window.sample(mono=i * .05, v=.08, front_min_m=1.0, state="ACTIVE_INTENT",
+                          substate="SLOW_DOWN", simulation_geometry={
+                              "robot": [i * .05, -.8], "person": [1.5, 0],
+                              "subject": None, "heading_yaw": 0.0})
+        summary = summarize_window(window, close_reason="intent_expired_or_clear", now_mono=3.1)
+        self.assertEqual(summary["social_compliance"], "compliant")
+        self.assertEqual(summary["social_judge"], "sim_corridor_geometry_v1")
+        self.assertEqual(summary["social_evidence"]["source"], "simulation_ground_truth")
+        window.samples[-1]["simulation_geometry"] = None
+        summary = summarize_window(window, close_reason="intent_expired_or_clear", now_mono=3.1)
+        self.assertEqual(summary["social_compliance"], "unknown")
+        self.assertIsNone(summary["min_human_dist_m"])
 
     def test_proxemics_anomaly(self):
         self.assertEqual(
@@ -76,7 +94,7 @@ class AttributionTests(unittest.TestCase):
                 dt=0.05,
                 zero_vel_duration=0.0,
             ),
-            "Proxemics_Violation",
+            "Obstacle_Too_Close",
         )
 
 

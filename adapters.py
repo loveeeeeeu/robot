@@ -19,6 +19,7 @@ import os
 import re
 import threading
 import time
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -275,6 +276,7 @@ class FaissSemanticCacheStore(SemanticCacheStore):
                         direction=action.direction, speed=action.speed,
                         target_v=action.target_v, target_w=action.target_w,
                         source="FAST_CACHE", reason=f"复用已验证经验 [{eid}]",
+                        maneuver=action.maneuver,
                     )
                     return eid
             self._counter += 1
@@ -285,6 +287,7 @@ class FaissSemanticCacheStore(SemanticCacheStore):
                 target_v=action.target_v,
                 target_w=action.target_w,
                 source="FAST_CACHE",
+                maneuver=action.maneuver,
                 reason=f"复用已验证经验 [{eid}]",
             )
             self._entries[eid] = CacheEntry(
@@ -297,16 +300,16 @@ class FaissSemanticCacheStore(SemanticCacheStore):
             self._id_by_row.append(eid)
             return eid
 
+    @staticmethod
+    def scene_fields(text: str) -> tuple:
+        parts = text.split(" | ")
+        count = re.search(r"检测人数(\d+)", text)
+        topology = next((p for p in parts if p.startswith("物理拓扑:")), None)
+        return (parts[0], count.group(1) if count else None, topology)
+
     def accept_descriptor(self, descriptor: str, entry: CacheEntry) -> bool:
         """严格模式要求活动、人数和拓扑一致；仍不能证明动作可复用。"""
-        if not self.require_same_activity:
-            return True
-        def fields(text: str) -> tuple:
-            parts = text.split(" | ")
-            count = re.search(r"检测人数(\d+)", text)
-            topology = next((p for p in parts if p.startswith("物理拓扑:")), None)
-            return (parts[0], count.group(1) if count else None, topology)
-        return fields(descriptor) == fields(entry.descriptor)
+        return not self.require_same_activity or self.scene_fields(descriptor) == self.scene_fields(entry.descriptor)
 
     def evict(self, entry_id: str) -> bool:
         with self._lock:
@@ -334,6 +337,7 @@ class FaissSemanticCacheStore(SemanticCacheStore):
                             "target_w": entry.action.target_w,
                             "source": entry.action.source,
                             "reason": entry.action.reason,
+                            "maneuver": entry.action.maneuver,
                         },
                     }
                 )
@@ -352,6 +356,7 @@ class FaissSemanticCacheStore(SemanticCacheStore):
                     target_w=float(act["target_w"]),
                     source=act.get("source", "FAST_CACHE"),
                     reason=act.get("reason", ""),
+                    maneuver=act.get("maneuver"),
                 )
                 eid = item["entry_id"]
                 self._entries[eid] = CacheEntry(
@@ -383,7 +388,7 @@ class FaissDualLayerMemoryStore(DualLayerMemoryStore):
             self._l2_row_ids.append(lesson.rule_id)
 
     def retrieve_top1_each(
-        self, query_vec: Dict[str, float], l2_threshold: float = 0.45
+        self, query_vec: Dict[str, float], l2_threshold: float = 0.45, *, scene=None
     ) -> Tuple[Optional[MemoryRule], Optional[MemoryRule]]:
         with self._lock:
             best_l1 = max(
@@ -395,6 +400,10 @@ class FaissDualLayerMemoryStore(DualLayerMemoryStore):
             # 优先 VERIFIED；无匹配时才试用 CANDIDATE（由执行反馈转正或作废）；REJECTED 永不检索。
             for wanted in ("VERIFIED", "CANDIDATE"):
                 pool = [x for x in self._l2_lessons if getattr(x, "status", "VERIFIED") == wanted]
+                if scene is not None:
+                    fields = FaissSemanticCacheStore.scene_fields(scene)
+                    pool = [x for x in pool if fields[1] not in (None, "0")
+                            and fields == FaissSemanticCacheStore.scene_fields(x.scene_key)]
                 if not pool:
                     continue
                 scored = [(self.embedder.cosine_similarity(query_vec, x.vector), x) for x in pool]
@@ -468,6 +477,19 @@ class FaissDualLayerMemoryStore(DualLayerMemoryStore):
 # 3. Qwen-VL 客户端（JSON 约束 + 正则兜底 + 超时重试/降级 + 可选真图）
 # ==============================================================================
 
+def retryable_vlm_error(exc):
+    """Local contention, quota, validation and malformed output need no replay."""
+    status = getattr(exc, "status_code", None)
+    if getattr(exc, "code", None) == "server_busy" or "server_busy" in str(exc).lower():
+        return False
+    if isinstance(status, int):
+        return 500 <= status < 600
+    from openai import APIConnectionError
+    import httpx
+    return isinstance(exc, (TimeoutError, ConnectionError, APIConnectionError,
+                            httpx.TimeoutException, httpx.NetworkError, httpx.RemoteProtocolError))
+
+
 class QwenVLClient(BaseVLMClient):
     """
     通过 OpenAI 兼容接口调用阿里云百炼 Qwen / Qwen-VL。
@@ -509,6 +531,7 @@ class QwenVLClient(BaseVLMClient):
         self.model = self.text_model  # 兼容旧字段：表示「最近一次实际选用的模型」
         self.timeout_sec = timeout_sec
         self.max_retries = max_retries
+        self._request_context = threading.local()
         self.strict_vision = strict_vision
         self._client = None
         self.backend = "mock_fallback"
@@ -522,13 +545,17 @@ class QwenVLClient(BaseVLMClient):
         try:
             import httpx
             from openai import DefaultHttpxClient, OpenAI  # type: ignore
+            if DefaultHttpxClient.__mro__[1].__module__.split(".")[0]=="httpx2":
+                import httpx2 as httpx
+            self._timeout_factory=httpx.Timeout
 
             # Local TUN proxies flap when Docker reconfigures networks; a fresh connect can hang ~10s.
-            # Keep the TLS connection warm across episodes and fail fast on connect so the SDK retry fires early.
+            # Retries are owned by the explicit loop in _chat, including zero-retry pilots.
             connect_s = float(os.getenv("QWEN_CONNECT_TIMEOUT_S", "4.0"))
             keepalive_s = float(os.getenv("QWEN_KEEPALIVE_S", "90.0"))
             self._client = OpenAI(
                 api_key=self.api_key,
+                max_retries=0,
                 base_url=self.base_url,
                 timeout=httpx.Timeout(self.timeout_sec, connect=connect_s),
                 http_client=DefaultHttpxClient(limits=httpx.Limits(keepalive_expiry=keepalive_s)),
@@ -597,6 +624,16 @@ class QwenVLClient(BaseVLMClient):
             speed = "SLOW_DOWN"
         return direction, speed, reason
 
+    @contextmanager
+    def decision_budget(self, deadline):
+        """Only the current HTTP decision thread opts in. A4 remains independent."""
+        info = {"attempts": 0, "retry": None, "deadline": deadline}
+        self._request_context.info = info
+        try:
+            yield info
+        finally:
+            self._request_context.info = None
+
     def _chat(
         self,
         system_prompt: str,
@@ -618,8 +655,23 @@ class QwenVLClient(BaseVLMClient):
             user_content = user_prompt
 
         last_err: Optional[Exception] = None
-        for attempt in range(self.max_retries + 1):
+        budget = getattr(getattr(self, "_request_context", None), "info", None)
+        for attempt in range(2 if budget is not None else self.max_retries + 1):
             try:
+                extra = {}
+                if budget is not None:
+                    remaining = budget["deadline"]-time.monotonic()
+                    if remaining < .25:
+                        raise TimeoutError("decision deadline")
+                    # SDK timeouts apply per I/O phase, not to the whole call.
+                    # Leave room for a new connection on a second attempt.
+                    connect_s=min(2.4,remaining*.45) if not attempt else min(1.5,remaining*.25)
+                    budget_s=min(self.timeout_sec,remaining-(connect_s if attempt else .10))
+                    extra["timeout"] = self._timeout_factory(budget_s,connect=connect_s)
+                    budget["attempts"] += 1
+                if img is not None and model_name.lower().startswith("qwen3-vl"):
+                    # Qwen3-VL non-thinking JSON mode constrains output syntax.
+                    extra["response_format"] = {"type": "json_object"}
                 resp = self._client.chat.completions.create(
                     model=model_name,
                     messages=[
@@ -627,10 +679,22 @@ class QwenVLClient(BaseVLMClient):
                         {"role": "user", "content": user_content},
                     ],
                     temperature=0.1,
+                    **extra,
                 )
+                if budget is not None and time.monotonic()>budget["deadline"]:
+                    raise TimeoutError("response beyond decision budget")
                 return resp.choices[0].message.content or ""
             except Exception as exc:
                 last_err = exc
+                if budget is not None:
+                    if attempt or not retryable_vlm_error(exc):
+                        break
+                    if budget["deadline"]-time.monotonic() < 1.5:
+                        budget["retry"]="insufficient_budget"
+                        break
+                    budget["retry"]=type(exc).__name__
+                    time.sleep(.5)
+                    continue
                 # VL 模型不存在时：丢掉图片，降级纯文本模型继续（省返工、给明确日志）
                 err_text = str(exc).lower()
                 if not self.strict_vision and img is not None and ("model not exist" in err_text or "does not exist" in err_text):
@@ -642,8 +706,9 @@ class QwenVLClient(BaseVLMClient):
                     user_content = user_prompt + "\n（注：现场图像未能送入多模态模型，仅依据文本描述符决策。）"
                     img = None
                     continue
-                time.sleep(0.4 * (attempt + 1))
-        raise RuntimeError(f"Qwen API 调用失败: {last_err}")
+                if attempt < self.max_retries:
+                    time.sleep(0.4 * (attempt + 1))
+        raise RuntimeError(f"Qwen API 调用失败: {last_err}") from last_err
 
     def decide_social_action(
         self,
@@ -652,14 +717,52 @@ class QwenVLClient(BaseVLMClient):
         l2_lesson: Optional[str],
         image_path: Optional[str] = None,
     ) -> Tuple[str, str, str]:
+        self.last_used_l2 = None
+        self.last_photo_roles = {}
+        self.last_maneuver = None
         if self._client is None:
             if self.strict_vision:
                 raise RuntimeError("严格多模态模式需要有效的 Qwen 客户端")
             return self._fallback.decide_social_action(descriptor, l1_rule, l2_lesson, image_path)
 
+        if "TRACK_STATE=" in descriptor:
+            from ros1_nav.agent_contract import MANEUVERS
+            context=json.loads(descriptor.split("TRACK_STATE=",1)[1])
+            choices=context.get("allowed_actions")
+            selection=(
+                "仿真地图与轨迹预测两者将同时占用狭窄门洞。当前只可选 "
+                "WAIT_OUTSIDE_DOOR（停在门外让对向行人先行，连续确认通行后恢复）或 HOLD（证据不足，暂不决策）。"
+                "地图可行性约束优先于通用规则。"
+                if choices==["WAIT_OUTSIDE_DOOR","HOLD"] else
+                "KEEP_RIGHT 向右绕行，KEEP_LEFT 向左绕行，YIELD_BEHIND 等横穿者走过后从其身后通过，"
+                "WAIT_OUTSIDE_DOOR 在单向门外等待对向行人通过，STOP_GESTURE 响应明确举手，"
+                "PHOTO_BYPASS 双人拍照绕后，SLOW_STRAIGHT 直行减速。无把握用 HOLD。")
+            raw = self._chat(
+                "你是室内移动机器人的社交导航规划器。根据实拍图、地图信息和跟踪状态独立选择一个机动策略。"
+                "x 向前，y 向左，速度已扣除机器人自身运动。考虑朝向、行人未来路径、通道宽度和抢行风险。"
+                "人车中心距离至少0.65米。side_by_side_upper_bound_m_if_y_unchanged 是行人保持横向位置时，"
+                "在最窄处并行的横向距离上界，尚未扣除车宽。先判断空间可行性，再考虑通用礼仪。"
+                +("insufficient_space 中列明的方向达不到最小间距，禁止选择对应的侧绕动作。"
+                  if "insufficient_space" in context else "")
+                +selection+
+                '只输出 JSON {"maneuver":"枚举值","reason":"15字以内","used_l2":false}。'
+                "used_l2 仅在确实采用提供的教训时为 true。"
+                "若历史教训含门外等待或推荐动作 STRAIGHT/STOP，优先 WAIT_OUTSIDE_DOOR。",
+                descriptor+"\n通用礼仪 "+l1_rule+"\n历史教训 "+(l2_lesson or "无"),image_path=image_path)
+            obj = self._extract_json_obj(raw) or {}
+            name = obj.get("maneuver")
+            if not isinstance(name,str) or name not in MANEUVERS:
+                raise ValueError("invalid tracked maneuver")
+            self.last_maneuver=name
+            self.last_used_l2=bool(l2_lesson and obj.get("used_l2") is True)
+            return (*MANEUVERS[name],str(obj.get("reason",""))[:200])
         system_prompt = (
             "你是社交导航决策器。只输出一个 JSON 对象，不要 Markdown。"
-            '格式: {"direction":"LEFT|STRAIGHT|RIGHT","speed":"STOP|SLOW_DOWN|CONSTANT","reason":"..."}'
+            '格式: {"direction":"LEFT|STRAIGHT|RIGHT","speed":"STOP|SLOW_DOWN|CONSTANT","reason":"...","used_l2":true或false,'
+            '"photo_scene":"PHOTO|NOT_PHOTO|UNKNOWN","photographer_id":"PERSON_1|PERSON_2|UNKNOWN","camera_evidence":"VISIBLE|UNKNOWN"}'
+            "人物编号仅对应输入中本帧给出的检测框，只有清楚看见持手机或相机拍摄才填 PHOTO 与 VISIBLE；"
+            "缺少明确证据或编号无法对应时填 UNKNOWN，绝不根据位置猜测角色。"
+            "used_l2 仅在本次动作明确采用提供的 L2 建议时为 true；没有 L2 时必须为 false。"
             "direction 只能为 LEFT、STRAIGHT、RIGHT 之一；停车时 direction 使用 STRAIGHT，speed 使用 STOP。"
             "若提供了现场图像，请结合图像判断行人朝向、拍照视线、通道宽窄等。"
             "速度选择：仅在看见明确停车手势、行人完全堵死通道、或必须停等的社交活动（如拍照视线走廊）时使用 STOP；"
@@ -690,8 +793,12 @@ class QwenVLClient(BaseVLMClient):
                         speed = s
                         break
                 return direction, speed, raw[:120]
+            from ros1_nav.photo_roles import parse_photo_roles
+            self.last_photo_roles = parse_photo_roles(obj)
             direction_value = str(obj.get("direction", "")).upper()
             speed_value = str(obj.get("speed", "")).upper()
+            used_l2 = obj.get("used_l2")
+            self.last_used_l2 = used_l2 if isinstance(used_l2, bool) and l2_lesson else None
             if self.strict_vision and (direction_value not in {"LEFT", "STRAIGHT", "RIGHT"}
                                        and not (direction_value == "STOP" and speed_value == "STOP")
                                        or speed_value not in {"STOP", "SLOW_DOWN", "CONSTANT"}):
@@ -718,7 +825,12 @@ class QwenVLClient(BaseVLMClient):
             )
         system_prompt = (
             "你是社交导航复盘助手。只输出一个 JSON 对象："
-            '{"lesson":"一句可检索的避坑经验"}'
+            '{"lesson":"一句可检索的避坑经验","direction":"LEFT|STRAIGHT|RIGHT或null","speed":"STOP|SLOW_DOWN|CONSTANT或null"}'
+            "只有证据足以给出明确建议动作时才填写 direction 和 speed，否则两项均为 null。"
+            "若异常类型写明建议已被几何层降级为某安全机动，lesson 必须推荐该安全机动对应的 direction/speed，"
+            "禁止再推荐被拦截的原建议；迎面狭窄门洞门外等待对应 STRAIGHT/STOP。"
+            "若复盘提供两侧静态净距，且失败动作选择了较窄一侧，请给出下一次同拓扑下可试用的具体替代动作，"
+            "条件和风险写入 lesson。若另一侧也受限，不能强行建议绕行。"
             "若提供了现场图像，请结合图像中的空间关系蒸馏经验。"
         )
         user_prompt = (
@@ -729,7 +841,12 @@ class QwenVLClient(BaseVLMClient):
             raw = self._chat(system_prompt, user_prompt, image_path=image_path)
             obj = self._extract_json_obj(raw)
             if obj and obj.get("lesson"):
-                return str(obj["lesson"])
+                lesson = str(obj["lesson"])
+                direction = str(obj.get("direction", "")).upper()
+                speed = str(obj.get("speed", "")).upper()
+                if direction in {"LEFT", "STRAIGHT", "RIGHT"} and speed in {"STOP", "SLOW_DOWN", "CONSTANT"}:
+                    lesson += " [推荐动作:%s/%s]" % (direction, speed)
+                return lesson
             cleaned = raw.strip().strip('"')
             return cleaned[:200] if cleaned else self._fallback.reflect_on_anomaly(
                 descriptor, failed_action, anomaly_type, image_path

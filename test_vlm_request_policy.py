@@ -5,6 +5,13 @@ from ros1_nav.vlm_request_policy import VlmRequestPolicy
 
 
 class VlmRequestPolicyTests(unittest.TestCase):
+    def test_expired_projection_reprobes_even_after_untrusted_empty(self):
+        p = VlmRequestPolicy(mode="combo", min_interval_s=2.0, skip_untrusted_empty_reprobe=True)
+        p.note_launch(1.0)
+        p.note_response(2.0, adopted=True, person_count=0, clip_top1="空走廊",
+                        intent="SLOW_DOWN", cache_gate="clip_margin_below_threshold")
+        self.assertEqual(p.should_launch(2.5, projection_refresh_required=True), (False, "min_interval"))
+        self.assertEqual(p.should_launch(3.1, projection_refresh_required=True), (True, "projection_refresh"))
     def test_naive_always_launches(self):
         p = VlmRequestPolicy(mode="naive")
         ok, reason = p.should_launch(10.0)
@@ -122,6 +129,20 @@ class VlmRequestPolicyTests(unittest.TestCase):
         p.reset_episode()
         self.assertFalse(p.warmup_done)
         self.assertIsNone(p.last_person_count)
+
+    def test_busy_retries_only_once_and_does_not_refresh_liveness(self):
+        p = VlmRequestPolicy()
+        p.note_launch(1)
+        p.note_busy(1.1, "projection_refresh")
+        self.assertEqual(p.should_launch(1.4), (False, "busy_backoff"))
+        self.assertEqual(p.should_launch(1.6), (True, "busy_retry"))
+        p.note_launch(1.6)
+        p.note_busy(1.7, "busy_retry")
+        self.assertEqual(p.should_launch(2.2), (False, "min_interval"))
+        self.assertIsNone(p.last_accept_mono)
+        p.note_busy(3, "bootstrap")
+        p.reset_episode()
+        self.assertIsNone(p.busy_retry_at)
 
 
 if __name__ == "__main__":

@@ -51,6 +51,7 @@ class VlmRequestPolicy:
     last_person_count: Optional[int] = None
     last_clip_top1: Optional[str] = None
     last_intent: Optional[str] = None
+    busy_retry_at: Optional[float] = None
 
     def reset_episode(self) -> None:
         """新 episode / clock reset：需要重新打热，清空复用状态。"""
@@ -61,9 +62,15 @@ class VlmRequestPolicy:
         self.last_clip_top1 = None
         self.last_intent = None
         self.last_cache_gate = None
+        self.busy_retry_at = None
+
+    def note_busy(self, now: float, launch_reason: str) -> None:
+        """One early retry, then return to normal rate limits. Never a valid heartbeat."""
+        self.busy_retry_at = None if launch_reason == "busy_retry" else now + .4
 
     def note_launch(self, now: float) -> None:
         self.last_launch_mono = float(now)
+        self.busy_retry_at = None
 
     def note_response(
         self,
@@ -113,10 +120,19 @@ class VlmRequestPolicy:
             intents.add("STOP")
         return intents
 
-    def should_launch(self, now: float, front_min_m: Optional[float] = None) -> Tuple[bool, str]:
+    def should_launch(self, now: float, front_min_m: Optional[float] = None,
+                      suppress_static_alignment_reprobe: bool = False,
+                      projection_refresh_required: bool = False) -> Tuple[bool, str]:
         mode = self.mode
+        if self.busy_retry_at is not None:
+            return (True, "busy_retry") if now >= self.busy_retry_at else (False, "busy_backoff")
         if mode not in {"naive", "warmup", "less", "targeted", "combo"}:
             mode = "combo"
+
+        if projection_refresh_required:
+            if self.last_launch_mono is not None and now - self.last_launch_mono < self.min_interval_s:
+                return False, "min_interval"
+            return True, "projection_refresh"
 
         if mode == "naive":
             return True, "naive_always"
@@ -146,6 +162,8 @@ class VlmRequestPolicy:
                     if not untrusted_empty:
                         return True, "empty_reprobe"
                     if front_min_m is not None and front_min_m < self.laser_reprobe_m:
+                        if suppress_static_alignment_reprobe:
+                            return False, "goal_static_wall_alignment"
                         return True, "laser_reprobe"
                     return False, "no_social_need_untrusted"
                 return False, "no_social_need"

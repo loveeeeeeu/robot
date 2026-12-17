@@ -127,7 +127,7 @@ class ReleaseFeedbackTests(unittest.TestCase):
             ("e", 0, 1): {
                 "descriptor": "d",
                 "vector": [0.0],
-                "action": SimpleNamespace(speed="SLOW_DOWN", source="SLOW_VLM_RAG", label=lambda: "x"),
+                "action": SimpleNamespace(direction="RIGHT", speed="SLOW_DOWN", source="SLOW_VLM_RAG", label=lambda: "x"),
                 "cache_entry_id": None,
                 "cache_gate": None,
                 "source": "qwen_vl",
@@ -144,6 +144,10 @@ class ReleaseFeedbackTests(unittest.TestCase):
         payload.update(extra)
         return payload
 
+    def _corridor_evidence(self):
+        return {"source": "simulation_ground_truth", "person": [1.0, 0.0],
+                "heading_yaw": 0.0, "path": [[i / 20.0, -.8] for i in range(41)]}
+
     def test_release_window_skips_cache_backfill(self):
         engine = self._engine()
         record = engine.ingest_feedback(self._payload(stop_release=True))
@@ -156,16 +160,41 @@ class ReleaseFeedbackTests(unittest.TestCase):
         self.assertTrue(record["a4_queued"])
         self.assertFalse(record["cacheable"])
 
+    def test_missing_physical_evidence_and_override_cannot_change_memory(self):
+        for payload, reason in ((self._payload(physical_ok=None), "physical_evidence_missing"),
+                                (self._payload(physical_ok="false"), "physical_evidence_missing"),
+                                (self._payload(safety_override=True), "not_attributable"),
+                                (self._payload(clock_reset=True), "not_attributable")):
+            engine = self._engine()
+            record = engine.ingest_feedback(payload)
+            self.assertEqual(record["write_skipped_reason"], reason)
+            self.assertEqual(engine.submitted, [])
+
     def test_completed_compliant_window_cacheable(self):
         engine = self._engine()
-        record = engine.ingest_feedback(self._payload(completed=True))
+        record = engine.ingest_feedback(self._payload(completed=True, social_judge="sim_corridor_geometry_v1",
+                                                      social_evidence=self._corridor_evidence()))
         self.assertTrue(record["cacheable"])
+
+    def test_unverified_compliance_is_not_cacheable(self):
+        engine = self._engine()
+        record = engine.ingest_feedback(self._payload(completed=True))
+        self.assertFalse(record["cacheable"])
+        engine = self._engine()
+        record = engine.ingest_feedback(self._payload(completed=True, social_judge="sim_corridor_geometry_v1"))
+        self.assertFalse(record["cacheable"])
 
     def test_anomaly_with_certain_label_allows_l2(self):
         engine = self._engine()
-        engine.ingest_feedback(self._payload(physical_ok=False, anomaly_type="Proxemics_Violation"))
+        engine.ingest_feedback(self._payload(completed=True, physical_ok=False, anomaly_type="Obstacle_Too_Close"))
         self.assertTrue(engine.submitted[0].is_anomaly)
         self.assertTrue(engine.submitted[0].cacheable)
+
+    def test_partial_anomaly_allows_eviction_but_not_lesson_creation(self):
+        engine = self._engine()
+        engine.ingest_feedback(self._payload(completed=False, physical_ok=False, anomaly_type="Sudden_Braking"))
+        self.assertTrue(engine.submitted[0].is_anomaly)
+        self.assertFalse(engine.submitted[0].cacheable)
 
     def test_release_window_anomaly_still_reaches_a4_uncacheable(self):
         engine = self._engine()
@@ -177,6 +206,24 @@ class ReleaseFeedbackTests(unittest.TestCase):
 
 
 class CandidateLessonTests(unittest.TestCase):
+    def test_qwen_reports_candidate_use_only_when_l2_exists(self):
+        from unittest.mock import patch
+        from adapters import QwenVLClient
+        with patch.object(QwenVLClient, "_init_client"):
+            client = QwenVLClient(strict_vision=True)
+        client._client = object()
+        client._chat = lambda *args, **kwargs: '{"direction":"RIGHT","speed":"SLOW_DOWN","reason":"依据经验","used_l2":true}'
+        client.decide_social_action("scene", "rule", "candidate", "image")
+        self.assertIs(client.last_used_l2, True)
+        client.decide_social_action("scene", "rule", None, "image")
+        self.assertIsNone(client.last_used_l2)
+
+    def test_explicit_candidate_recommendation_is_unambiguous(self):
+        from cognitive_service import candidate_recommendation
+        self.assertEqual(candidate_recommendation("绕右侧 [推荐动作:RIGHT/SLOW_DOWN]"), ("RIGHT", "SLOW_DOWN"))
+        self.assertIsNone(candidate_recommendation("建议靠右减速"))
+        self.assertIsNone(candidate_recommendation("[推荐动作:LEFT/SLOW_DOWN] [推荐动作:RIGHT/SLOW_DOWN]"))
+
     def _memory(self):
         from adapters import FaissDualLayerMemoryStore, LocalTopologyDenseEmbedder
 
@@ -197,24 +244,52 @@ class CandidateLessonTests(unittest.TestCase):
         _, lesson = memory.retrieve_top1_each(embedder.encode(scene))
         self.assertIsNone(lesson)
 
+    def test_lesson_scope_filters_before_ranking(self):
+        embedder, memory = self._memory()
+        scene = "社交活动:走廊单人迎面 | 布局:检测人数1 | 物理拓扑:走廊"
+        vec = embedder.encode(scene)
+        memory.add_l2_lesson(scene, "较宽一侧减速", status="VERIFIED")
+        self.assertIsNotNone(memory.retrieve_top1_each(vec, scene=scene)[1])
+        for mismatch in ("", scene.replace("人数1", "人数0"), scene.replace("迎面", "停等"),
+                         scene.replace("拓扑:走廊", "拓扑:门洞")):
+            self.assertIsNone(memory.retrieve_top1_each(vec, scene=mismatch)[1])
+
     def test_feedback_promotes_or_rejects_candidate(self):
         _, memory = self._memory()
         rid = memory.add_l2_lesson("社交活动:走廊单人迎面", "教训")
         feedback = ReleaseFeedbackTests()
         engine = feedback._engine()
         engine.memory = memory
-        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE")
-        record = engine.ingest_feedback(feedback._payload(completed=True))
+        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE", l2_trial_applied=True)
+        record = engine.ingest_feedback(feedback._payload(completed=True, social_judge="sim_corridor_geometry_v1",
+                                                          social_evidence=feedback._corridor_evidence()))
         self.assertEqual(record["l2_trial"], "promoted")
         self.assertEqual(memory._l2_lessons[0].status, "VERIFIED")
 
         engine = feedback._engine()
         engine.memory = memory
         memory.set_l2_status(rid, "CANDIDATE")
-        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE")
+        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE", l2_trial_applied=True)
         record = engine.ingest_feedback(feedback._payload(physical_ok=False, anomaly_type="Freezing_Deadlock"))
         self.assertEqual(record["l2_trial"], "rejected")
         self.assertEqual(memory._l2_lessons[0].status, "REJECTED")
+
+    def test_candidate_without_adoption_or_judge_remains_candidate(self):
+        _, memory = self._memory()
+        rid = memory.add_l2_lesson("scene", "rule")
+        feedback = ReleaseFeedbackTests()
+        engine = feedback._engine()
+        engine.memory = memory
+        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE", l2_trial_applied=False)
+        record = engine.ingest_feedback(feedback._payload(completed=True, social_judge="sim_corridor_geometry_v1"))
+        self.assertEqual(record["l2_trial"], "not_proven")
+        self.assertEqual(memory._l2_lessons[0].status, "CANDIDATE")
+        engine = feedback._engine()
+        engine.memory = memory
+        engine.pending[("e", 0, 1)].update(l2_rule_id=rid, l2_status="CANDIDATE", l2_trial_applied=True)
+        record = engine.ingest_feedback(feedback._payload(completed=True))
+        self.assertEqual(record["l2_trial"], "pending_verification")
+        self.assertEqual(memory._l2_lessons[0].status, "CANDIDATE")
 
 
 if __name__ == "__main__":

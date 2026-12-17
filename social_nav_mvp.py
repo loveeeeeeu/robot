@@ -54,6 +54,10 @@ class SocialAction:
     target_w: float            # 映射后的期望角速度 w_h (rad/s)
     source: str                # FAST_CACHE 或 SLOW_VLM_RAG
     reason: str = ""
+    used_l2: Optional[bool] = None  # model self-report, not proof of causal influence
+    photo_scene: Optional[str] = None
+    photographer_index: Optional[int] = None
+    maneuver: Optional[str] = None
 
     def label(self) -> str:
         return f"Move {self.direction} with {self.speed}"
@@ -241,6 +245,8 @@ class MockVLMClient(BaseVLMClient):
         time.sleep(0.3)
         if "狭窄门洞" in descriptor and anomaly_type == "Freezing_Deadlock":
             return "狭窄门洞遇迎面行人时靠右减速易死锁，须提前在门外靠右执行STOP完全让行。"
+        if anomaly_type.startswith("Infeasible_Proposal") and "WAIT_OUTSIDE_DOOR" in anomaly_type:
+            return "狭窄门洞迎面占用重叠时不可侧绕或身后通过，须提前 WAIT_OUTSIDE_DOOR [推荐动作:STRAIGHT/STOP]"
         if anomaly_type == "Proxemics_Violation":
             return "该地形通道受限，切勿贴近行人强行绕行，应提前减速并拉大横向距离。"
         return f"针对[{descriptor[:18]}]执行[{failed_action}]触发{anomaly_type}，下次需提前降速礼让。"
@@ -433,7 +439,7 @@ class PerceptionRouterAgent:
         )
 
     def perceive_and_route(
-        self, snap: SensorSnapshot
+        self, snap: SensorSnapshot, *, geometry_verified=False
     ) -> Tuple[str, Dict[str, float], Optional[CacheEntry], float, float]:
         t0 = time.perf_counter()
         descriptor = self.build_descriptor(snap)
@@ -442,7 +448,8 @@ class PerceptionRouterAgent:
         accept_descriptor = getattr(self.cache_store, "accept_descriptor", None)
         if hit_entry is not None and accept_descriptor and not accept_descriptor(descriptor, hit_entry):
             hit_entry = None
-        if self.cache_gate_reason(snap) is not None:
+        gate=self.cache_gate_reason(snap)
+        if gate is not None and not (geometry_verified and gate=="clip_margin_below_threshold"):
             hit_entry = None
         latency_ms = (time.perf_counter() - t0) * 1000.0
         return descriptor, vec, hit_entry, max_sim, latency_ms
@@ -459,9 +466,11 @@ class SocialDecisionAgent:
         descriptor: str,
         query_vec: Dict[str, float],
         image_path: Optional[str] = None,
+        *, lesson_scene=None,
     ) -> Tuple[SocialAction, Optional[MemoryRule], Optional[MemoryRule], float]:
         t0 = time.perf_counter()
-        l1_rule, l2_lesson = self.memory_store.retrieve_top1_each(query_vec)
+        kwargs = {} if lesson_scene is None else {"scene": lesson_scene}
+        l1_rule, l2_lesson = self.memory_store.retrieve_top1_each(query_vec, **kwargs)
         l1_text = l1_rule.content if l1_rule else "保持安全礼貌通行。"
         l2_text = l2_lesson.content if l2_lesson else None
         if l2_text and getattr(l2_lesson, "status", "VERIFIED") == "CANDIDATE":
@@ -481,6 +490,10 @@ class SocialDecisionAgent:
             target_w=w_h,
             source="SLOW_VLM_RAG",
             reason=reason,
+            used_l2=getattr(self.vlm_client, "last_used_l2", None),
+            photo_scene=getattr(self.vlm_client, "last_photo_roles", {}).get("scene"),
+            photographer_index=getattr(self.vlm_client, "last_photo_roles", {}).get("photographer_index"),
+            maneuver=getattr(self.vlm_client, "last_maneuver", None),
         )
         latency_ms = (time.perf_counter() - t0) * 1000.0
         return action, l1_rule, l2_lesson, latency_ms
@@ -608,6 +621,15 @@ class AsyncReflectionAgent:
                 anomaly_type=fb.anomaly_type or "Unknown",
                 image_path=fb.image_ref,
             )
+            anomaly=fb.anomaly_type or ""
+            if anomaly.startswith("Infeasible_Proposal"):
+                import re
+                from ros1_nav.agent_contract import MANEUVERS
+                match=re.search(r"降级为([A-Z_]+)",anomaly)
+                if match and match.group(1) in MANEUVERS:
+                    direction,speed=MANEUVERS[match.group(1)]
+                    lesson=re.sub(r"\s*\[推荐动作:[^\]]+\]","",str(lesson)).rstrip()
+                    lesson="%s [推荐动作:%s/%s]"%(lesson,direction,speed)
             if not fb.cacheable:
                 print("  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。")
                 return

@@ -15,13 +15,14 @@ from std_msgs.msg import String
 from tf.transformations import euler_from_quaternion
 
 from arbiter_core import ArbiterCore, scan_sectors, sensor_stamp_reason
+from projection_lease import projection_hold
 
 rospy.init_node("social_command_arbiter")
 lock = threading.RLock()
 core = ArbiterCore()
 worker = None
 data = {"scan": None, "odom": None, "nav": None, "scan_at": None, "odom_at": None, "nav_at": None,
-        "faults": set(), "clock_at": None, "clock_sim": None}
+        "faults": set(), "clock_at": None, "clock_sim": None, "social_hold": None}
 pub = rospy.Publisher("/cmd_vel_arbiter", Twist, queue_size=1)
 status = rospy.Publisher("/social_nav/arbiter_status", String, queue_size=5)
 buffer = tf2_ros.Buffer()
@@ -71,9 +72,28 @@ def on_fault(msg):
         rospy.logwarn("invalid test fault command")
 
 
+def on_social_hold(msg):
+    """Simulation-only latched social hold; cannot publish commands directly."""
+    try:
+        item = json.loads(msg.data)
+        frame_ts = float(item["frame_sim_ts"])
+        if item.get("reason") != "photo_back_unavailable" or not math.isfinite(frame_ts):
+            return
+        with lock:
+            sim = data["clock_sim"]
+            if sim is None or frame_ts <= 0 or sim - frame_ts > 3.0 or sim - frame_ts < -.2:
+                return
+            if worker is not None and (item.get("episode_id") != worker.gate.episode_id or
+                                       int(item.get("epoch_id", -1)) != worker.gate.epoch_id):
+                return
+            data["social_hold"] = item
+    except (ValueError, TypeError, KeyError):
+        rospy.logwarn("invalid social hold")
+
+
 if rospy.get_param("~cognition_enabled", False):
     from cognitive_worker import CognitiveWorker
-    worker = CognitiveWorker(core, data, lock)
+    worker = CognitiveWorker(core, data, lock, tf_buffer=buffer)
 
 from rosgraph_msgs.msg import Clock
 rospy.Subscriber("/scan", LaserScan, receive("scan"), queue_size=1)
@@ -82,6 +102,8 @@ rospy.Subscriber("/cmd_vel_nav", Twist, receive("nav"), queue_size=1)
 rospy.Subscriber("/clock", Clock, on_clock, queue_size=1)
 rospy.Subscriber("/social_nav/manual_intent", String, on_intent, queue_size=2)
 rospy.Subscriber("/social_nav/test_fault", String, on_fault, queue_size=1)
+if rospy.get_param("~social_hold_enabled", False):
+    rospy.Subscriber("/social_nav/social_hold", String, on_social_hold, queue_size=1)
 
 
 def safety(snapshot, now):
@@ -128,6 +150,10 @@ def safety(snapshot, now):
             return "rotation_coverage_insufficient", sectors
         if sectors["all_min"] < 0.20:
             return "rotation_sweep_obstacle", sectors
+    if snapshot.get("social_hold") is not None:
+        return "social_blocked_hold", sectors
+    if projection_hold(snapshot.get("projection_lease"), now):
+        return "social_projection_stale", sectors
     return None, sectors
 
 
@@ -140,10 +166,33 @@ try:
         reason, sectors = safety(snapshot, now)
         nav = snapshot["nav"] or Twist()
         with lock:
+            recovery = "normal"
+            pending_cap = 0.
             if worker:
                 worker.update_liveness(now)
-                worker.update_stop_release(now, sectors, reason)
-            result = core.tick(now, now - last, nav.linear.x, nav.angular.z, reason)
+                if not worker.dynamic_mode:
+                    worker.update_stop_release(now, sectors, reason)
+                recovery = worker.recovery(now,reason,sectors)
+                if worker.core.abort_latched and worker.projection_enabled and reason=="social_projection_stale":
+                    reason="ABORT_SERVICE_LOST"
+                if recovery=="abort":
+                    reason="ABORT_TRACKING" if worker.dynamic_mode else "ABORT_REFRESH"
+                elif recovery=="wait" and not reason:
+                    reason="tracking_unavailable"
+                elif recovery=="crawl" and reason=="social_projection_stale":
+                    reason=None
+                    core.hold_for_uncertainty(now)
+                elif (recovery=="normal" and reason=="social_projection_stale" and worker.dynamic_mode
+                      and worker.pilot.action and nav.linear.x>=0):
+                    pending_cap=worker.pilot.action.approach(now)
+                    if pending_cap>0:
+                        reason=None
+            scale=min(1.,pending_cap/nav.linear.x) if pending_cap and nav.linear.x>0 else 1.
+            result = core.tick(now, now - last, scale*nav.linear.x, scale*nav.angular.z, reason)
+            if pending_cap and result["state"]=="NORMAL_NAV":
+                result["substate"]="PROJECTION_PENDING"
+            if recovery=="crawl" and not reason:
+                result["substate"]="REFRESH_PROBE"
             correlation = ({"episode_id": worker.gate.episode_id, "epoch_id": worker.gate.epoch_id,
                             "request_seq": worker.gate.latest_applied_seq} if worker else None)
             clear_count = core.clear_count
