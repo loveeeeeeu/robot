@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/ros1_nav/accept_stage2_real.py", line 69, in <module>
+    raise RuntimeError("move_base unavailable")
+RuntimeError: move_base unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/ros1_nav/accept_stage2_real.py", line 201, in <module>
+    result["passed"]=bool(outcome=="gesture_hold" and result["gesture_evidence"]
+NameError: name 'outcome' is not defined

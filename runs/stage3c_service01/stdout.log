@@ -1,0 +1,6 @@
+[adapters] 已加载真实向量模型: bge:BAAI/bge-small-zh-v1.5 (dim=512)
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+cognition service listening at 127.0.0.1:18831 (real, warm=True, writable=False)
+cognition service ready at 127.0.0.1:18831 (real)

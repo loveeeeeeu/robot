@@ -1,0 +1,20 @@
+{
+  "run": "ep01",
+  "scenario": "probe_fixture",
+  "speed_m_s": null,
+  "exit_code": 1,
+  "outcome": "abort_refresh",
+  "elapsed_s": 14.930285326999979,
+  "control_p95_ms": 50.19584999996596,
+  "min_dist_m": 2.364353708680203,
+  "passed": false,
+  "probe_ticks": 20,
+  "independent_failures": 3,
+  "delayed_decisions": 5,
+  "service_errors": 0,
+  "expired_projections": 4,
+  "peak_probe_m_s": 0.04,
+  "probe_span_s": 1.4035808040000006,
+  "aborted_at_rest": true,
+  "fault_test_passed": true
+}

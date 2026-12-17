@@ -1,0 +1,54 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "goal_turn": false,
+  "outcome": "abort_refresh",
+  "elapsed_s": 15.141092815999997,
+  "end_xy": [
+    0.04786736152006978,
+    -6.486484806089027e-05
+  ],
+  "min_center_to_person_m": 2.3551988440461313,
+  "control_p95_ms": 50.21781799999303,
+  "client_event_counts": {
+    "drop": 5,
+    "policy_config": 1,
+    "refresh_recovery": 10,
+    "control": 315,
+    "pilot_scan": 78,
+    "request": 5,
+    "pilot_rgbd": 37,
+    "pilot_track": 299,
+    "skip_request": 9,
+    "pilot_observation_error": 1,
+    "adopted": 1,
+    "projection_request": 1,
+    "preemptive_slow": 3,
+    "projection_rejected": 1
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 1,
+    "http_500": 4
+  },
+  "adopted_intents": {
+    "SLOW_DOWN": 1
+  },
+  "skip_reasons": {
+    "min_interval": 9
+  },
+  "preemptive_slow_count": 3,
+  "adopted_static_context": 1,
+  "adopted_mono_limits": {
+    "7.0": 1
+  },
+  "states": {
+    "scan_stale": 3,
+    "nav_stale": 9,
+    "social_projection_stale": 267,
+    "REFRESH_PROBE": 23,
+    "ABORT_REFRESH": 13
+  },
+  "static_alignment_turns": 0,
+  "laser_requests_at_static_turn": 0,
+  "passed": false
+}
