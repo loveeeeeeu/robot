@@ -1,0 +1,4 @@
+﻿variant,scene,memory_mode,n,arrival_rate,task_SR,SCR_judged,unknown,strategy_rate,avg_min_human_dist,mean_decision_ms,mean_time_s,cache_hits,vlm_calls,promotions
+full,door,reset,1,0,0,,1,0,0.8512095163080746,2236.5122999981395,10.927201736000143,0,1,0
+full,door,retained,5,0.6,0.6,1,2,0.6,0.861968555372924,1567.030000001978,26.306359913999994,1,3,0
+no_memory,door,reset,6,1,1,1,0,1,0.8493560561040722,2263.7116333316953,29.607712557666673,0,6,0

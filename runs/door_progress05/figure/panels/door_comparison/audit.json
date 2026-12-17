@@ -1,0 +1,182 @@
+{
+  "a": {
+    "x_mm": 0,
+    "y_mm": 0,
+    "placed_mm": [
+      60,
+      69
+    ],
+    "drawn_mm": [
+      60,
+      69
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.000000000000002,
+        11.0,
+        1,
+        "a",
+        "ok"
+      ],
+      [
+        9.000000000000002,
+        9.0,
+        24,
+        "Episode",
+        "ok"
+      ]
+    ]
+  },
+  "b": {
+    "x_mm": 60,
+    "y_mm": 0,
+    "placed_mm": [
+      60,
+      69
+    ],
+    "drawn_mm": [
+      60,
+      69
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.000000000000002,
+        11.0,
+        1,
+        "b",
+        "ok"
+      ],
+      [
+        9.000000000000002,
+        9.0,
+        26,
+        "Episode",
+        "ok"
+      ]
+    ]
+  },
+  "c": {
+    "x_mm": 120,
+    "y_mm": 0,
+    "placed_mm": [
+      60,
+      69
+    ],
+    "drawn_mm": [
+      60,
+      69
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.000000000000002,
+        11.0,
+        1,
+        "c",
+        "ok"
+      ],
+      [
+        9.000000000000002,
+        9.0,
+        24,
+        "Episode",
+        "ok"
+      ]
+    ]
+  },
+  "d": {
+    "x_mm": 0,
+    "y_mm": 70,
+    "placed_mm": [
+      180,
+      24
+    ],
+    "drawn_mm": [
+      180,
+      24
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "d",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        16,
+        "1",
+        "ok"
+      ]
+    ]
+  },
+  "methods": {
+    "x_mm": 0,
+    "y_mm": 94,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        3,
+        "Memory enabled",
+        "ok"
+      ]
+    ]
+  },
+  "events": {
+    "x_mm": 0,
+    "y_mm": 102,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        4,
+        "VLM wait",
+        "ok"
+      ]
+    ]
+  },
+  "final": {
+    "mm": [
+      180,
+      112
+    ],
+    "png_px": [
+      4252,
+      2646
+    ],
+    "font_pt": [
+      9.0,
+      11.0
+    ],
+    "fonts": [
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "vector_paths": 128,
+    "raster_objects": 0
+  }
+}

@@ -1,0 +1,122 @@
+﻿# profile: runs/agent_door01/source_data.csv  (12 rows x 57 cols)
+
+## columns
+  variant                            categorical  uniq=2     
+  scene                              categorical  uniq=1     
+  ep_idx                             continuous   uniq=6       range=[1, 6] med=3.5
+  paired_seed                        continuous   uniq=6       range=[4001, 4006] med=4004
+  memory_mode                        categorical  uniq=2     
+  success                            continuous   uniq=2       range=[0, 1] med=1
+  social_compliant                   categorical  uniq=1       missing=2
+  min_human_dist                     continuous   uniq=12      range=[0.9429, 1.045] med=1.016
+  vlm_calls                          continuous   uniq=2       range=[1, 2] med=1
+  cache_hits                         continuous   uniq=1       range=[0, 0] med=0
+  avg_decision_ms                    continuous   uniq=11      range=[2088, 6264] med=2695  missing=1
+  total_time_s                       temporal     uniq=12      range=[29.68, 34.21] med=31.61
+  failure_reason                     categorical  uniq=3     
+  task_success                       continuous   uniq=1       range=[0, 0] med=0
+  folder                             categorical  uniq=12    
+  lessons_before                     continuous   uniq=1       range=[0, 0] med=0
+  reflection_enabled                 continuous   uniq=2       range=[0, 1] med=0.5
+  episode_id                         categorical  uniq=12    
+  errors                             continuous   uniq=2       range=[0, 1] med=0
+  outcome                            categorical  uniq=2     
+  maneuver                           categorical  uniq=1       missing=2
+  attributable                       continuous   uniq=2       range=[0, 1] med=1
+  physical_ok                        categorical  uniq=1       missing=3
+  policy_executed                    continuous   uniq=1       range=[0, 0] med=0
+  execution_issue                    categorical  uniq=2       missing=9
+  anomaly                            continuous   uniq=0       missing=12
+  control_p95_ms                     continuous   uniq=12      range=[50.3, 50.78] med=50.59
+  geometry_passed                    continuous   uniq=2       range=[0, 1] med=1
+  person_first                       categorical  uniq=1       missing=2
+  freeze_s                           continuous   uniq=1       range=[0, 0] med=0
+  behind                             continuous   uniq=0       missing=12
+  min_gap_right_m                    continuous   uniq=0       missing=12
+  cache_size                         continuous   uniq=1       range=[0, 0] med=0
+  lessons_after                      continuous   uniq=1       range=[0, 0] med=0
+  request_seq                        continuous   uniq=5       range=[13, 23] med=15  missing=2
+  epoch_id                           temporal     uniq=1       range=[0, 0] med=0  missing=2
+  decision_source                    categorical  uniq=1       missing=2
+  cache_gate                         categorical  uniq=1       missing=2
+  l2_status                          continuous   uniq=0       missing=12
+  decision_rtt_ms                    continuous   uniq=10      range=[2132, 3895] med=2616  missing=2
+  window_s                           continuous   uniq=10      range=[1.602, 3.821] med=3.193  missing=2
+  dual_map_pairs                     continuous   uniq=7       range=[8, 19] med=16.5  missing=2
+  trial                              continuous   uniq=0       missing=12
+  a4_queued                          categorical  uniq=2       missing=8
+  cacheable                          categorical  uniq=1       missing=9
+  write_skipped                      categorical  uniq=1       missing=11
+  request_to_last_inside_s           continuous   uniq=12      range=[-0.2634, 2.387] med=2.344  signed
+  exit_sampling_gap_s                continuous   uniq=12      range=[0.04507, 0.04598] med=0.04532
+  adoption_minus_last_inside_s       continuous   uniq=10      range=[0.08284, 2.395] med=0.49  missing=2
+  timing_status                      categorical  uniq=2     
+  sim_seed_applied                   continuous   uniq=0       missing=12
+  policy_adopted                     continuous   uniq=2       range=[0, 1] med=1
+  returned_actions                   categorical  uniq=2       missing=1
+  returned_margins                   categorical  uniq=11      missing=1
+  dropped                            categorical  uniq=3       missing=9
+  exit_lag_midpoint_s                continuous   uniq=10      range=[0.05998, 2.373] med=0.4672  missing=2
+  avg_clip_margin                    continuous   uniq=11      range=[0.0006533, 0.009046] med=0.003966  missing=1
+
+## candidate grouping columns (group sizes, no cutoff applied)
+  variant                            2 levels   n = 6, 6
+  memory_mode                        2 levels   n = 7, 5
+  failure_reason                     3 levels   n = 9, 2, 1
+  folder                             12 levels   n = 1, 1, 1, 1, 1, 1, 1, 1, ... (12 groups)
+  episode_id                         12 levels   n = 1, 1, 1, 1, 1, 1, 1, 1, ... (12 groups)
+  outcome                            2 levels   n = 10, 2
+  execution_issue                    2 levels   n = 2, 1
+  a4_queued                          2 levels   n = 3, 1
+  timing_status                      2 levels   n = 10, 2
+  returned_actions                   2 levels   n = 10, 1
+  returned_margins                   11 levels   n = 1, 1, 1, 1, 1, 1, 1, 1, ... (11 groups)
+  dropped                            3 levels   n = 1, 1, 1
+  -> no threshold is applied here on purpose. Pick one in Step 2
+     against these counts and record it with its reason.
+
+## measures taking both signs (zero may be a real threshold)
+  request_to_last_inside_s
+
+## intents this table can express
+  comparison         12 categorical column(s) x 34 measure(s)
+  distribution       per-group distributions of any measure; check group sizes before choosing a form
+  relationship       34 measures can be crossed
+  trend              temporal column(s): total_time_s, epoch_id
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [split:variant] variant has 2 levels, group n runs 6-6 (median 6)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:memory_mode] memory_mode has 2 levels, group n runs 5-7 (median 7)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:failure_reason] failure_reason has 3 levels, group n runs 1-9 (median 2)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:folder] folder has 12 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:episode_id] episode_id has 12 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:outcome] outcome has 2 levels, group n runs 2-10 (median 10)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:execution_issue] execution_issue has 2 levels, group n runs 1-2 (median 2)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:a4_queued] a4_queued has 2 levels, group n runs 1-3 (median 3)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:timing_status] timing_status has 2 levels, group n runs 2-10 (median 10)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:returned_actions] returned_actions has 2 levels, group n runs 1-10 (median 10)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:returned_margins] returned_margins has 11 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:dropped] dropped has 3 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [marks] smallest failure_reason group has n = 1, largest n = 9
+      opens: how each group is drawn. A fitted density needs enough points to be credible and the threshold is a judgement call, so decide it against these counts; showing the observations as well as the summary avoids the question entirely
+  [zero:request_to_last_inside_s] request_to_last_inside_s takes both signs (-0.2634 to 2.387)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+  [time:total_time_s] temporal column total_time_s
+      opens: the resolution to plot it at; the native resolution is rarely the right one and aggregating is a decision, not a default
+  [time:epoch_id] temporal column epoch_id
+      opens: the resolution to plot it at; the native resolution is rarely the right one and aggregating is a decision, not a default
+

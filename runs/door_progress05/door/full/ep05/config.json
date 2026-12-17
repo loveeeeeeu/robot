@@ -1,0 +1,18 @@
+{
+  "STAGE3B_SOCIAL_LAYER": "true",
+  "STAGE2_ACCEPT": "real",
+  "STAGE2_TEST_ENABLED": "false",
+  "STAGE2_FEEDBACK_ENABLED": "false",
+  "STAGE3B_SIM_JUDGE": "true",
+  "STAGE2_URL": "http://host.docker.internal:59278/decide",
+  "STAGE3C_ONCOMING": "true",
+  "STAGE3C_LAYOUT": "door",
+  "STAGE3C_SPEED": "0.4",
+  "STAGE3C_AGENTS": "true",
+  "STAGE2_STOP_RELEASE": "false",
+  "STAGE3C_MOTION_ONSET": "true",
+  "STAGE3C_PURE": "false",
+  "STAGE3C_SEED": "4005",
+  "STAGE3C_DOOR_START_X": "4.75",
+  "STAGE3C_DOOR_CONFLICT": "true"
+}

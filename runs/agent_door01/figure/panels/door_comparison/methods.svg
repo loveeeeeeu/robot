@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="25.511811pt" viewBox="0 0 510.23622 25.511811" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T21:29:14.192167</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Social navigation experiments</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 25.511811 
+L 510.23622 25.511811 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_1">
+    <path d="M 35.431626 11.879812 
+L 44.206626 11.879812 
+L 52.981626 11.879812 
+" style="fill: none; stroke: #00796c; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="md2756a6372" d="M 0 2.75 
+C 0.729309 2.75 1.428845 2.460243 1.944544 1.944544 
+C 2.460243 1.428845 2.75 0.729309 2.75 0 
+C 2.75 -0.729309 2.460243 -1.428845 1.944544 -1.944544 
+C 1.428845 -2.460243 0.729309 -2.75 0 -2.75 
+C -0.729309 -2.75 -1.428845 -2.460243 -1.944544 -1.944544 
+C -2.460243 -1.428845 -2.75 -0.729309 -2.75 0 
+C -2.75 0.729309 -2.460243 1.428845 -1.944544 1.944544 
+C -1.428845 2.460243 -0.729309 2.75 0 2.75 
+z
+" style="stroke: #00796c"/>
+    </defs>
+    <g>
+     <use xlink:href="#md2756a6372" x="44.206626" y="11.879812" style="fill: #00796c; stroke: #00796c"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="57.661626" y="15.029812" transform="rotate(-0 57.661626 15.029812)">Memory enabled</text>
+   </g>
+   <g id="line2d_2">
+    <path d="M 136.840532 11.879812 
+L 145.615532 11.879812 
+L 154.390532 11.879812 
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #be580c; stroke-width: 1.5"/>
+    <defs>
+     <path id="m38a430fdb4" d="M -2.75 2.75 
+L 2.75 2.75 
+L 2.75 -2.75 
+L -2.75 -2.75 
+z
+" style="stroke: #be580c; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m38a430fdb4" x="145.615532" y="11.879812" style="fill: #ffffff; stroke: #be580c; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="159.070532" y="15.029812" transform="rotate(-0 159.070532 15.029812)">Memory disabled</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 239.744282 11.879812 
+L 248.519282 11.879812 
+L 257.294282 11.879812 
+" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #677584; stroke-width: 1.5"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="261.974282" y="15.029812" transform="rotate(-0 261.974282 15.029812)">6 s client limit</text>
+   </g>
+   <g id="line2d_4">
+    <defs>
+     <path id="m6dfb13ae33" d="M 2.75 0 
+L -2.75 -2.75 
+L -2.75 2.75 
+z
+" style="stroke: #24303c; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m6dfb13ae33" x="336.910532" y="11.879812" style="fill: #24303c; stroke: #24303c; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="350.365532" y="15.029812" transform="rotate(-0 350.365532 15.029812)">Keep right</text>
+   </g>
+   <g id="line2d_5">
+    <defs>
+     <path id="meea8df2123" d="M -2.75 2.75 
+L 2.75 -2.75 
+M -2.75 -2.75 
+L 2.75 2.75 
+" style="stroke: #24303c"/>
+    </defs>
+    <g>
+     <use xlink:href="#meea8df2123" x="412.315063" y="11.879812" style="fill: #24303c; stroke: #24303c"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="425.770063" y="15.029812" transform="rotate(-0 425.770063 15.029812)">Not adopted</text>
+   </g>
+  </g>
+ </g>
+</svg>

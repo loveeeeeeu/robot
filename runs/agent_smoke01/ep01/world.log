@@ -1,0 +1,352 @@
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+INFO: cannot create a symlink to latest log directory: [Errno 2] No such file or directory: '/workspace/output/ros_logs/latest'
+[33m[WARN] [1797340462.827069565, 0.431000000]: global_costmap: Pre-Hydro parameter "static_map" unused since "plugins" is provided[0m
+[33m[WARN] [1797340462.828272066, 0.432000000]: global_costmap: Pre-Hydro parameter "map_type" unused since "plugins" is provided[0m
+[33m[WARN] [1797340463.288353734, 0.891000000]: local_costmap: Pre-Hydro parameter "static_map" unused since "plugins" is provided[0m
+[33m[WARN] [1797340463.288651774, 0.891000000]: local_costmap: Pre-Hydro parameter "map_type" unused since "plugins" is provided[0m
+[33m[WARN] [1797340468.530384407, 6.116000000]: DWA planner failed to produce path.[0m
+[0m[INFO] [1797340462.829283152, 0.433000000]: global_costmap: Using plugin "static_layer"[0m
+[0m[INFO] [1797340462.853161777, 0.457000000]: Requesting the map...[0m
+[0m[INFO] [1797340463.055766442, 0.658000000]: Resizing costmap to 160 X 80 at 0.050000 m/pix[0m
+[0m[INFO] [1797340463.155160302, 0.758000000]: Received a 160 X 80 map at 0.050000 m/pix[0m
+[0m[INFO] [1797340463.159415167, 0.762000000]: global_costmap: Using plugin "obstacle_layer"[0m
+[0m[INFO] [1797340463.163344454, 0.766000000]:     Subscribed to Topics: scan[0m
+[0m[INFO] [1797340463.179540947, 0.782000000]: global_costmap: Using plugin "social_layer"[0m
+[0m[INFO] [1797340463.213136511, 0.816000000]: global_costmap: Using plugin "inflation_layer"[0m
+[0m[INFO] [1797340463.289112649, 0.892000000]: local_costmap: Using plugin "obstacle_layer"[0m
+[0m[INFO] [1797340463.294070502, 0.897000000]:     Subscribed to Topics: scan[0m
+[0m[INFO] [1797340463.310401351, 0.913000000]: local_costmap: Using plugin "social_layer"[0m
+[0m[INFO] [1797340463.313006129, 0.916000000]: local_costmap: Using plugin "inflation_layer"[0m
+[0m[INFO] [1797340463.364397324, 0.966000000]: Created local_planner dwa_local_planner/DWAPlannerROS[0m
+[0m[INFO] [1797340463.367495796, 0.969000000]: Sim period is set to 0.10[0m
+[0m[INFO] [1797340463.559514887, 1.161000000]: Recovery behavior will clear layer 'obstacles'[0m
+[0m[INFO] [1797340463.565692552, 1.167000000]: Recovery behavior will clear layer 'obstacles'[0m
+[0m[INFO] [1797340463.608680001, 1.207000000]: odom received![0m
+[0m[INFO] [1797340463.811765043, 1.411000000]: Got new plan[0m
+[0m[INFO] [1797340463.912958441, 1.512000000]: Got new plan[0m
+[0m[INFO] [1797340464.111616878, 1.711000000]: Got new plan[0m
+[0m[INFO] [1797340464.411602068, 2.011000000]: Got new plan[0m
+[0m[INFO] [1797340464.512896075, 2.111000000]: Got new plan[0m
+[0m[INFO] [1797340464.812766957, 2.411000000]: Got new plan[0m
+[0m[INFO] [1797340465.014125039, 2.611000000]: Got new plan[0m
+[0m[INFO] [1797340465.217261789, 2.812000000]: Got new plan[0m
+[0m[INFO] [1797340465.416735294, 3.011000000]: Got new plan[0m
+[0m[INFO] [1797340465.619760200, 3.211000000]: Got new plan[0m
+[0m[INFO] [1797340465.818003678, 3.411000000]: Got new plan[0m
+[0m[INFO] [1797340466.018586772, 3.611000000]: Got new plan[0m
+[0m[INFO] [1797340466.220027628, 3.811000000]: Got new plan[0m
+[0m[INFO] [1797340466.420848021, 4.012000000]: Got new plan[0m
+[0m[INFO] [1797340466.620349751, 4.211000000]: Got new plan[0m
+[0m[INFO] [1797340466.821344123, 4.411000000]: Got new plan[0m
+[0m[INFO] [1797340467.023217283, 4.611000000]: Got new plan[0m
+[0m[INFO] [1797340467.222393664, 4.811000000]: Got new plan[0m
+[0m[INFO] [1797340467.422255938, 5.011000000]: Got new plan[0m
+[0m[INFO] [1797340467.624820723, 5.212000000]: Got new plan[0m
+[0m[INFO] [1797340467.823772247, 5.411000000]: Got new plan[0m
+[0m[INFO] [1797340468.024690947, 5.611000000]: Got new plan[0m
+[0m[INFO] [1797340468.223190584, 5.811000000]: Got new plan[0m
+[0m[INFO] [1797340468.424365559, 6.011000000]: Got new plan[0m
+[0m[INFO] [1797340469.026811301, 6.611000000]: Got new plan[0m
+[0m[INFO] [1797340469.228894681, 6.811000000]: Got new plan[0m
+[0m[INFO] [1797340469.429952904, 7.011000000]: Got new plan[0m
+[0m[INFO] [1797340469.630344137, 7.212000000]: Got new plan[0m
+[0m[INFO] [1797340469.831039552, 7.411000000]: Got new plan[0m
+[0m[INFO] [1797340470.030663075, 7.611000000]: Got new plan[0m
+[0m[INFO] [1797340470.232430823, 7.811000000]: Got new plan[0m
+[0m[INFO] [1797340470.432088765, 8.011000000]: Got new plan[0m
+[0m[INFO] [1797340470.632568152, 8.211000000]: Got new plan[0m
+[0m[INFO] [1797340470.837689296, 8.411000000]: Got new plan[0m
+[0m[INFO] [1797340471.035264246, 8.611000000]: Got new plan[0m
+[0m[INFO] [1797340471.236601913, 8.811000000]: Got new plan[0m
+[0m[INFO] [1797340471.439868734, 9.011000000]: Got new plan[0m
+[0m[INFO] [1797340471.638088334, 9.211000000]: Got new plan[0m
+[0m[INFO] [1797340471.838399435, 9.411000000]: Got new plan[0m
+[0m[INFO] [1797340472.040168181, 9.611000000]: Got new plan[0m
+[0m[INFO] [1797340472.239157421, 9.812000000]: Got new plan[0m
+[0m[INFO] [1797340472.440783220, 10.011000000]: Got new plan[0m
+[0m[INFO] [1797340472.640805068, 10.212000000]: Got new plan[0m
+[0m[INFO] [1797340472.840789741, 10.411000000]: Got new plan[0m
+[0m[INFO] [1797340473.040975451, 10.611000000]: Got new plan[0m
+[0m[INFO] [1797340473.240498291, 10.811000000]: Got new plan[0m
+[0m[INFO] [1797340473.440737601, 11.011000000]: Got new plan[0m
+[0m[INFO] [1797340473.643596536, 11.212000000]: Got new plan[0m
+[0m[INFO] [1797340473.842955704, 11.412000000]: Got new plan[0m
+[0m[INFO] [1797340474.045013529, 11.611000000]: Got new plan[0m
+[0m[INFO] [1797340474.242889244, 11.812000000]: Got new plan[0m
+[0m[INFO] [1797340474.444074479, 12.011000000]: Got new plan[0m
+[0m[INFO] [1797340474.645056297, 12.211000000]: Got new plan[0m
+[0m[INFO] [1797340474.844284575, 12.411000000]: Got new plan[0m
+[0m[INFO] [1797340475.045150772, 12.611000000]: Got new plan[0m
+[0m[INFO] [1797340475.246123024, 12.811000000]: Got new plan[0m
+[0m[INFO] [1797340475.447132146, 13.011000000]: Got new plan[0m
+[0m[INFO] [1797340475.646857280, 13.211000000]: Got new plan[0m
+[0m[INFO] [1797340475.849974898, 13.412000000]: Got new plan[0m
+[0m[INFO] [1797340476.049828342, 13.611000000]: Got new plan[0m
+[0m[INFO] [1797340476.250201238, 13.811000000]: Got new plan[0m
+[0m[INFO] [1797340476.450145957, 14.011000000]: Got new plan[0m
+[0m[INFO] [1797340476.653396425, 14.211000000]: Got new plan[0m
+[0m[INFO] [1797340476.852339373, 14.412000000]: Got new plan[0m
+[0m[INFO] [1797340477.052280450, 14.611000000]: Got new plan[0m
+[0m[INFO] [1797340477.254096432, 14.811000000]: Got new plan[0m
+[0m[INFO] [1797340477.455223577, 15.011000000]: Got new plan[0m
+[0m[INFO] [1797340477.657295248, 15.211000000]: Got new plan[0m
+[0m[INFO] [1797340477.859818528, 15.411000000]: Got new plan[0m
+[0m[INFO] [1797340478.060773383, 15.611000000]: Got new plan[0m
+[0m[INFO] [1797340478.263158840, 15.811000000]: Got new plan[0m
+[0m[INFO] [1797340478.463850622, 16.011000000]: Got new plan[0m
+[0m[INFO] [1797340478.664972310, 16.211000000]: Got new plan[0m
+[0m[INFO] [1797340478.862389652, 16.411000000]: Got new plan[0m
+[0m[INFO] [1797340479.064494714, 16.611000000]: Got new plan[0m
+[0m[INFO] [1797340479.265226909, 16.811000000]: Got new plan[0m
+[0m[INFO] [1797340479.468300212, 17.011000000]: Got new plan[0m
+[0m[INFO] [1797340479.666029422, 17.211000000]: Got new plan[0m
+[0m[INFO] [1797340479.867779909, 17.411000000]: Got new plan[0m
+[0m[INFO] [1797340480.067106351, 17.611000000]: Got new plan[0m
+[0m[INFO] [1797340480.271571468, 17.811000000]: Got new plan[0m
+[0m[INFO] [1797340480.470242841, 18.011000000]: Got new plan[0m
+[0m[INFO] [1797340480.670933774, 18.211000000]: Got new plan[0m
+[0m[INFO] [1797340480.873735821, 18.411000000]: Got new plan[0m
+[0m[INFO] [1797340481.074738668, 18.611000000]: Got new plan[0m
+[0m[INFO] [1797340481.273063014, 18.811000000]: Got new plan[0m
+[0m[INFO] [1797340481.472030835, 19.011000000]: Got new plan[0m
+[0m[INFO] [1797340481.674759725, 19.212000000]: Got new plan[0m
+[0m[INFO] [1797340481.875591597, 19.411000000]: Got new plan[0m
+[0m[INFO] [1797340482.076284152, 19.611000000]: Got new plan[0m
+[0m[INFO] [1797340482.277772262, 19.811000000]: Got new plan[0m
+[0m[INFO] [1797340482.478318189, 20.011000000]: Got new plan[0m
+[0m[INFO] [1797340482.680188033, 20.212000000]: Got new plan[0m
+[0m[INFO] [1797340482.878439909, 20.411000000]: Got new plan[0m
+[0m[INFO] [1797340483.079497698, 20.611000000]: Got new plan[0m
+[0m[INFO] [1797340483.278835990, 20.811000000]: Got new plan[0m
+[0m[INFO] [1797340483.479537060, 21.011000000]: Got new plan[0m
+[0m[INFO] [1797340483.679874154, 21.211000000]: Got new plan[0m
+[0m[INFO] [1797340483.879157549, 21.411000000]: Got new plan[0m
+[0m[INFO] [1797340484.080653438, 21.611000000]: Got new plan[0m
+[0m[INFO] [1797340484.284356890, 21.811000000]: Got new plan[0m
+[0m[I[0m[INFO] [1797340459.746661713]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1797340459.749228830]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+[0m[INFO] [1797340460.551295184]: waitForService: Service [/gazebo/set_physics_properties] is now available.[0m
+[0m[INFO] [1797340460.577844670, 0.025000000]: Physics dynamic reconfigure ready.[0m
+[0m[INFO] [1797340462.334797297, 0.195000000]: Camera Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[INFO] [1797340462.339280481, 0.195000000]: Camera Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1797340462.536745090, 0.195000000]: Laser Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[INFO] [1797340462.536815775, 0.195000000]: Starting Laser Plugin (ns = /)[0m
+[0m[INFO] [1797340462.546188912, 0.195000000]: Laser Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1797340462.559809900, 0.195000000]: Starting plugin DiffDrive(ns = //)[0m
+[0m[INFO] [1797340462.559870995, 0.195000000]: DiffDrive(ns = //): <rosDebugLevel> = na[0m
+[0m[INFO] [1797340462.560691908, 0.195000000]: DiffDrive(ns = //): <tf_prefix> = [0m
+[0m[INFO] [1797340462.561767067, 0.195000000]: DiffDrive(ns = //): Advertise joint_states[0m
+[0m[INFO] [1797340462.562371622, 0.195000000]: DiffDrive(ns = //): Try to subscribe to cmd_vel[0m
+[0m[INFO] [1797340462.564074124, 0.195000000]: DiffDrive(ns = //): Subscribe to cmd_vel[0m
+[0m[INFO] [1797340462.564637483, 0.195000000]: DiffDrive(ns = //): Advertise odom on odom [0m
+NFO] [1797340484.483886342, 22.011000000]: Got new plan[0m
+[0m[INFO] [1797340484.683367706, 22.212000000]: Got new plan[0m
+[0m[INFO] [1797340484.883460622, 22.411000000]: Got new plan[0m
+[0m[INFO] [1797340485.087244787, 22.611000000]: Got new plan[0m
+[0m[INFO] [1797340485.287942892, 22.812000000]: Got new plan[0m
+[0m[INFO] [1797340485.489463980, 23.011000000]: Got new plan[0m
+[0m[INFO] [1797340485.688956126, 23.211000000]: Got new plan[0m
+[0m[INFO] [1797340485.888121504, 23.411000000]: Got new plan[0m
+[0m[INFO] [1797340486.090549719, 23.612000000]: Got new plan[0m
+[0m[INFO] [1797340486.291110661, 23.811000000]: Got new plan[0m
+[0m[INFO] [1797340486.494047849, 24.011000000]: Got new plan[0m
+[0m[INFO] [1797340486.694510188, 24.211000000]: Got new plan[0m
+[0m[INFO] [1797340486.895125157, 24.411000000]: Got new plan[0m
+[0m[INFO] [1797340487.097211087, 24.611000000]: Got new plan[0m
+[0m[INFO] [1797340487.301899172, 24.811000000]: Got new plan[0m
+[0m[INFO] [1797340487.501433790, 25.011000000]: Got new plan[0m
+[0m[INFO] [1797340487.701169298, 25.211000000]: Got new plan[0m
+[0m[INFO] [1797340487.900854047, 25.411000000]: Got new plan[0m
+[0m[INFO] [1797340488.102499639, 25.611000000]: Got new plan[0m
+[0m[INFO] [1797340488.303495442, 25.811000000]: Got new plan[0m
+[0m[INFO] [1797340488.502513016, 26.011000000]: Got new plan[0m
+[0m[INFO] [1797340488.703112010, 26.212000000]: Got new plan[0m
+[0m[INFO] [1797340488.903558589, 26.411000000]: Got new plan[0m
+[0m[INFO] [1797340489.106498760, 26.611000000]: Got new plan[0m
+[0m[INFO] [1797340489.306410285, 26.811000000]: Got new plan[0m
+[0m[INFO] [1797340489.505563772, 27.011000000]: Got new plan[0m
+[0m[INFO] [1797340489.705808874, 27.211000000]: Got new plan[0m
+[0m[INFO] [1797340489.906069127, 27.411000000]: Got new plan[0m
+[0m[INFO] [1797340490.105572722, 27.611000000]: Got new plan[0m
+[0m[INFO] [1797340490.306630514, 27.811000000]: Got new plan[0m
+[0m[INFO] [1797340490.507042939, 28.011000000]: Got new plan[0m
+[0m[INFO] [1797340490.708356876, 28.211000000]: Got new plan[0m
+[0m[INFO] [1797340490.911391307, 28.412000000]: Got new plan[0m
+[0m[INFO] [1797340491.109470265, 28.612000000]: Got new plan[0m
+[0m[INFO] [1797340491.308830523, 28.811000000]: Got new plan[0m
+[0m[INFO] [1797340491.510044800, 29.011000000]: Got new plan[0m
+[0m[INFO] [1797340491.710671180, 29.211000000]: Got new plan[0m
+[0m[INFO] [1797340491.914005862, 29.411000000]: Got new plan[0m
+[0m[INFO] [1797340492.114116972, 29.611000000]: Got new plan[0m
+[0m[INFO] [1797340492.315187876, 29.812000000]: Got new plan[0m
+[0m[INFO] [1797340492.515537281, 30.011000000]: Got new plan[0m
+[0m[INFO] [1797340492.714520992, 30.211000000]: Got new plan[0m
+[0m[INFO] [1797340492.913897346, 30.411000000]: Got new plan[0m
+[0m[INFO] [1797340493.114980327, 30.612000000]: Got new plan[0m
+[0m[INFO] [1797340493.316935281, 30.811000000]: Got new plan[0m
+[0m[INFO] [1797340493.515545102, 31.011000000]: Got new plan[0m
+[0m[INFO] [1797340493.716147782, 31.211000000]: Got new plan[0m
+[0m[INFO] [1797340493.915954608, 31.411000000]: Got new plan[0m
+[0m[INFO] [1797340494.117382910, 31.611000000]: Got new plan[0m
+[0m[INFO] [1797340494.317634600, 31.811000000]: Got new plan[0m
+[0m[INFO] [1797340494.518256860, 32.011000000]: Got new plan[0m
+[0m[INFO] [1797340494.618480128, 32.111000000]: Goal reached[0m
+... logging to /workspace/output/ros_logs/6cff5564-f889-11f1-aac6-4a5a032f60a8/roslaunch-e5a363ab5190-63.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/tmp/stage3b_photo_scene.launch
+[1mstarted roslaunch server http://localhost:45857/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /move_base/DWAPlannerROS/acc_lim_theta: 1.5
+ * /move_base/DWAPlannerROS/acc_lim_x: 2.5
+ * /move_base/DWAPlannerROS/acc_lim_y: 0.0
+ * /move_base/DWAPlannerROS/controller_frequency: 10.0
+ * /move_base/DWAPlannerROS/forward_point_distance: 0.325
+ * /move_base/DWAPlannerROS/goal_distance_bias: 20.0
+ * /move_base/DWAPlannerROS/latch_xy_goal_tolerance: False
+ * /move_base/DWAPlannerROS/max_scaling_factor: 0.2
+ * /move_base/DWAPlannerROS/max_vel_theta: 1.0
+ * /move_base/DWAPlannerROS/max_vel_trans: 0.22
+ * /move_base/DWAPlannerROS/max_vel_x: 0.22
+ * /move_base/DWAPlannerROS/max_vel_y: 0.0
+ * /move_base/DWAPlannerROS/min_vel_theta: 0.25
+ * /move_base/DWAPlannerROS/min_vel_trans: 0.11
+ * /move_base/DWAPlannerROS/min_vel_x: -0.22
+ * /move_base/DWAPlannerROS/min_vel_y: 0.0
+ * /move_base/DWAPlannerROS/occdist_scale: 0.02
+ * /move_base/DWAPlannerROS/oscillation_reset_dist: 0.05
+ * /move_base/DWAPlannerROS/path_distance_bias: 32.0
+ * /move_base/DWAPlannerROS/publish_cost_grid_pc: True
+ * /move_base/DWAPlannerROS/publish_traj_pc: True
+ * /move_base/DWAPlannerROS/scaling_speed: 0.25
+ * /move_base/DWAPlannerROS/sim_time: 1.5
+ * /move_base/DWAPlannerROS/stop_time_buffer: 0.2
+ * /move_base/DWAPlannerROS/vth_samples: 40
+ * /move_base/DWAPlannerROS/vx_samples: 20
+ * /move_base/DWAPlannerROS/vy_samples: 0
+ * /move_base/DWAPlannerROS/xy_goal_tolerance: 0.05
+ * /move_base/DWAPlannerROS/yaw_goal_tolerance: 0.17
+ * /move_base/base_local_planner: dwa_local_planner...
+ * /move_base/conservative_reset_dist: 3.0
+ * /move_base/controller_frequency: 10.0
+ * /move_base/controller_patience: 15.0
+ * /move_base/global_costmap/cost_scaling_factor: 3.0
+ * /move_base/global_costmap/footprint: [[-0.105, -0.105]...
+ * /move_base/global_costmap/global_frame: map
+ * /move_base/global_costmap/inflation_layer/cost_scaling_factor: 3.0
+ * /move_base/global_costmap/inflation_layer/inflation_radius: 1.0
+ * /move_base/global_costmap/inflation_radius: 1.0
+ * /move_base/global_costmap/map_type: costmap
+ * /move_base/global_costmap/observation_sources: scan
+ * /move_base/global_costmap/obstacle_layer/observation_sources: scan
+ * /move_base/global_costmap/obstacle_layer/obstacle_range: 3.0
+ * /move_base/global_costmap/obstacle_layer/raytrace_range: 3.5
+ * /move_base/global_costmap/obstacle_layer/scan/clearing: True
+ * /move_base/global_costmap/obstacle_layer/scan/data_type: LaserScan
+ * /move_base/global_costmap/obstacle_layer/scan/marking: True
+ * /move_base/global_costmap/obstacle_layer/scan/sensor_frame: base_scan
+ * /move_base/global_costmap/obstacle_layer/scan/topic: /scan
+ * /move_base/global_costmap/obstacle_range: 3.0
+ * /move_base/global_costmap/plugins: [{'name': 'static...
+ * /move_base/global_costmap/publish_frequency: 10.0
+ * /move_base/global_costmap/raytrace_range: 3.5
+ * /move_base/global_costmap/robot_base_frame: base_footprint
+ * /move_base/global_costmap/scan/clearing: True
+ * /move_base/global_costmap/scan/data_type: LaserScan
+ * /move_base/global_costmap/scan/marking: True
+ * /move_base/global_costmap/scan/sensor_frame: base_scan
+ * /move_base/global_costmap/scan/topic: scan
+ * /move_base/global_costmap/social_layer/max_ttl_s: 3.0
+ * /move_base/global_costmap/static_map: True
+ * /move_base/global_costmap/transform_tolerance: 0.5
+ * /move_base/global_costmap/update_frequency: 10.0
+ * /move_base/local_costmap/cost_scaling_factor: 3.0
+ * /move_base/local_costmap/footprint: [[-0.105, -0.105]...
+ * /move_base/local_costmap/global_frame: odom
+ * /move_base/local_costmap/height: 3
+ * /move_base/local_costmap/inflation_layer/cost_scaling_factor: 3.0
+ * /move_base/local_costmap/inflation_layer/inflation_radius: 1.0
+ * /move_base/local_costmap/inflation_radius: 1.0
+ * /move_base/local_costmap/map_type: costmap
+ * /move_base/local_costmap/observation_sources: scan
+ * /move_base/local_costmap/obstacle_layer/observation_sources: scan
+ * /move_base/local_costmap/obstacle_layer/obstacle_range: 3.0
+ * /move_base/local_costmap/obstacle_layer/raytrace_range: 3.5
+ * /move_base/local_costmap/obstacle_layer/scan/clearing: True
+ * /move_base/local_costmap/obstacle_layer/scan/data_type: LaserScan
+ * /move_base/local_costmap/obstacle_layer/scan/marking: True
+ * /move_base/local_costmap/obstacle_layer/scan/sensor_frame: base_scan
+ * /move_base/local_costmap/obstacle_layer/scan/topic: /scan
+ * /move_base/local_costmap/obstacle_range: 3.0
+ * /move_base/local_costmap/plugins: [{'name': 'obstac...
+ * /move_base/local_costmap/publish_frequency: 10.0
+ * /move_base/local_costmap/raytrace_range: 3.5
+ * /move_base/local_costmap/resolution: 0.05
+ * /move_base/local_costmap/robot_base_frame: base_footprint
+ * /move_base/local_costmap/rolling_window: True
+ * /move_base/local_costmap/scan/clearing: True
+ * /move_base/local_costmap/scan/data_type: LaserScan
+ * /move_base/local_costmap/scan/marking: True
+ * /move_base/local_costmap/scan/sensor_frame: base_scan
+ * /move_base/local_costmap/scan/topic: scan
+ * /move_base/local_costmap/social_layer/max_ttl_s: 3.0
+ * /move_base/local_costmap/static_map: False
+ * /move_base/local_costmap/transform_tolerance: 0.5
+ * /move_base/local_costmap/update_frequency: 10.0
+ * /move_base/local_costmap/width: 3
+ * /move_base/oscillation_distance: 0.2
+ * /move_base/oscillation_timeout: 0.0
+ * /move_base/planner_frequency: 5.0
+ * /move_base/planner_patience: 5.0
+ * /move_base/recovery_behavior_enabled: False
+ * /move_base/shutdown_costmaps: False
+ * /robot_description: <robot name="turt...
+ * /robot_state_publisher/publish_frequency: 50.0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+    map_server (map_server/map_server)
+    map_to_odom (tf2_ros/static_transform_publisher)
+    move_base (move_base/move_base)
+    robot_state_publisher (robot_state_publisher/robot_state_publisher)
+    spawn_person (gazebo_ros/spawn_model)
+    spawn_robot (gazebo_ros/spawn_model)
+
+auto-starting new master
+[1mprocess[master]: started with pid [125][0m
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/tmp/stage3b_photo_scene.launch http://localhost:11311
+[1msetting /run_id to 6cff5564-f889-11f1-aac6-4a5a032f60a8[0m
+[1mprocess[rosout-1]: started with pid [135][0m
+started core service [/rosout]
+[1mprocess[gazebo-2]: started with pid [138][0m
+[1mprocess[spawn_robot-3]: started with pid [140][0m
+[1mprocess[spawn_person-4]: started with pid [143][0m
+[1mprocess[robot_state_publisher-5]: started with pid [149][0m
+[1mprocess[map_to_odom-6]: started with pid [150][0m
+[1mprocess[map_server-7]: started with pid [151][0m
+[1mprocess[move_base-8]: started with pid [157][0m
+[1m[spawn_robot-3] process has finished cleanly
+log file: /workspace/output/ros_logs/6cff5564-f889-11f1-aac6-4a5a032f60a8/spawn_robot-3*.log[0m
+[1m[spawn_person-4] process has finished cleanly
+log file: /workspace/output/ros_logs/6cff5564-f889-11f1-aac6-4a5a032f60a8/spawn_person-4*.log[0m
+[move_base-8] killing on exit
+[map_server-7] killing on exit
+[map_to_odom-6] killing on exit
+[robot_state_publisher-5] killing on exit
+[gazebo-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

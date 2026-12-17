@@ -1,0 +1,102 @@
+{
+  "a": {
+    "x_mm": 0,
+    "y_mm": 0,
+    "placed_mm": [
+      180,
+      49
+    ],
+    "drawn_mm": [
+      180,
+      49
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "a",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        39,
+        "Door zone",
+        "ok"
+      ]
+    ]
+  },
+  "b": {
+    "x_mm": 0,
+    "y_mm": 50,
+    "placed_mm": [
+      180,
+      40
+    ],
+    "drawn_mm": [
+      180,
+      40
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "b",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        28,
+        "Time from decision request (s)",
+        "ok"
+      ]
+    ]
+  },
+  "key": {
+    "x_mm": 0,
+    "y_mm": 91,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        4,
+        "Robot",
+        "ok"
+      ]
+    ]
+  },
+  "final": {
+    "mm": [
+      180,
+      101
+    ],
+    "png_px": [
+      4252,
+      2386
+    ],
+    "font_pt": [
+      9.0,
+      11.0
+    ],
+    "fonts": [
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "vector_paths": 68,
+    "raster_objects": 0
+  }
+}

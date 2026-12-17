@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-12-17T06:42:03.991509+00:00",
+  "cache": {
+    "counter": 0,
+    "hit_threshold": 0.9731,
+    "entries": []
+  },
+  "l2_lessons": [],
+  "metadata": {
+    "simulated_execution": true,
+    "variant": "full",
+    "scene": "door",
+    "ep_idx": 1
+  }
+}

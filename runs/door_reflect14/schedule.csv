@@ -1,0 +1,7 @@
+﻿scene,variant,episode,paired_seed,speed_m_s,memory_reset,door_conflict,door_start_x,pre_mask,miss_window
+door,full,1,4001,0.4,True,True,4.75,False,False
+door,full,2,4002,0.4,False,True,4.75,False,False
+door,full,3,4003,0.4,False,True,4.75,False,False
+door,full,4,4004,0.4,False,True,4.75,False,False
+door,full,5,4005,0.4,False,True,4.75,False,False
+door,full,6,4006,0.4,False,True,4.75,False,False

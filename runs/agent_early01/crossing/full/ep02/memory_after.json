@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-12-15T13:31:57.165172+00:00",
+  "cache": {
+    "counter": 0,
+    "hit_threshold": 0.9731,
+    "entries": []
+  },
+  "l2_lessons": [],
+  "metadata": {
+    "simulated_execution": true,
+    "variant": "full",
+    "scene": "crossing",
+    "ep_idx": 2
+  }
+}

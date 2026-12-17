@@ -1,0 +1,13 @@
+﻿scene,variant,episode,paired_seed,speed_m_s,memory_reset
+door,full,1,4001,0.5,True
+door,no_memory,1,4001,0.5,True
+door,no_memory,2,4002,0.5,True
+door,full,2,4002,0.5,False
+door,full,3,4003,0.5,False
+door,no_memory,3,4003,0.5,True
+door,no_memory,4,4004,0.5,True
+door,full,4,4004,0.5,False
+door,full,5,4005,0.5,False
+door,no_memory,5,4005,0.5,True
+door,no_memory,6,4006,0.5,True
+door,full,6,4006,0.5,False

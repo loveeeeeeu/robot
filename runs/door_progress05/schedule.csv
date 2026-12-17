@@ -1,0 +1,13 @@
+﻿scene,variant,episode,paired_seed,speed_m_s,memory_reset,door_conflict,door_start_x
+door,full,1,4001,0.4,True,True,4.75
+door,no_memory,1,4001,0.4,True,True,4.75
+door,no_memory,2,4002,0.4,True,True,4.75
+door,full,2,4002,0.4,False,True,4.75
+door,full,3,4003,0.4,False,True,4.75
+door,no_memory,3,4003,0.4,True,True,4.75
+door,no_memory,4,4004,0.4,True,True,4.75
+door,full,4,4004,0.4,False,True,4.75
+door,full,5,4005,0.4,False,True,4.75
+door,no_memory,5,4005,0.4,True,True,4.75
+door,no_memory,6,4006,0.4,True,True,4.75
+door,full,6,4006,0.4,False,True,4.75

@@ -1,0 +1,3 @@
+﻿scene,variant,episode,paired_seed,speed_m_s,memory_reset
+door,full,1,4001,0.5,True
+crossing,full,1,3001,0.5,True
