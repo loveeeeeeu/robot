@@ -1,0 +1,49 @@
+{
+  "simulation_only": true,
+  "failures": [],
+  "before": 22,
+  "during": 100,
+  "after": 22,
+  "global_before": 34,
+  "global_after": 34,
+  "physical_during": 100,
+  "physical_after": 100,
+  "cleared_after_s": 2.2060671670000147,
+  "duplicate_rejected": true,
+  "events": [
+    {
+      "event": "projected",
+      "mono": 471.694355225,
+      "episode_id": "layer_test",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "direction": "RIGHT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.0,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          1.25
+        ],
+        [
+          1.32,
+          1.25
+        ]
+      ]
+    },
+    {
+      "event": "rejected",
+      "mono": 472.596486512,
+      "reason": "old_sequence"
+    }
+  ],
+  "passed": true
+}

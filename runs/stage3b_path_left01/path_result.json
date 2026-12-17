@@ -1,0 +1,2983 @@
+{
+  "mode": "left",
+  "simulation_only": true,
+  "geometry_source": "simulation_ground_truth",
+  "note": "Controlled manual intent; ideal map/odom alignment. Pure mode bypasses independent arbiter.",
+  "outcome": "navigation_failed",
+  "elapsed_s": 53.18052913200154,
+  "samples": 1060,
+  "projection_events": [
+    {
+      "event": "projected",
+      "mono": 32594.405052486,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32594.905364923,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 2,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32595.405623463,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 3,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32595.905925359,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 4,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32596.406533692,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 5,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32596.906614143,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 6,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32597.407109362,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 7,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32597.907446482,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 8,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32598.407750878,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 9,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32598.908087085,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 10,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32599.408393424,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 11,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32599.908699978,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 12,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32600.408990703,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 13,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32600.909176961,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 14,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32601.409422428,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 15,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32601.909777496,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 16,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32602.410074909,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 17,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32602.910382172,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 18,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32603.410702563,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 19,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32603.910857879,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 20,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32604.41133961,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 21,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32604.911612785,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 22,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32605.411856005,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 23,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32605.912219375,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 24,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32606.412442978,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 25,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32606.912863359,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 26,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32607.413360627,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 27,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32607.913693282,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 28,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32608.413828834,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 29,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32608.914171694,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 30,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32609.414383038,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 31,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32609.914736601,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 32,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32610.415235805,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 33,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32610.915415537,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 34,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32611.41565731,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 35,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32611.915924305,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 36,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32612.416164728,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 37,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32612.916385406,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 38,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32613.416821541,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 39,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32613.916953257,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 40,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32614.417175675,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 41,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32614.917623121,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 42,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32615.417739348,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 43,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32615.918145983,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 44,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32616.418484321,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 45,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32616.920167317,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 46,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32617.42043079,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 47,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32617.920888757,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 48,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32618.421152355,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 49,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32618.921469028,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 50,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32619.421685861,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 51,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32619.921979005,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 52,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32620.422300814,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 53,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32620.922530108,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 54,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32621.42288253,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 55,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32621.923108621,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 56,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32622.423520181,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 57,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32622.923782292,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 58,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32623.424246927,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 59,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32623.92451476,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 60,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32624.424794568,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 61,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32624.92494288,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 62,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32625.425248077,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 63,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32625.92571154,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 64,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32626.426162567,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 65,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32626.926292192,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 66,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32627.426720692,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 67,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32627.927145932,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 68,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32628.429310468,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 69,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32628.928402803,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 70,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32629.428698023,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 71,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32629.92890149,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 72,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32630.429155214,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 73,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32630.929417112,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 74,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32631.429824429,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 75,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32631.930243282,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 76,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32632.430801069,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 77,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32632.931210536,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 78,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32633.431451975,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 79,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32633.931782294,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 80,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32634.43211075,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 81,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32634.932548241,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 82,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32635.432830465,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 83,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32635.933216175,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 84,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32636.433538202,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 85,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32636.933991975,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 86,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32637.4342478,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 87,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32637.934553676,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 88,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32638.435025093,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 89,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32638.935512319,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 90,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32639.435665405,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 91,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32639.935997304,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 92,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32640.43668745,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 93,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32640.936928763,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 94,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32641.437293335,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 95,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32641.937532032,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 96,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32642.437887836,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 97,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32642.938280589,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 98,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32643.438537438,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 99,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32643.93885847,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 100,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32644.439301121,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 101,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32644.939891501,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 102,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32645.440126729,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 103,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32645.940343231,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 104,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32646.440931537,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 105,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    },
+    {
+      "event": "projected",
+      "mono": 32646.943164404,
+      "episode_id": "stage3b_path_left",
+      "epoch_id": 0,
+      "request_seq": 106,
+      "direction": "LEFT",
+      "geometry_source": "simulation_ground_truth",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.32,
+          -0.25
+        ],
+        [
+          1.68,
+          -0.25
+        ],
+        [
+          1.68,
+          -1.75
+        ],
+        [
+          1.32,
+          -1.75
+        ]
+      ]
+    }
+  ],
+  "control_p95_ms": 50.18559300151537,
+  "min_center_to_person_m": 1.4389272536009352,
+  "y_near_person": [],
+  "passed": false
+}

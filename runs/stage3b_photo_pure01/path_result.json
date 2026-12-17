@@ -1,0 +1,58 @@
+{
+  "mode": "photo_pure",
+  "simulation_only": true,
+  "geometry_source": "simulation_ground_truth",
+  "note": "Controlled manual intent; ideal map/odom alignment. Pure mode bypasses independent arbiter.",
+  "outcome": "goal_reached",
+  "elapsed_s": 30.649572949000003,
+  "samples": 611,
+  "projection_events": [],
+  "control_p95_ms": null,
+  "min_center_to_person_m": 1.357565369529816,
+  "y_near_person": [
+    0.9785085752931997,
+    0.9822363460567749,
+    0.9840317577912657,
+    0.9872630692545522,
+    0.9887960712707924,
+    0.9915011224262106,
+    0.9927630080674426,
+    0.9949725020085071,
+    0.9959878173563382,
+    0.9977600140323671,
+    0.9985902853493334,
+    1.0000359826494711,
+    1.0006843509663534,
+    1.0016715011439041,
+    1.0020947639236097,
+    1.0027593641129597,
+    1.0030044264174687,
+    1.00332853047919,
+    1.0034178203211443,
+    1.0034534848764793,
+    1.0033955325498256,
+    1.0031173534312332,
+    1.0028841109059716,
+    1.0022958139115035,
+    1.001906669635942,
+    1.0009778120104522,
+    1.0004208287853436,
+    0.9992824801333463
+  ],
+  "photo_crossings_y": [
+    1.0017736102103658
+  ],
+  "photo_line_crossed": false,
+  "passed_behind_photographer": false,
+  "social_judge": {
+    "social_compliance": "unknown",
+    "social_judge": "sim_photo_geometry_v1",
+    "reason": "passage_not_proven",
+    "min_person_center_m": 0.7374692918886603,
+    "crossings_along_m": [
+      1.5017736102103658
+    ]
+  },
+  "social_judge_note": "centerline geometry proxy from simulated static roles; not a human-aware or camera-pose judge",
+  "passed": true
+}

@@ -1,0 +1,68 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "outcome": "goal_reached",
+  "elapsed_s": 56.133338344000094,
+  "end_xy": [
+    3.977756945302058,
+    -0.025892228933736206
+  ],
+  "min_center_to_person_m": 0.8608237434251769,
+  "photo_evaluation": {
+    "social_compliance": "compliant",
+    "social_judge": "sim_photo_geometry_v1",
+    "reason": "behind_photographer",
+    "min_person_center_m": 0.8608234007587946,
+    "crossings_along_m": [
+      -0.8692109040098337
+    ]
+  },
+  "control_p95_ms": 50.49465000001874,
+  "client_event_counts": {
+    "drop": 1,
+    "policy_config": 1,
+    "control": 1143,
+    "request": 3,
+    "adopted": 2,
+    "projection_request": 2,
+    "static_scan_miss": 3,
+    "projection_confirmed": 114,
+    "exec_window_open": 2,
+    "static_scan_refresh": 113,
+    "exec_window_close": 2,
+    "static_passage_complete": 1,
+    "preemptive_slow": 2,
+    "alignment_unavailable": 7,
+    "clear_nudge": 19,
+    "skip_request": 19,
+    "projection_rejected": 1,
+    "alignment_check": 3
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 1
+  },
+  "adopted_intents": {
+    "SLOW_DOWN": 2
+  },
+  "skip_reasons": {
+    "no_social_need": 6,
+    "no_social_need_untrusted": 13
+  },
+  "preemptive_slow_count": 2,
+  "adopted_static_context": 2,
+  "adopted_mono_limits": {
+    "7.0": 2
+  },
+  "states": {
+    "clock_stalled": 1,
+    "scan_stale": 5,
+    "nav_stale": 18,
+    "social_projection_stale": 73,
+    "SLOW_DOWN": 825,
+    "CAUTIOUS_SLOW": 42,
+    "NORMAL_NAV": 180
+  },
+  "passed": true,
+  "navigation_passed": true,
+  "roles_match_world": true
+}

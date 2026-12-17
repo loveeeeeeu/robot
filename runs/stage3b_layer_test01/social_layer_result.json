@@ -1,0 +1,8 @@
+{
+  "simulation_only": true,
+  "failures": [
+    "timeout: real person obstacle"
+  ],
+  "events": [],
+  "passed": false
+}

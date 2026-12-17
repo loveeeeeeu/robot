@@ -1,0 +1,87 @@
+{
+  "simulation_only": true,
+  "roles_and_boxes": "mock",
+  "geometry_source": "Gazebo RGB-D and TF",
+  "failures": [],
+  "projected": {
+    "event": "projected",
+    "mono": 2169.5646666,
+    "episode_id": "stage2-1796810147412157558",
+    "epoch_id": 0,
+    "request_seq": 7,
+    "direction": "PHOTO_BYPASS",
+    "geometry_source": "rgbd",
+    "ttl_s": 2.5,
+    "polygon": [
+      [
+        1.1600879979507075,
+        -0.4086949608765364
+      ],
+      [
+        1.1602959338197867,
+        1.3336237970630054
+      ],
+      [
+        1.5202959312560342,
+        1.3335808331036298
+      ],
+      [
+        1.520087995386955,
+        -0.40873792483591204
+      ]
+    ],
+    "person_xy": null,
+    "photographer_xy": [
+      1.3400879966688313,
+      -0.4087164428562242
+    ],
+    "subject_xy": [
+      1.3401765882063117,
+      0.3336023222048522
+    ]
+  },
+  "role_position_errors_m": [
+    0.18413184573616997,
+    0.2083101136668693
+  ],
+  "passed": true,
+  "events": [
+    {
+      "event": "projected",
+      "mono": 2169.5646666,
+      "episode_id": "stage2-1796810147412157558",
+      "epoch_id": 0,
+      "request_seq": 7,
+      "direction": "PHOTO_BYPASS",
+      "geometry_source": "rgbd",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.1600879979507075,
+          -0.4086949608765364
+        ],
+        [
+          1.1602959338197867,
+          1.3336237970630054
+        ],
+        [
+          1.5202959312560342,
+          1.3335808331036298
+        ],
+        [
+          1.520087995386955,
+          -0.40873792483591204
+        ]
+      ],
+      "person_xy": null,
+      "photographer_xy": [
+        1.3400879966688313,
+        -0.4087164428562242
+      ],
+      "subject_xy": [
+        1.3401765882063117,
+        0.3336023222048522
+      ]
+    }
+  ]
+}

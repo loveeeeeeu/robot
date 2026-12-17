@@ -1,0 +1,13 @@
+{
+  "simulation_only": true,
+  "decision_source": "mock_empty",
+  "failures": [
+    "goal reached and observed wall-reprobe suppression are both required"
+  ],
+  "outcome": "goal_reached",
+  "elapsed_s": 35.899000969999975,
+  "static_wall_skips": 0,
+  "laser_reprobes": 11,
+  "sample_skip": null,
+  "passed": false
+}

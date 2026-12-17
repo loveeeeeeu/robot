@@ -1,0 +1,56 @@
+{
+  "simulation_only": true,
+  "semantic_source": "mock",
+  "a1_source": "mock",
+  "geometry_source": "Gazebo RGB-D and TF",
+  "failures": [],
+  "first_projection": {
+    "event": "projection_request",
+    "mono": 1811.023514704,
+    "episode_id": "stage2-1796809791093387686",
+    "epoch_id": 0,
+    "request_seq": 2,
+    "frame_sim_ts": 0.804,
+    "adopted": true,
+    "intent": "SLOW_DOWN",
+    "direction": "RIGHT",
+    "frame_id": "odom",
+    "ttl_s": 2.5,
+    "person_xy": [
+      1.3393678638224502,
+      -0.16588400196691813
+    ],
+    "robot_yaw": 0.00015241443491414292,
+    "geometry_source": "rgbd",
+    "decision_seq": 1,
+    "skip_reason": null
+  },
+  "tracking_count": 12,
+  "expired_hold": {
+    "wall_monotonic": 1819.28267806,
+    "sim_time": 9.167,
+    "state": "SAFETY_OVERRIDE",
+    "substate": "social_projection_stale",
+    "v": 0.0,
+    "w": 0.0,
+    "sectors": {
+      "all_min": 0.9870116134227314,
+      "all_coverage": 0.9638888888888889,
+      "front_coverage": 0.717391304347826,
+      "front_min": 1.3173354691232322,
+      "rear_coverage": 1.0,
+      "rear_min": 0.9870116134227314,
+      "left_coverage": 1.0,
+      "left_min": 1.1838830187040181,
+      "right_coverage": 1.0,
+      "right_min": 1.1865031735825233
+    },
+    "correlation": {
+      "episode_id": "stage2-1796809791093387686",
+      "epoch_id": 0,
+      "request_seq": 1
+    },
+    "clear_count": 0
+  },
+  "passed": true
+}

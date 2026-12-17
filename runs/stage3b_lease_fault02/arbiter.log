@@ -1,0 +1,6 @@
+Warning: TF_REPEATED_DATA ignoring data with redundant timestamp for frame base_footprint (parent odom) at time 0.453000 according to authority /gazebo
+         at line 277 in /tmp/binarydeb/ros-noetic-tf2-0.7.10/src/buffer_core.cpp
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in greater_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in less_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]

@@ -1,0 +1,74 @@
+{
+  "simulation_only": true,
+  "decision_source": "mock",
+  "geometry_source": "Gazebo RGB-D and TF",
+  "failures": [],
+  "estimated_person_xy": [
+    1.3406345438481901,
+    -0.1658338007767241
+  ],
+  "static_collision_center_xy": [
+    1.5,
+    -0.25
+  ],
+  "error_m": 0.18022568547842066,
+  "projected_event": {
+    "event": "projected",
+    "mono": 1001.561225879,
+    "episode_id": "stage2-1796730776060081384",
+    "epoch_id": 0,
+    "request_seq": 1,
+    "direction": "RIGHT",
+    "geometry_source": "rgbd",
+    "ttl_s": 2.5,
+    "polygon": [
+      [
+        1.1606345516091987,
+        -0.16588665872823327
+      ],
+      [
+        1.5206345360871816,
+        -0.16578094282521494
+      ],
+      [
+        1.5201940531579383,
+        1.3342189924997134
+      ],
+      [
+        1.1601940686799554,
+        1.3341132765966952
+      ]
+    ]
+  },
+  "events": [
+    {
+      "event": "projected",
+      "mono": 1001.561225879,
+      "episode_id": "stage2-1796730776060081384",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "direction": "RIGHT",
+      "geometry_source": "rgbd",
+      "ttl_s": 2.5,
+      "polygon": [
+        [
+          1.1606345516091987,
+          -0.16588665872823327
+        ],
+        [
+          1.5206345360871816,
+          -0.16578094282521494
+        ],
+        [
+          1.5201940531579383,
+          1.3342189924997134
+        ],
+        [
+          1.1601940686799554,
+          1.3341132765966952
+        ]
+      ]
+    }
+  ],
+  "passed": true
+}

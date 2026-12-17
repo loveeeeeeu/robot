@@ -1,0 +1,119 @@
+{
+  "mode": "photo_wall",
+  "simulation_only": true,
+  "geometry_source": "simulation_ground_truth",
+  "note": "Controlled manual intent; ideal map/odom alignment. Pure mode bypasses independent arbiter.",
+  "outcome": "social_hold",
+  "elapsed_s": 4.808563358000015,
+  "samples": 95,
+  "projection_events": [
+    {
+      "event": "social_hold",
+      "mono": 815.306354876,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "frame_sim_ts": 2.865,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 815.806675712,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 2,
+      "frame_sim_ts": 3.364,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 816.307051758,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 3,
+      "frame_sim_ts": 3.864,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 816.807403893,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 4,
+      "frame_sim_ts": 4.3629999999999995,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 817.308392363,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 5,
+      "frame_sim_ts": 4.862,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 817.808186862,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 6,
+      "frame_sim_ts": 5.362,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 818.308388727,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 7,
+      "frame_sim_ts": 5.862,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 818.808409922,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 8,
+      "frame_sim_ts": 6.362,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    },
+    {
+      "event": "social_hold",
+      "mono": 819.308935682,
+      "episode_id": "stage3b_path_photo_wall",
+      "epoch_id": 0,
+      "request_seq": 9,
+      "frame_sim_ts": 6.861,
+      "reason": "photo_back_unavailable",
+      "clearance_m": 0.22500000335276127
+    }
+  ],
+  "control_p95_ms": 50.20046300001013,
+  "min_center_to_person_m": 2.099307092104996,
+  "y_near_person": [],
+  "photo_crossings_y": [],
+  "photo_line_crossed": false,
+  "passed_behind_photographer": false,
+  "social_judge": {
+    "social_compliance": "unknown",
+    "social_judge": "sim_photo_geometry_v1",
+    "reason": "passage_not_proven",
+    "min_person_center_m": 1.4562750840326621,
+    "crossings_along_m": []
+  },
+  "social_judge_note": "centerline geometry proxy from simulated static roles; not a human-aware or camera-pose judge",
+  "passed": true,
+  "stationary_after_block": true,
+  "safe_stationary_observed": true,
+  "graceful_hold": true
+}

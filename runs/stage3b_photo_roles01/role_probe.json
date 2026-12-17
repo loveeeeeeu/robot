@@ -1,0 +1,98 @@
+[
+  {
+    "image": "test_images/01_photo_open.png",
+    "person_count": 2,
+    "persons": [
+      {
+        "xyxy": [
+          423.39,
+          160.51,
+          578.85,
+          746.66
+        ],
+        "confidence": 0.8941,
+        "position": "中"
+      },
+      {
+        "xyxy": [
+          936.99,
+          91.2,
+          1271.64,
+          1004.69
+        ],
+        "confidence": 0.842,
+        "position": "右"
+      }
+    ],
+    "photo_scene": "PHOTO",
+    "photographer_index": 1,
+    "intent": "SLOW_DOWN",
+    "direction": "LEFT",
+    "cache_gate": "clip_margin_below_threshold",
+    "server_elapsed_s": 5.825136300001759
+  },
+  {
+    "image": "test_images/02_photo_wall.png",
+    "person_count": 2,
+    "persons": [
+      {
+        "xyxy": [
+          1077.65,
+          330.92,
+          1287.57,
+          1009.45
+        ],
+        "confidence": 0.8804,
+        "position": "右"
+      },
+      {
+        "xyxy": [
+          1225.47,
+          249.01,
+          1447.39,
+          1082.1
+        ],
+        "confidence": 0.863,
+        "position": "右"
+      }
+    ],
+    "photo_scene": "NOT_PHOTO",
+    "photographer_index": null,
+    "intent": "SLOW_DOWN",
+    "direction": "RIGHT",
+    "cache_gate": "clip_margin_below_threshold",
+    "server_elapsed_s": 5.328640400024597
+  },
+  {
+    "image": "runs/stage3b_photo_scene_probe01/rgb.png",
+    "person_count": 2,
+    "persons": [
+      {
+        "xyxy": [
+          177.74,
+          24.45,
+          298.35,
+          239.23
+        ],
+        "confidence": 0.9153,
+        "position": "右"
+      },
+      {
+        "xyxy": [
+          47.75,
+          23.39,
+          160.41,
+          239.22
+        ],
+        "confidence": 0.8706,
+        "position": "左"
+      }
+    ],
+    "photo_scene": "NOT_PHOTO",
+    "photographer_index": null,
+    "intent": "SLOW_DOWN",
+    "direction": "STRAIGHT",
+    "cache_gate": null,
+    "server_elapsed_s": 4.176119600015227
+  }
+]

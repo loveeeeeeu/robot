@@ -1,0 +1,12 @@
+{
+  "simulation_only": true,
+  "failures": [
+    "timeout: real person obstacle"
+  ],
+  "last_probe_values": {
+    "social_point": 0,
+    "person_region_max": 0
+  },
+  "events": [],
+  "passed": false
+}

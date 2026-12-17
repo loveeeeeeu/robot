@@ -1,0 +1,19 @@
+{
+  "simulation_only": true,
+  "decision_source": "mock_empty",
+  "failures": [],
+  "outcome": "goal_reached",
+  "elapsed_s": 41.29824718300006,
+  "static_wall_skips": 3,
+  "laser_reprobes": 47,
+  "sample_skip": {
+    "event": "skip_request",
+    "mono": 588.718215,
+    "reason": "goal_static_wall_alignment",
+    "mode": "combo",
+    "last_person_count": 0,
+    "last_clip_top1": "空走廊",
+    "last_intent": "CLEAR"
+  },
+  "passed": true
+}
