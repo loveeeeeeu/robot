@@ -10,3 +10,10 @@ venv/
 *.pt
 *.bin
 .cache/
+
+# 重型仿真产物与本地构建（轻量 csv/md/图按需另行添加）
+runs/agent_batch*/
+runs/**/ros_logs/
+runs/social_layer_build*/
+runs/door_build/
+*.so

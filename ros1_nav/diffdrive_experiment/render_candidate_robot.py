@@ -5,6 +5,22 @@ import sys
 import xml.etree.ElementTree as ET
 
 raw = subprocess.check_output(["xacro", "--inorder", "/workspace/ros1_nav/burger_rgbd.urdf.xacro"])
+if os.environ.get("STAGE3C_ONCOMING") == "true" or os.environ.get("STAGE3C_PROBE_FIXTURE")=="true":
+    # The simulated end wall is 5 m from the start. Preserve the arbiter's
+    # finite-return coverage rule, including when the walking target has passed.
+    robot = ET.fromstring(raw)
+    laser = robot.find(".//ray/range/max")
+    if laser is None:
+        raise RuntimeError("missing Gazebo ray sensor")
+    laser.text = "6.0"
+    raw = ET.tostring(robot,encoding="utf-8")
+if os.environ.get("STAGE3B_CAMERA_PROP") == "true":
+    camera_robot = ET.fromstring(raw)
+    camera = camera_robot.find(".//sensor[@name='rgbd_sensor']/camera")
+    camera.find("horizontal_fov").text = "1.55"
+    camera.find("image/width").text = "640"
+    camera.find("image/height").text = "480"
+    raw = ET.tostring(camera_robot, encoding="utf-8")
 old = b"libgazebo_ros_diff_drive.so"
 new = b"libsocial_nav_diffdrive_candidate.so"
 if os.environ.get("EXPERIMENT_DIFFDRIVE") == "1":

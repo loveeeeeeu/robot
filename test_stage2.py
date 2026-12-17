@@ -89,12 +89,14 @@ class ServerTests(unittest.TestCase):
         p = SimpleNamespace(snapshot=snapshot, persons=[person], clip_top1_label="空走廊",
                             clip_top2_label="走廊单人迎面", clip_margin=.1, elapsed_ms=12)
         engine.perception = Mock()
+        engine.perception_lock = threading.Lock()
         engine.perception.process.return_value = p
         engine.router = Mock()
         engine.router.perceive_and_route.return_value = ("社交活动:空走廊", {"k": 1.0}, None, .8, 1.0)
         engine.router.cache_gate_reason.return_value = "detector_conflict_person_vs_empty"
         engine.a2 = Mock()
-        def decide(descriptor, vector, image_path):
+        def decide(descriptor, vector, image_path, *, lesson_scene):
+            self.assertEqual(lesson_scene, "")
             self.assertIn("detector_conflict_person_vs_empty", descriptor)
             self.assertIn("勿把该标签当作事实", descriptor)
             self.assertEqual(Path(image_path).read_bytes(), b"original image bytes")
@@ -130,6 +132,12 @@ class ServerTests(unittest.TestCase):
             self.assertEqual(err.exception.code, 429)
             err.exception.close()
             self.assertLess(time.monotonic() - t0, .5)
+            observe_url = url.replace("/decide", "/observe")
+            observation = {**body, "request_seq": 3, "test_observation": {"person_count": 1}}
+            req = urllib.request.Request(observe_url, json.dumps(observation).encode(),
+                                         {"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=1) as response:
+                self.assertEqual(json.loads(response.read())["person_count"], 1)
             first.join()
             server.shutdown()
             server.server_close()

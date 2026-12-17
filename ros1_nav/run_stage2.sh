@@ -2,8 +2,25 @@
 # Gazebo-only stage 2 harness. Host service must already be running.
 set -u
 source /opt/ros/noetic/setup.bash
+if [[ "${STAGE3C_ONCOMING:-false}" == true || "${STAGE3C_GESTURE:-false}" == true ]]; then
+  export STAGE3B_SOCIAL_LAYER=true
+fi
+# Photo/open-corridor launches always declare SocialLayer plugins. Pure DWA still
+# needs the shared library on the plugin path even when social marking is idle.
+if [[ "${STAGE3B_SOCIAL_LAYER:-false}" == true
+   || "${STAGE3B_PHOTO_SCENE:-false}" == true
+   || "${STAGE3B_OPEN_CORRIDOR:-false}" == true ]]; then
+  source /workspace/social_build/devel/setup.bash
+  export SOCIAL_NAV_CATKIN_SETUP=/workspace/social_build/devel/setup.bash
+fi
 export ROS_HOSTNAME=localhost ROS_IP=127.0.0.1 no_proxy=localhost,127.0.0.1,host.docker.internal
 export GAZEBO_MODEL_DATABASE_URI="" TURTLEBOT3_MODEL=burger LIBGL_ALWAYS_SOFTWARE=1
+mkdir -p /workspace/output/ros_logs
+export ROS_LOG_DIR=/workspace/output/ros_logs
+if [[ "${STAGE3C_ONCOMING:-false}" == true ]]; then
+  export STAGE3B_OPEN_CORRIDOR=true STAGE3B_CAMERA_PROP=true STAGE3B_SIM_JUDGE=true
+  export STAGE3B_SOCIAL_LAYER=true STAGE2_TEST_ENABLED=false STAGE2_FEEDBACK_ENABLED=false
+fi
 # arms_down（默认）= 日常走廊自然垂手 actor；hand_up = 伸手网格，仅作手势停止专项场景。
 case "${STAGE2_PERSON_POSE:-arms_down}" in
   arms_down) default_launch=/workspace/ros1_nav/stage2_actor.launch ;;
@@ -11,14 +28,26 @@ case "${STAGE2_PERSON_POSE:-arms_down}" in
   *) echo 'Invalid STAGE2_PERSON_POSE' >&2; exit 1 ;;
 esac
 export STAGE1_LAUNCH_FILE="${STAGE1_LAUNCH_FILE:-$default_launch}"
+if [[ "${STAGE3B_SOCIAL_LAYER:-false}" == true ]]; then
+  export STAGE1_LAUNCH_FILE=/workspace/ros1_nav/stage3b_sim.launch
+fi
+if [[ "${STAGE3B_PHOTO_SCENE:-false}" == true || "${STAGE3B_OPEN_CORRIDOR:-false}" == true ]]; then
+  python3 /workspace/ros1_nav/render_photo_scene.py >/tmp/stage3b_photo_scene.launch || exit 1
+  export STAGE1_LAUNCH_FILE=/tmp/stage3b_photo_scene.launch
+fi
 if [[ -e /workspace/output/client.jsonl ]]; then echo 'Refusing to overwrite client.jsonl' >&2; exit 1; fi
 bash /workspace/ros1_nav/stage1_launch.sh >/tmp/stage2_world.log 2>&1 & world=$!
-watchdog=""; arbiter=""
+watchdog=""; arbiter=""; projector=""
 cleanup() {
+  [[ -n "${walker:-}" ]] && kill "$walker" 2>/dev/null || true
   [[ -n "$arbiter" ]] && kill "$arbiter" 2>/dev/null || true
+  [[ -n "$projector" ]] && kill "$projector" 2>/dev/null || true
   [[ -n "$watchdog" ]] && kill "$watchdog" 2>/dev/null || true
   kill "$world" 2>/dev/null || true
   wait 2>/dev/null || true
+  [[ -f /tmp/stage3b_projection.log ]] && cp /tmp/stage3b_projection.log /workspace/output/projection.log || true
+  [[ -f /tmp/stage2_arbiter.log ]] && cp /tmp/stage2_arbiter.log /workspace/output/arbiter.log || true
+  [[ -f /tmp/stage2_world.log ]] && cp /tmp/stage2_world.log /workspace/output/world.log || true
 }
 trap cleanup EXIT
 ready=0
@@ -28,6 +57,9 @@ for n in $(seq 1 90); do
   sleep 1
 done
 if [[ "$ready" != 1 ]]; then cat /tmp/stage2_world.log; exit 1; fi
+if [[ "${STAGE3C_ONCOMING:-false}" == true ]]; then
+  python3 /workspace/ros1_nav/oncoming_scene.py >/workspace/output/walker.log 2>&1 & walker=$!
+fi
 # 真实 Episode 前必须等宿主机 /health=ready（含 VLM 预热），避免冷启动污染数据。
 cognition_url="${STAGE2_URL:-http://host.docker.internal:18765/decide}"
 health_url="${cognition_url%/decide}/health"
@@ -48,11 +80,19 @@ if [[ "${STAGE2_ACCEPT:-mock}" == "real" ]]; then
   fi
 fi
 python3 /workspace/ros1_nav/base_watchdog.py >/tmp/stage2_watchdog.log 2>&1 & watchdog=$!
+if [[ "${STAGE3B_SOCIAL_LAYER:-false}" == true ]]; then
+  python3 /workspace/ros1_nav/social_projection.py >/tmp/stage3b_projection.log 2>&1 & projector=$!
+fi
 episode="${STAGE2_EPISODE:-stage2-$(date +%s%N)}"
 python3 /workspace/ros1_nav/arbiter_node.py _cognition_enabled:=true _test_enabled:="${STAGE2_TEST_ENABLED:-true}" \
   _cognition_url:="$cognition_url" \
   _cognition_feedback_url:="${STAGE2_FEEDBACK_URL:-${cognition_url%/decide}/feedback}" \
   _feedback_enabled:="${STAGE2_FEEDBACK_ENABLED:-true}" \
+  _social_projection_enabled:="${STAGE3B_SOCIAL_LAYER:-false}" \
+  _fast_projection_refresh:="${STAGE3B_FAST_REFRESH:-false}" \
+  _photo_projection_enabled:="${STAGE3B_PHOTO_PROJECTION:-false}" \
+  _simulation_social_judge_enabled:="${STAGE3B_SIM_JUDGE:-false}" \
+  _social_hold_enabled:="${STAGE3B_SOCIAL_LAYER:-false}" \
   _cognition_log:=/workspace/output/client.jsonl _frame_output_dir:="${STAGE2_FRAME_DIR:-}" \
   _vlm_policy:="${STAGE2_VLM_POLICY:-combo}" \
   _vlm_min_interval_s:="${STAGE2_VLM_MIN_INTERVAL_S:-2.0}" \
@@ -81,6 +121,11 @@ rc=0
 case "${STAGE2_ACCEPT:-mock}" in
   mock) accept=/workspace/ros1_nav/accept_stage2.py ;;
   real) accept=/workspace/ros1_nav/accept_stage2_real.py ;;
+  projection_mock) accept=/workspace/ros1_nav/accept_stage3b_rgbd.py ;;
+  projection_lease) accept=/workspace/ros1_nav/accept_stage3b_lease.py ;;
+  projection_tracking) accept=/workspace/ros1_nav/accept_stage3b_tracking.py ;;
+  photo_mock) accept=/workspace/ros1_nav/accept_stage3b_photo.py ;;
+  goal_alignment) accept=/workspace/ros1_nav/accept_stage3b_goal.py ;;
   *) echo 'Invalid STAGE2_ACCEPT' >&2; exit 1 ;;
 esac
 python3 -u "$accept" || rc=$?
