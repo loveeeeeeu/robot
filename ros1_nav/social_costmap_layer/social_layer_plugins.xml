@@ -1,0 +1,5 @@
+<library path="lib/libsocial_costmap_layer">
+  <class name="social_costmap_layer/SocialLayer" type="social_costmap_layer::SocialLayer" base_class_type="costmap_2d::Layer">
+    <description>Independent, expiring simulation social zone.</description>
+  </class>
+</library>

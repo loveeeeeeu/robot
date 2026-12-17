@@ -1,0 +1,35 @@
+<launch>
+  <!-- The original navigation stack and physical obstacle layer remain active. -->
+  <include file="/workspace/ros1_nav/stage2_actor.launch"/>
+  <rosparam param="/move_base/local_costmap/plugins">
+    - {name: obstacle_layer, type: "costmap_2d::ObstacleLayer"}
+    - {name: social_layer, type: "social_costmap_layer/SocialLayer"}
+    - {name: inflation_layer, type: "costmap_2d::InflationLayer"}
+  </rosparam>
+  <param name="/move_base/local_costmap/obstacle_layer/obstacle_range" value="3.0"/>
+  <param name="/move_base/local_costmap/obstacle_layer/raytrace_range" value="3.5"/>
+  <param name="/move_base/local_costmap/obstacle_layer/observation_sources" value="scan"/>
+  <rosparam param="/move_base/local_costmap/obstacle_layer/scan">{sensor_frame: base_scan, data_type: LaserScan, topic: /scan, marking: true, clearing: true}</rosparam>
+  <param name="/move_base/local_costmap/social_layer/max_ttl_s" value="3.0"/>
+  <param name="/move_base/local_costmap/inflation_layer/inflation_radius" value="1.0"/>
+  <param name="/move_base/local_costmap/inflation_layer/cost_scaling_factor" value="3.0"/>
+  <!-- Global replanning must see the zone; DWA still consumes its independent local layer. -->
+  <rosparam param="/move_base/global_costmap/plugins">
+    - {name: static_layer, type: "costmap_2d::StaticLayer"}
+    - {name: obstacle_layer, type: "costmap_2d::ObstacleLayer"}
+    - {name: social_layer, type: "social_costmap_layer/SocialLayer"}
+    - {name: inflation_layer, type: "costmap_2d::InflationLayer"}
+  </rosparam>
+  <param name="/move_base/global_costmap/obstacle_layer/obstacle_range" value="3.0"/>
+  <param name="/move_base/global_costmap/obstacle_layer/raytrace_range" value="3.5"/>
+  <param name="/move_base/global_costmap/obstacle_layer/observation_sources" value="scan"/>
+  <rosparam param="/move_base/global_costmap/obstacle_layer/scan">{sensor_frame: base_scan, data_type: LaserScan, topic: /scan, marking: true, clearing: true}</rosparam>
+  <param name="/move_base/global_costmap/social_layer/max_ttl_s" value="3.0"/>
+  <param name="/move_base/global_costmap/inflation_layer/inflation_radius" value="1.0"/>
+  <param name="/move_base/global_costmap/inflation_layer/cost_scaling_factor" value="3.0"/>
+  <!-- A blocked experimental social corridor must not trigger blind rotate-recovery maneuvers. -->
+  <param name="/move_base/recovery_behavior_enabled" value="false"/>
+  <!-- Intentional fail-closed social holds may last >10 s without 0.2 m progress.
+       Test harness supplies a 90 s episode deadline; planner/controller failures remain enabled. -->
+  <param name="/move_base/oscillation_timeout" value="0.0"/>
+</launch>

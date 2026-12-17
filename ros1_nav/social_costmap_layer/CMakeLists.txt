@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.0.2)
+project(social_costmap_layer)
+find_package(catkin REQUIRED COMPONENTS roscpp costmap_2d pluginlib visualization_msgs geometry_msgs tf2_geometry_msgs)
+catkin_package(LIBRARIES social_costmap_layer CATKIN_DEPENDS roscpp costmap_2d pluginlib visualization_msgs geometry_msgs tf2_geometry_msgs)
+include_directories(${catkin_INCLUDE_DIRS})
+add_library(social_costmap_layer src/social_layer.cpp)
+target_compile_features(social_costmap_layer PRIVATE cxx_std_14)
+target_link_libraries(social_costmap_layer ${catkin_LIBRARIES})
