@@ -1,0 +1,7 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,actor_offset_p95_m,yield_observed,release_observed,passed,freeze_s,door_overlap,person_first,gesture_evidence,crossing_sim_s,crossing_robot_y_m,crossing_gap_m,min_actor_m,first_right_lead_s,true_speed_m_s,estimated_speed_m_s,position_p95_m,max_track_gap_s,track_hz,tracking_samples,dual_map_confirmations,geometry,roles_matched
+ep01,crossing,0.5,1,abort_tracking,8.314401371000002,50.95520500000816,2.2021713654119557,0.017176448731491475,False,False,False,,,,,,,,,,,,,,,,,,
+ep02,door,0.5,0,goal_reached,33.980576283000005,50.38947099995994,0.9428694189872047,0.01709815650661493,True,True,True,0.0,False,True,,,,,,,,,,,,,,,
+ep03,gesture,,0,gesture_hold,7.113075993999985,50.36502799998743,2.100000788683549,,,,True,,,,True,,,,,,,,,,,,,,
+ep04,oncoming,0.5,0,goal_reached,27.448424047000003,50.57031400002643,0.950230303032729,0.017084552383713737,,,True,,,,,13.721,-0.6564545200293757,0.9549262899552144,0.950230303032729,2.58,0.5007751939786508,0.4689166801001641,0.04390931824587209,0.051000000000000156,19.880212698333267,52,61,,
+ep05,photo_wall,,0,social_hold,7.814985221000029,50.23285200002192,1.5695084389004013,,,,True,,,,,,,,,,,,,,,,,passage_not_proven,True
+ep06,photo_open,,0,goal_reached,57.66161233999998,50.747494000006554,0.8568782396093678,,,,True,,,,,,,,,,,,,,,,,behind_photographer,True

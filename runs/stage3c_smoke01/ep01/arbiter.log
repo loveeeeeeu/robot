@@ -1,0 +1,4 @@
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in greater_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in less_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]

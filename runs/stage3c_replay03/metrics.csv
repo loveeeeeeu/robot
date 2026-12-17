@@ -1,0 +1,2 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,actor_offset_p95_m,yield_observed,release_observed,crossing_offset_m,cut_in,behind,passed
+ep01,crossing,0.5,0,goal_reached,30.299805801999923,50.290689999997085,2.2018561029672505,0.017034567216365037,True,True,-2.2542019018913644,False,True,True

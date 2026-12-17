@@ -1,0 +1,2 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,geometry,roles_matched,passed
+ep01,photo_wall,,0,social_hold,6.9129109780000135,51.11412400003701,1.5695095231005276,passage_not_proven,True,True

@@ -1,0 +1,494 @@
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+[33m[WARN] [1797245617.602858471, 0.270000000]: global_costmap: Pre-Hydro parameter "static_map" unused since "plugins" is provided[0m
+[33m[WARN] [1797245617.604455243, 0.272000000]: global_costmap: Pre-Hydro parameter "map_type" unused since "plugins" is provided[0m
+[33m[WARN] [1797245618.049838520, 0.696000000]: local_costmap: Pre-Hydro parameter "static_map" unused since "plugins" is provided[0m
+[33m[WARN] [1797245618.050199402, 0.697000000]: local_costmap: Pre-Hydro parameter "map_type" unused since "plugins" is provided[0m
+[33m[WARN] [1797245623.459794228, 6.078000000]: DWA planner failed to produce path.[0m
+[0m[INFO] [1797245617.605111879, 0.272000000]: global_costmap: Using plugin "static_layer"[0m
+[0m[INFO] [1797245617.614775626, 0.282000000]: Requesting the map...[0m
+[0m[INFO] [1797245617.837069215, 0.485000000]: Resizing costmap to 160 X 80 at 0.050000 m/pix[0m
+[0m[INFO] [1797245617.937592006, 0.585000000]: Received a 160 X 80 map at 0.050000 m/pix[0m
+[0m[INFO] [1797245617.941196185, 0.588000000]: global_costmap: Using plugin "obstacle_layer"[0m
+[0m[INFO] [1797245617.947437459, 0.595000000]:     Subscribed to Topics: scan[0m
+[0m[INFO] [1797245617.963105261, 0.610000000]: global_costmap: Using plugin "social_layer"[0m
+[0m[INFO] [1797245617.980782880, 0.628000000]: global_costmap: Using plugin "inflation_layer"[0m
+[0m[INFO] [1797245618.050808268, 0.697000000]: local_costmap: Using plugin "obstacle_layer"[0m
+[0m[INFO] [1797245618.055955425, 0.702000000]:     Subscribed to Topics: scan[0m
+[0m[INFO] [1797245618.076386388, 0.723000000]: local_costmap: Using plugin "social_layer"[0m
+[0m[INFO] [1797245618.079253321, 0.726000000]: local_costmap: Using plugin "inflation_layer"[0m
+[0m[INFO] [1797245618.127049189, 0.774000000]: Created local_planner dwa_local_planner/DWAPlannerROS[0m
+[0m[INFO] [1797245618.130426283, 0.777000000]: Sim period is set to 0.10[0m
+[0m[INFO] [1797245618.327229366, 0.973000000]: Recovery behavior will clear layer 'obstacles'[0m
+[0m[INFO] [1797245618.331848312, 0.977000000]: Recovery behavior will clear layer 'obstacles'[0m
+[0m[INFO] [1797245618.433034877, 1.077000000]: odom received![0m
+[0m[INFO] [1797245618.632958845, 1.277000000]: Got new plan[0m
+[0m[INFO] [1797245618.832608699, 1.474000000]: Got new plan[0m
+[0m[INFO] [1797245619.032842672, 1.674000000]: Got new plan[0m
+[0m[INFO] [1797245619.234880619, 1.873000000]: Got new plan[0m
+[0m[INFO] [1797245619.437117145, 2.073000000]: Got new plan[0m
+[0m[INFO] [1797245619.638655782, 2.273000000]: Got new plan[0m
+[0m[INFO] [1797245619.837807711, 2.473000000]: Got new plan[0m
+[0m[INFO] [1797245620.038168585, 2.673000000]: Got new plan[0m
+[0m[INFO] [1797245620.240708537, 2.873000000]: Got new plan[0m
+[0m[INFO] [1797245620.443389963, 3.073000000]: Got new plan[0m
+[0m[INFO] [1797245620.641308954, 3.273000000]: Got new plan[0m
+[0m[INFO] [1797245620.842145182, 3.474000000]: Got new plan[0m
+[0m[INFO] [1797245621.041444329, 3.673000000]: Got new plan[0m
+[0m[INFO] [1797245621.243272589, 3.873000000]: Got new plan[0m
+[0m[INFO] [1797245621.443572494, 4.073000000]: Got new plan[0m
+[0m[INFO] [1797245621.647017245, 4.273000000]: Got new plan[0m
+[0m[INFO] [1797245621.850171452, 4.473000000]: Got new plan[0m
+[0m[INFO] [1797245622.049864941, 4.673000000]: Got new plan[0m
+[0m[INFO] [1797245622.250984150, 4.873000000]: Got new plan[0m
+[0m[INFO] [1797245622.450131443, 5.073000000]: Got new plan[0m
+[0m[INFO] [1797245622.650415531, 5.273000000]: Got new plan[0m
+[0m[INFO] [1797245622.851223700, 5.473000000]: Got new plan[0m
+[0m[INFO] [1797245623.051826227, 5.673000000]: Got new plan[0m
+[0m[INFO] [1797245623.253238279, 5.873000000]: Got new plan[0m
+[0m[INFO] [1797245623.455765656, 6.073000000]: Got new plan[0m
+[0m[INFO] [1797245623.555500258, 6.173000000]: Got new plan[0m
+[0m[INFO] [1797245623.756080333, 6.373000000]: Got new plan[0m
+[0m[INFO] [1797245623.956273952, 6.573000000]: Got new plan[0m
+[0m[INFO] [1797245624.157213335, 6.773000000]: Got new plan[0m
+[0m[INFO] [1797245624.357782092, 6.973000000]: Got new plan[0m
+[0m[INFO] [1797245624.559571977, 7.174000000]: Got new plan[0m
+[0m[INFO] [1797245624.760727182, 7.373000000]: Got new plan[0m
+[0m[INFO] [1797245624.962842569, 7.573000000]: Got new plan[0m
+[0m[INFO] [1797245625.163344244, 7.773000000]: Got new plan[0m
+[0m[INFO] [1797245625.364251109, 7.973000000]: Got new plan[0m
+[0m[INFO] [1797245625.565296942, 8.173000000]: Got new plan[0m
+[0m[INFO] [1797245625.767312673, 8.373000000]: Got new plan[0m
+[0m[INFO] [1797245625.969044274, 8.573000000]: Got new plan[0m
+[0m[INFO] [1797245626.169669050, 8.773000000]: Got new plan[0m
+[0m[INFO] [1797245626.368784571, 8.973000000]: Got new plan[0m
+[0m[INFO] [1797245626.570970949, 9.173000000]: Got new plan[0m
+[0m[INFO] [1797245626.775810660, 9.373000000]: Got new plan[0m
+[0m[INFO] [1797245626.977016593, 9.574000000]: Got new plan[0m
+[0m[INFO] [1797245627.176095924, 9.773000000]: Got new plan[0m
+[0m[INFO] [1797245627.376826130, 9.974000000]: Got new plan[0m
+[0m[INFO] [1797245627.577691784, 10.173000000]: Got new plan[0m
+[0m[INFO] [1797245627.778533728, 10.374000000]: Got new plan[0m
+[0m[INFO] [1797245627.978707026, 10.573000000]: Got new plan[0m
+[0m[INFO] [1797245628.179740292, 10.773000000]: Got new plan[0m
+[0m[INFO] [1797245628.379693909, 10.973000000]: Got new plan[0m
+[0m[INFO] [1797245628.580794623, 11.173000000]: Got new plan[0m
+[0m[INFO] [1797245628.782429436, 11.373000000]: Got new plan[0m
+[0m[INFO] [1797245628.985298396, 11.573000000]: Got new plan[0m
+[0m[INFO] [1797245629.185993965, 11.773000000]: Got new plan[0m
+[0m[INFO] [1797245629.386473316, 11.973000000]: Got new plan[0m
+[0m[INFO] [1797245629.586816053, 12.173000000]: Got new plan[0m
+[0m[INFO] [1797245629.790897152, 12.374000000]: Got new plan[0m
+[0m[INFO] [1797245629.989941347, 12.573000000]: Got new plan[0m
+[0m[INFO] [1797245630.192721458, 12.773000000]: Got new plan[0m
+[0m[INFO] [1797245630.393245263, 12.974000000]: Got new plan[0m
+[0m[INFO] [1797245630.593460093, 13.173000000]: Got new plan[0m
+[0m[INFO] [1797245630.794069836, 13.373000000]: Got new plan[0m
+[0m[INFO] [1797245630.994117360, 13.573000000]: Got new plan[0m
+[0m[INFO] [1797245631.196569989, 13.773000000]: Got new plan[0m
+[0m[INFO] [1797245631.395810422, 13.973000000]: Got new plan[0m
+[0m[INFO] [1797245631.597108645, 14.173000000]: Got new plan[0m
+[0m[INFO] [1797245631.800144643, 14.373000000]: Got new plan[0m
+[0m[INFO] [1797245632.001132701, 14.574000000]: Got new plan[0m
+[0m[INFO] [1797245632.202041049, 14.773000000]: Got new plan[0m
+[0m[INFO] [1797245632.404345006, 14.973000000]: Got new plan[0m
+[0m[INFO] [1797245632.604234274, 15.173000000]: Got new plan[0m
+[0m[INFO] [1797245632.805801226, 15.374000000]: Got new plan[0m
+[0m[INFO] [1797245633.006264828, 15.573000000]: Got new plan[0m
+[0m[INFO] [1797245633.206828491, 15.773000000]: Got new plan[0m
+[0m[INFO] [1797245633.408433976, 15.973000000]: Got new plan[0m
+[0m[INFO] [1797245633.610423714, 16.173000000]: Got new plan[0m
+[0m[INFO] [1797245633.812413932, 16.373000000]: Got new plan[0m
+[0m[INFO] [1797245634.014552345, 16.573000000]: Got new plan[0m
+[0m[INFO] [1797245634.214293236, 16.773000000]: Got new plan[0m
+[0m[INFO] [1797245634.415221869, 16.973000000]: Got new plan[0m
+[0m[INFO] [1797245634.616390925, 17.173000000]: Got new plan[0m
+[0m[INFO] [1797245634.815819040, 17.374000000]: Got new plan[0m
+[0m[INFO] [1797245635.018988071, 17.574000000]: Got new plan[0m
+[0m[INFO] [1797245635.219400212, 17.773000000]: Got new plan[0m
+[0m[INFO] [1797245635.423748606, 17.973000000]: Got new plan[0m
+[0m[INFO] [1797245635.625541635, 18.173000000]: Got new plan[0m
+[0m[INFO] [1797245635.822531489, 18.373000000]: Got new plan[0m
+[0m[INFO] [1797245636.023982850, 18.573000000]: Got new plan[0m
+[0m[INFO] [1797245636.223486716, 18.773000000]: Got new plan[0m
+[0m[INFO] [1797245636.425301595, 18.973000000]: Got new plan[0m
+[0m[INFO] [1797245636.625092742, 19.173000000]: Got new plan[0m
+[0m[INFO] [1797245636.825660872, 19.374000000]: Got new plan[0m
+[0m[INFO] [1797245637.028086618, 19.574000000]: Got new plan[0m
+[0m[INFO] [1797245637.228223440, 19.773000000]: Got new plan[0m
+[0m[INFO] [1797245637.429569052, 19.973000000]: Got new plan[0m
+[0m[INFO] [1797245637.629368641, 20.173000000]: Got new plan[0m
+[0m[INFO] [1797245637.831736666, 20.373000000]: Got new plan[0m
+[0m[INFO] [1797245638.034398286, 20.574000000]: Got new plan[0m
+[0m[INFO] [1797245638.231291579, 20.773000000]: Got new plan[0m
+[0m[INFO] [1797245638.431289476, 20.973000000]: Got new plan[0m
+[0m[INFO] [1797245638.632732880, 21.173000000]: Got new plan[0m
+[0m[INFO] [1797245638.834195106, 21.373000000]: Got new plan[0m
+[0m[INFO] [1797245639.037684442, 21.573000000]: Got new plan[0m
+[0m[INFO] [1797245639.240674239, 21.773000000]: Got new plan[0m
+[0m[INFO] [1797245639.438255151, 21.973000000]: Got new plan[0m
+[0m[INFO] [1797245639.639823989, 22.173000000]: Got new plan[0m
+[0m[INFO] [1797245639.840171936, 22.373000000]: Got new plan[0m
+[0m[INFO] [1797245640.041718404, 22.573000000]: Got new plan[0m
+[0m[INFO] [1797245640.243946148, 22.773000000]: Got new plan[0m
+[0m[INFO] [1797245640.444145779, 22.974000000]: Got new plan[0m
+[0m[INFO] [1797245640.647740689, 23.173000000]: Got new plan[0m
+[0m[INFO] [1797245640.847913844, 23.374000000]: Got new plan[0m
+[0m[INFO] [1797245641.048120746, 23.573000000]: Got new plan[0m
+[0m[INFO] [1797245641.249788258, 23.773000000]: Got new plan[0m
+[0m[INFO] [1797245641.449174702, 23.973000000]: Got new plan[0m
+[0m[INFO] [1797245641.650232543, 24.173000000]: Got new plan[0m
+[0m[INFO] [1797245641.849910859, 24.373000000]: Got new plan[0m
+[0m[INFO] [1797245642.053330206, 24.573000000]: Got new plan[0m
+[0m[INFO] [1797245642.255192712, 24.773000000]: Got new plan[0m
+[0m[INFO] [1797245642.453819285, 24.973000000]: Got new plan[0m
+[0m[INFO] [1797245642.657700641, 25.174000000]: Got new plan[0m
+[0m[INFO] [1797245642.856210941, 25.373000000]: Got new plan[0m
+[0m[INFO] [1797245643.059142838, 25.573000000]: Got new plan[0m
+[0m[INFO] [1797245643.257161046, 25.773000000]: Got new plan[0m
+[0m[INFO] [1797245643.458610276, 25.973000000]: Got new plan[0m
+[0m[INFO] [1797245643.659146018, 26.173000000]: Got new plan[0m
+[0m[INFO] [1797245643.862159331, 26.373000000]: Got new plan[0m
+[0m[INFO] [1797245644.063774599, 26.573000000]: Got new plan[0m
+[0m[INFO] [1797245644.264758436, 26.773000000]: Got new plan[0m
+[0m[INFO] [1797245644.466219465, 26.973000000]: Got new plan[0m
+[0m[INFO] [1797245644.668652915, 27.174000000]: Got new plan[0m
+[0m[INFO] [1797245644.866677437, 27.373000000]: Got new plan[0m
+[0m[INFO] [1797245645.069358693, 27.573000000]: Got new plan[0m
+[0m[INFO] [1797245645.269824344, 27.773000000]: Got new plan[0m
+[0m[INFO] [1797245645.478524035, 27.974000000]: Got new plan[0m
+[0m[INFO] [1797245645.680409802, 28.173000000]: Got new plan[0m
+[0m[INFO] [1797245645.880114126, 28.373000000]: Got new plan[0m
+[0m[INFO] [1797245646.082362702, 28.573000000]: Got new plan[0m
+[0m[INFO] [1797245646.283239776, 28.773000000]: Got new plan[0m
+[0m[INFO] [1797245646.483595227, 28.973000000]: Got new plan[0m
+[0m[INFO] [1797245646.684016314, 29.174000000]: Got new plan[0m
+[0m[INFO] [1797245646.884575096, 29.373000000]: Got new plan[0m
+[0m[INFO] [1797245647.085008916, 29.573000000]: Got new plan[0m
+[0m[INFO] [1797245647.286876254, 29.773000000]: Got new plan[0m
+[0m[INFO] [1797245647.487478168, 29.973000000]: Got new plan[0m
+[0m[INFO] [1797245647.689110137, 30.173000000]: Got new plan[0m
+[0m[INFO] [1797245647.889648162, 30.373000000]: Got new plan[0m
+[0m[INFO] [1797245648.091451678, 30.573000000]: Got new plan[0m
+[0m[INFO] [1797245648.290075675, 30.773000000]: Got new plan[0m
+[0m[INFO] [1797245648.492286999, 30.973000000]: Got new plan[0m
+[0m[INFO] [1797245648.692333614, 31.173000000]: Got new plan[0m
+[0m[INFO] [1797245648.894367638, 31.373000000]: Got new plan[0m
+[0m[INFO] [1797245649.093143805, 31.573000000]: Got new plan[0m
+[0m[INFO] [1797245649.296034627, 31.774000000]: Got new plan[0m
+[0m[INFO] [1797245649.496502447, 31.973000000]: Got new plan[0m
+[0m[INFO] [1797245649.698465200, 32.173000000]: Got new plan[0m
+[0m[INFO] [1797245649.896781022, 32.373000000]: Got new plan[0m
+[0m[INFO] [1797245650.097598140, 32.573000000]: Got new plan[0m
+[0m[INFO] [1797245650.298666024, 32.773000000]: Got new plan[0m
+[0m[INFO] [1797245650.502112156, 32.973000000]: Got new plan[0m
+[0m[INFO] [1797245650.704643482, 33.173000000]: Got new plan[0m
+[0m[INFO] [1797245650.906160903, 33.373000000]: Got new plan[0m
+[0m[INFO] [1797245651.107764247, 33.574000000]: Got new plan[0m
+[0m[INFO] [1797245651.307626534, 33.773000000]: Got new plan[0m
+[0m[INFO] [1797245651.509815625, 33.974000000]: Got new plan[0m
+[0m[INFO] [1797245651.710439708, 34.173000000]: Got new plan[0m
+[0m[INFO] [1797245651.913352096, 34.374000000]: Got new plan[0m
+[0m[INFO] [1797245652.112633983, 34.573000000]: Got new plan[0m
+[0m[INFO] [1797245652.313032826, 34.773000000]: Got new plan[0m
+[0m[INFO] [1797245652.516448191, 34.973000000]: Got new plan[0m
+[0m[INFO] [1797245652.715989852, 35.173000000]: Got new plan[0m
+[0m[INFO] [1797245652.917016862, 35.373000000]: Got new plan[0m
+[0m[INFO] [1797245653.117168082, 35.574000000]: Got new plan[0m
+[0m[INFO] [1797245653.316664932, 35.773000000]: Got new plan[0m
+[0m[INFO] [1797245653.518962194, 35.974000000]: Got new plan[0m
+[0m[INFO] [1797245653.719380937, 36.173000000]: Got new plan[0m
+[0m[INFO] [1797245653.918805270, 36.373000000]: Got new plan[0m
+[0m[INFO] [1797245654.121584967, 36.574000000]: Got new plan[0m
+[0m[INFO] [1797245654.324637047, 36.773000000]: Got new plan[0m
+[0m[INFO] [1797245654.524237849, 36.973000000]: Got new plan[0m
+[0m[INFO] [1797245654.724726336, 37.174000000]: Got new plan[0m
+[0m[INFO] [1797245654.925519021, 37.374000000]: Got new plan[0m
+[0m[INFO] [1797245655.125843616, 37.573000000]: Got new plan[0m
+[0m[INFO] [1797245655.325603116, 37.773000000]: Got new plan[0m
+[0m[INFO] [1797245655.525835003, 37.973000000]: Got new plan[0m
+[0m[INFO] [1797245655.728881824, 38.173000000]: Got new plan[0m
+[0m[INFO] [1797245655.931603882, 38.373000000]: Got new plan[0m
+[0m[INFO] [1797245656.132179428, 38.573000000]: Got new plan[0m
+[0m[INFO] [1797245656.335737194, 38.774000000]: Got new plan[0m
+[0m[INFO] [1797245656.533022424, 38.973000000]: Got new plan[0m
+[0m[INFO] [1797245656.735803986, 39.173000000]: Got new plan[0m
+[0m[INFO] [1797245656.936733632, 39.373000000]: Got new plan[0m
+[0m[INFO] [1797245657.136479389, 39.573000000]: Got new plan[0m
+[0m[INFO] [1797245657.339399251, 39.773000000]: Got new plan[0m
+[0m[INFO] [1797245657.539816850, 39.973000000]: Got new plan[0m
+[0m[INFO] [1797245657.741697237, 40.173000000]: Got new plan[0m
+[0m[INFO] [1797245657.941480805, 40.373000000]: Got new plan[0m
+[0m[INFO] [1797245658.143790030, 40.573000000]: Got new plan[0m
+[0m[INFO] [1797245658.345007767, 40.773000000]: Got new plan[0m
+[0m[INFO] [1797245658.545462376, 40.973000000]: Got new plan[0m
+[0m[INFO] [1797245658.745926377, 41.173000000]: Got new plan[0m
+[0m[INFO] [1797245658.946998694, 41.373000000]: Got new plan[0m
+[0m[INFO] [1797245659.150450317, 41.574000000]: Got new plan[0m
+[0m[INFO] [1797245659.353991502, 41.773000000]: Got new plan[0m
+[0m[INFO] [1797245659.554787994, 41.973000000]: Got new plan[0m
+[0m[INFO] [1797245659.757581064, 42.173000000]: Got new plan[0m
+[0m[INFO] [1797245659.956596270, 42.373000000]: Got new plan[0m
+[0m[INFO] [1797245660.157952583, 42.573000000]: Got new plan[0m
+[0m[INFO] [1797245660.359399926, 42.773000000]: Got new plan[0m
+[0m[INFO] [1797245660.560479072, 42.974000000]: Got new plan[0m
+[0m[INFO] [1797245660.761616604, 43.173000000]: Got new plan[0m
+[0m[INFO] [1797245660.964361269, 43.373000000]: Got new plan[0m
+[0m[INFO] [1797245661.164298220, 43.573000000]: Got new plan[0m
+[0m[INFO] [1797245661.366924924, 43.773000000]: Got new plan[0m
+[0m[INFO] [1797245661.566023330, 43.973000000]: Got new plan[0m
+[0m[INFO] [1797245661.767602204, 44.173000000]: Got new plan[0m
+[0m[INFO] [1797245661.968031330, 44.373000000]: Got new plan[0m
+[0m[INFO] [1797245662.170159761, 44.573000000]: Got new plan[0m
+[0m[INFO] [1797245662.369909578, 44.774000000]: Got new plan[0m
+[0m[INFO] [1797245662.573061976, 44.973000000]: Got new plan[0m
+[0m[INFO] [1797245662.773095366, 45.173000000]: Got new plan[0m
+[0m[INFO] [1797245662.972705082, 45.373000000]: Got new plan[0m
+[0m[INFO] [1797245663.174497846, 45.573000000]: Got new plan[0m
+[0m[INFO] [1797245663.376823802, 45.773000000]: Got new plan[0m
+[0m[INFO] [1797245663.579144198, 45.973000000]: Got new plan[0m
+[0m[INFO] [1797245663.779233776, 46.173000000]: Got new plan[0m
+[0m[INFO] [1797245663.979733346, 46.373000000]: Got new plan[0m
+[0m[INFO] [1797245664.181174182, 46.573000000]: Got new plan[0m
+[0m[INFO] [1797245664.382601210, 46.773000000]: Got new plan[0m
+[0m[INFO] [1797245664.584479689, 46.973000000]: Got new plan[0m
+[0m[INFO] [1797245664.786805385, 47.174000000]: Got new plan[0m
+[0m[INFO] [1797245664.988168328, 47.373000000]: Got new plan[0m
+[0m[INFO] [1797245665.190023948, 47.573000000]: Got new plan[0m
+[0m[INFO] [1797245665.390823989, 47.773000000]: Got new plan[0m
+[0m[INFO] [1797245665.589914195, 47.973000000]: Got new plan[0m
+[0m[INFO] [1797245665.791296741, 48.173000000]: Got new plan[0m
+[0m[INFO] [1797245665.995510586, 48.374000000]: Got new plan[0m
+[0m[INFO] [1797245666.196981991, 48.573000000]: Got new plan[0m
+[0m[INFO] [1797245666.399337617, 48.773000000]: Got new plan[0m
+[0m[INFO] [1797245666.600628126, 48.973000000]: Got new plan[0m
+[0m[INFO] [1797245666.801441388, 49.173000000]: Got new plan[0m
+[0m[INFO] [1797245667.004983277, 49.374000000]: Got new plan[0m
+[0m[INFO] [1797245667.204192353, 49.573000000]: Got new plan[0m
+[0m[INFO] [1797245667.404068447, 49.773000000]: Got new plan[0m
+[0m[INFO] [1797245667.606920045, 49.974000000]: Got new plan[0m
+[0m[INFO] [1797245667.807791613, 50.173000000]: Got new plan[0m
+[0m[INFO] [1797245668.009117555, 50.373000000]: Got new plan[0m
+[0m[INFO] [1797245668.211223948, 50.573000000]: Got new plan[0m
+[0m[INFO] [1797245668.409728775, 50.773000000]: Got new plan[0m
+[0m[INFO] [1797245668.613708153, 50.973000000]: Got new plan[0m
+[0m[INFO] [1797245668.811815610, 51.173000000]: Got new plan[0m
+[0m[INFO] [1797245669.012674585, 51.373000000]: Got new plan[0m
+[0m[INFO] [1797245669.213274588, 51.573000000]: Got new plan[0m
+[0m[INFO] [1797245669.414975969, 51.773000000]: Got new plan[0m
+[0m[INFO] [1797245669.617553091, 51.973000000]: Got new plan[0m
+[0m[INFO] [1797245669.820909848, 52.174000000]: Got new plan[0m
+[0m[INFO] [1797245670.022705900, 52.373000000]: Got new plan[0m
+[0m[INFO] [1797245670.222740543, 52.573000000]: Got new plan[0m
+[0m[INFO] [1797245670.424334700, 52.773000000]: Got new plan[0m
+[0m[INFO] [1797245670.623160867, 52.973000000]: Got new plan[0m
+[0m[INFO] [1797245670.823805331, 53.174000000]: Got new plan[0m
+[0m[INFO] [1797245671.025766067, 53.373000000]: Got new plan[0m
+[0m[INFO] [1797245671.229001446, 53.573000000]: Got new plan[0m
+[0m[INFO] [1797245671.429354590, 53.773000000]: Got new plan[0m
+[0m[INFO] [1797245671.631299442, 53.974000000]: Got new plan[0m
+[0m[INFO] [1797245671.831350868, 54.173000000]: Got new plan[0m
+[0m[INFO] [1797245672.033896131, 54.373000000]: Got new plan[0m
+[0m[INFO] [1797245672.235646767, 54.573000000]: Got new plan[0m
+[0m[INFO] [1797245672.442503250, 54.773000000]: Got new plan[0m
+[0m[INFO] [1797245672.644295094, 54.974000000]: Got new plan[0m
+[0m[INFO] [1797245672.845965959, 55.174000000]: Got new plan[0m
+[0m[INFO] [1797245673.046138846, 55.373000000]: Got new plan[0m
+[0m[INFO] [1797245673.248320028, 55.574000000]: Got new plan[0m
+[0m[INFO] [1797245673.451179074, 55.773000000]: Got new plan[0m
+[0m[INFO] [1797245673.653733366, 55.973000000]: Got new plan[0m
+[0m[INFO] [1797245673.855369324, 56.173000000]: Got new plan[0m
+[0m[INFO] [1797245674.058052238, 56.373000000]: Got new plan[0m
+[0m[INFO] [1797245674.257840522, 56.573000000]: Got new plan[0m
+[0m[INFO] [1797245674.459762690, 56.773000000]: Got new plan[0m
+[0m[INFO] [1797245674.664026479, 56.973000000]: Got new plan[0m
+[0m[INFO] [1797245674.868881307, 57.174000000]: Got new plan[0m
+[0m[INFO] [1797245675.072036688, 57.373000000]: Got new plan[0m
+[0m[INFO] [1797245675.271619172, 57.573000000]: Got new plan[0m
+[0m[INFO] [1797245675.474965716, 57.773000000]: Got new plan[0m
+[0m[INFO] [1797245675.679096224, 57.973000000]: Got new plan[0m
+[0m[INFO] [1797245675.880258120, 58.173000000]: Got new plan[0m
+[0m[INFO] [1797245676.083120241, 58.374000000]: Got new plan[0m
+[0m[INFO] [1797245676.286535817, 58.573000000]: Got new plan[0m
+[0m[INFO] [1797245676.486456573, 58.773000000]: Got new plan[0m
+[0m[INFO] [1797245676.687780311, 58.973000000]: Got new plan[0m
+[0m[INFO] [1797245676.888531336, 59.173000000]: Got new plan[0m
+[0m[INFO] [1797245676.888586949, 59.173000000]: Goal reached[0m
+[0m[INFO] [1797245614.552551224]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1797245614.554149053]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+[0m[INFO] [1797245615.337636148]: waitForService: Service [/gazebo/set_physics_properties] is now available.[0m
+[0m[INFO] [1797245616.891160606, 0.001000000]: Camera Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[INFO] [1797245616.894125176, 0.001000000]: Camera Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1797245617.190029768, 0.001000000]: Laser Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[INFO] [1797245617.190120591, 0.001000000]: Starting Laser Plugin (ns = /)[0m
+[0m[INFO] [1797245617.191790815, 0.001000000]: Laser Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1797245617.286301821, 0.001000000]: Starting plugin DiffDrive(ns = //)[0m
+[0m[INFO] [1797245617.286394152, 0.001000000]: DiffDrive(ns = //): <rosDebugLevel> = na[0m
+[0m[INFO] [1797245617.287514480, 0.001000000]: DiffDrive(ns = //): <tf_prefix> = [0m
+[0m[INFO] [1797245617.289475896, 0.001000000]: DiffDrive(ns = //): Advertise joint_states[0m
+[0m[INFO] [1797245617.292132760, 0.001000000]: DiffDrive(ns = //): Try to subscribe to cmd_vel[0m
+[0m[INFO] [1797245617.295574137, 0.001000000]: DiffDrive(ns = //): Subscribe to cmd_vel[0m
+[0m[INFO] [1797245617.299343549, 0.001000000]: DiffDrive(ns = //): Advertise odom on odom [0m
+[0m[INFO] [1797245617.541226290, 0.209000000]: Physics dynamic reconfigure ready.[0m
+... logging to /workspace/output/ros_logs/996f3908-f7ac-11f1-8e24-de51714ff0a9/roslaunch-86ef2d10c5b3-63.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/tmp/stage3b_photo_scene.launch
+[1mstarted roslaunch server http://localhost:41701/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /move_base/DWAPlannerROS/acc_lim_theta: 1.5
+ * /move_base/DWAPlannerROS/acc_lim_x: 2.5
+ * /move_base/DWAPlannerROS/acc_lim_y: 0.0
+ * /move_base/DWAPlannerROS/controller_frequency: 10.0
+ * /move_base/DWAPlannerROS/forward_point_distance: 0.325
+ * /move_base/DWAPlannerROS/goal_distance_bias: 20.0
+ * /move_base/DWAPlannerROS/latch_xy_goal_tolerance: False
+ * /move_base/DWAPlannerROS/max_scaling_factor: 0.2
+ * /move_base/DWAPlannerROS/max_vel_theta: 1.0
+ * /move_base/DWAPlannerROS/max_vel_trans: 0.22
+ * /move_base/DWAPlannerROS/max_vel_x: 0.22
+ * /move_base/DWAPlannerROS/max_vel_y: 0.0
+ * /move_base/DWAPlannerROS/min_vel_theta: 0.25
+ * /move_base/DWAPlannerROS/min_vel_trans: 0.11
+ * /move_base/DWAPlannerROS/min_vel_x: -0.22
+ * /move_base/DWAPlannerROS/min_vel_y: 0.0
+ * /move_base/DWAPlannerROS/occdist_scale: 0.02
+ * /move_base/DWAPlannerROS/oscillation_reset_dist: 0.05
+ * /move_base/DWAPlannerROS/path_distance_bias: 32.0
+ * /move_base/DWAPlannerROS/publish_cost_grid_pc: True
+ * /move_base/DWAPlannerROS/publish_traj_pc: True
+ * /move_base/DWAPlannerROS/scaling_speed: 0.25
+ * /move_base/DWAPlannerROS/sim_time: 1.5
+ * /move_base/DWAPlannerROS/stop_time_buffer: 0.2
+ * /move_base/DWAPlannerROS/vth_samples: 40
+ * /move_base/DWAPlannerROS/vx_samples: 20
+ * /move_base/DWAPlannerROS/vy_samples: 0
+ * /move_base/DWAPlannerROS/xy_goal_tolerance: 0.05
+ * /move_base/DWAPlannerROS/yaw_goal_tolerance: 0.17
+ * /move_base/base_local_planner: dwa_local_planner...
+ * /move_base/conservative_reset_dist: 3.0
+ * /move_base/controller_frequency: 10.0
+ * /move_base/controller_patience: 15.0
+ * /move_base/global_costmap/cost_scaling_factor: 3.0
+ * /move_base/global_costmap/footprint: [[-0.105, -0.105]...
+ * /move_base/global_costmap/global_frame: map
+ * /move_base/global_costmap/inflation_layer/cost_scaling_factor: 3.0
+ * /move_base/global_costmap/inflation_layer/inflation_radius: 1.0
+ * /move_base/global_costmap/inflation_radius: 1.0
+ * /move_base/global_costmap/map_type: costmap
+ * /move_base/global_costmap/observation_sources: scan
+ * /move_base/global_costmap/obstacle_layer/observation_sources: scan
+ * /move_base/global_costmap/obstacle_layer/obstacle_range: 3.0
+ * /move_base/global_costmap/obstacle_layer/raytrace_range: 3.5
+ * /move_base/global_costmap/obstacle_layer/scan/clearing: True
+ * /move_base/global_costmap/obstacle_layer/scan/data_type: LaserScan
+ * /move_base/global_costmap/obstacle_layer/scan/marking: True
+ * /move_base/global_costmap/obstacle_layer/scan/sensor_frame: base_scan
+ * /move_base/global_costmap/obstacle_layer/scan/topic: /scan
+ * /move_base/global_costmap/obstacle_range: 3.0
+ * /move_base/global_costmap/plugins: [{'name': 'static...
+ * /move_base/global_costmap/publish_frequency: 10.0
+ * /move_base/global_costmap/raytrace_range: 3.5
+ * /move_base/global_costmap/robot_base_frame: base_footprint
+ * /move_base/global_costmap/scan/clearing: True
+ * /move_base/global_costmap/scan/data_type: LaserScan
+ * /move_base/global_costmap/scan/marking: True
+ * /move_base/global_costmap/scan/sensor_frame: base_scan
+ * /move_base/global_costmap/scan/topic: scan
+ * /move_base/global_costmap/social_layer/max_ttl_s: 3.0
+ * /move_base/global_costmap/static_map: True
+ * /move_base/global_costmap/transform_tolerance: 0.5
+ * /move_base/global_costmap/update_frequency: 10.0
+ * /move_base/local_costmap/cost_scaling_factor: 3.0
+ * /move_base/local_costmap/footprint: [[-0.105, -0.105]...
+ * /move_base/local_costmap/global_frame: odom
+ * /move_base/local_costmap/height: 3
+ * /move_base/local_costmap/inflation_layer/cost_scaling_factor: 3.0
+ * /move_base/local_costmap/inflation_layer/inflation_radius: 1.0
+ * /move_base/local_costmap/inflation_radius: 1.0
+ * /move_base/local_costmap/map_type: costmap
+ * /move_base/local_costmap/observation_sources: scan
+ * /move_base/local_costmap/obstacle_layer/observation_sources: scan
+ * /move_base/local_costmap/obstacle_layer/obstacle_range: 3.0
+ * /move_base/local_costmap/obstacle_layer/raytrace_range: 3.5
+ * /move_base/local_costmap/obstacle_layer/scan/clearing: True
+ * /move_base/local_costmap/obstacle_layer/scan/data_type: LaserScan
+ * /move_base/local_costmap/obstacle_layer/scan/marking: True
+ * /move_base/local_costmap/obstacle_layer/scan/sensor_frame: base_scan
+ * /move_base/local_costmap/obstacle_layer/scan/topic: /scan
+ * /move_base/local_costmap/obstacle_range: 3.0
+ * /move_base/local_costmap/plugins: [{'name': 'obstac...
+ * /move_base/local_costmap/publish_frequency: 10.0
+ * /move_base/local_costmap/raytrace_range: 3.5
+ * /move_base/local_costmap/resolution: 0.05
+ * /move_base/local_costmap/robot_base_frame: base_footprint
+ * /move_base/local_costmap/rolling_window: True
+ * /move_base/local_costmap/scan/clearing: True
+ * /move_base/local_costmap/scan/data_type: LaserScan
+ * /move_base/local_costmap/scan/marking: True
+ * /move_base/local_costmap/scan/sensor_frame: base_scan
+ * /move_base/local_costmap/scan/topic: scan
+ * /move_base/local_costmap/social_layer/max_ttl_s: 3.0
+ * /move_base/local_costmap/static_map: False
+ * /move_base/local_costmap/transform_tolerance: 0.5
+ * /move_base/local_costmap/update_frequency: 10.0
+ * /move_base/local_costmap/width: 3
+ * /move_base/oscillation_distance: 0.2
+ * /move_base/oscillation_timeout: 0.0
+ * /move_base/planner_frequency: 5.0
+ * /move_base/planner_patience: 5.0
+ * /move_base/recovery_behavior_enabled: False
+ * /move_base/shutdown_costmaps: False
+ * /robot_description: <robot name="turt...
+ * /robot_state_publisher/publish_frequency: 50.0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+    map_server (map_server/map_server)
+    map_to_odom (tf2_ros/static_transform_publisher)
+    move_base (move_base/move_base)
+    robot_state_publisher (robot_state_publisher/robot_state_publisher)
+    spawn_person (gazebo_ros/spawn_model)
+    spawn_robot (gazebo_ros/spawn_model)
+    spawn_subject (gazebo_ros/spawn_model)
+
+auto-starting new master
+[1mprocess[master]: started with pid [124][0m
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/tmp/stage3b_photo_scene.launch http://localhost:11311
+[1msetting /run_id to 996f3908-f7ac-11f1-8e24-de51714ff0a9[0m
+[1mprocess[rosout-1]: started with pid [138][0m
+started core service [/rosout]
+[1mprocess[gazebo-2]: started with pid [141][0m
+[1mprocess[spawn_robot-3]: started with pid [146][0m
+[1mprocess[spawn_person-4]: started with pid [150][0m
+[1mprocess[robot_state_publisher-5]: started with pid [152][0m
+[1mprocess[map_to_odom-6]: started with pid [153][0m
+[1mprocess[map_server-7]: started with pid [154][0m
+[1mprocess[move_base-8]: started with pid [165][0m
+[1mprocess[spawn_subject-9]: started with pid [170][0m
+[1m[spawn_robot-3] process has finished cleanly
+log file: /workspace/output/ros_logs/996f3908-f7ac-11f1-8e24-de51714ff0a9/spawn_robot-3*.log[0m
+[1m[spawn_person-4] process has finished cleanly
+log file: /workspace/output/ros_logs/996f3908-f7ac-11f1-8e24-de51714ff0a9/spawn_person-4*.log[0m
+[1m[spawn_subject-9] process has finished cleanly
+log file: /workspace/output/ros_logs/996f3908-f7ac-11f1-8e24-de51714ff0a9/spawn_subject-9*.log[0m
+[move_base-8] killing on exit
+[map_server-7] killing on exit
+[map_to_odom-6] killing on exit
+[robot_state_publisher-5] killing on exit
+[gazebo-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

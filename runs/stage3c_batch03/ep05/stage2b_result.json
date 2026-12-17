@@ -1,0 +1,53 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "goal_turn": false,
+  "outcome": "social_hold",
+  "elapsed_s": 7.814985221000029,
+  "end_xy": [
+    -2.9842259097920612e-05,
+    0.00019235256157250363
+  ],
+  "min_center_to_person_m": 1.9383059970375462,
+  "photo_evaluation": {
+    "social_compliance": "unknown",
+    "social_judge": "sim_photo_geometry_v1",
+    "reason": "passage_not_proven",
+    "min_person_center_m": 1.5695084389004013,
+    "crossings_along_m": []
+  },
+  "control_p95_ms": 50.23285200002192,
+  "client_event_counts": {
+    "drop": 1,
+    "policy_config": 1,
+    "control": 164,
+    "request": 1,
+    "adopted": 1,
+    "projection_request": 1,
+    "photo_blocked": 1,
+    "static_scan_miss": 1
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 1
+  },
+  "adopted_intents": {
+    "SLOW_DOWN": 1
+  },
+  "skip_reasons": {},
+  "preemptive_slow_count": 0,
+  "adopted_static_context": 1,
+  "adopted_mono_limits": {
+    "7.0": 1
+  },
+  "states": {
+    "scan_stale": 4,
+    "nav_stale": 3,
+    "social_projection_stale": 85,
+    "social_blocked_hold": 72
+  },
+  "static_alignment_turns": 0,
+  "laser_requests_at_static_turn": 0,
+  "passed": true,
+  "navigation_passed": false,
+  "roles_match_world": true
+}

@@ -1,0 +1,50 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "goal_turn": false,
+  "outcome": "goal_reached",
+  "elapsed_s": 31.797890295001707,
+  "end_xy": [
+    3.9838412159918666,
+    -0.012483980468215762
+  ],
+  "min_center_to_person_m": 0.942865032220434,
+  "control_p95_ms": 51.14274399966234,
+  "client_event_counts": {
+    "policy_config": 1,
+    "control": 642,
+    "pilot_scan": 59,
+    "pilot_rgbd": 28,
+    "pilot_track": 228,
+    "pilot_yield_start": 1,
+    "pilot_observation_error": 2,
+    "pilot_clear_candidate": 1,
+    "pilot_passed": 1
+  },
+  "drop_reasons": {},
+  "adopted_intents": {},
+  "skip_reasons": {},
+  "preemptive_slow_count": 0,
+  "adopted_static_context": 0,
+  "adopted_mono_limits": {},
+  "states": {
+    "scan_stale": 3,
+    "nav_stale": 5,
+    "social_projection_stale": 12,
+    "STOP": 219,
+    "NORMAL_NAV": 403
+  },
+  "static_alignment_turns": 0,
+  "laser_requests_at_static_turn": 0,
+  "passed": true,
+  "door": {
+    "min_dist_m": 0.942865032220434,
+    "actor_offset_p95_m": 0.0171631063086452,
+    "yield_observed": true,
+    "release_observed": true,
+    "freeze_s": 0.0,
+    "door_overlap": false,
+    "person_first": true,
+    "passed": true
+  }
+}

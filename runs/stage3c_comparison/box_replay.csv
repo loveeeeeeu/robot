@@ -1,0 +1,7 @@
+﻿batch,episode_id,request_seq,frame_sim_ts,boxes,localized,gate,stationary_samples,scope
+stage3c_batch03,stage2-1797319932463205384,21,8.81,2,False,wait,18,offline_gate_only
+stage3c_batch03,stage2-1797319932463205384,22,9.21,1,True,wait,18,offline_gate_only
+stage3c_batch03,stage2-1797319932463205384,23,9.611,1,True,normal,18,offline_gate_only
+stage3c_replay02,stage2-1797320170404545808,20,8.625,2,False,wait,17,offline_gate_only
+stage3c_replay02,stage2-1797320170404545808,21,9.026,1,True,wait,17,offline_gate_only
+stage3c_replay02,stage2-1797320170404545808,22,9.425,1,True,normal,17,offline_gate_only

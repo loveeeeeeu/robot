@@ -1,0 +1,46 @@
+{
+  "sim_only": true,
+  "failures": [],
+  "goal_turn": false,
+  "outcome": "abort_service_lost",
+  "elapsed_s": 9.516203490999942,
+  "end_xy": [
+    -3.6039528177910125e-05,
+    0.00023093930094882003
+  ],
+  "min_center_to_person_m": 1.9383059502660127,
+  "photo_evaluation": {
+    "social_compliance": "unknown",
+    "social_judge": "sim_photo_geometry_v1",
+    "reason": "passage_not_proven",
+    "min_person_center_m": 1.5695058593545652,
+    "crossings_along_m": []
+  },
+  "control_p95_ms": 50.67507800004023,
+  "client_event_counts": {
+    "drop": 4,
+    "policy_config": 1,
+    "control": 210,
+    "request": 3
+  },
+  "drop_reasons": {
+    "frame_or_pose_unavailable": 1,
+    "http_500": 3
+  },
+  "adopted_intents": {},
+  "skip_reasons": {},
+  "preemptive_slow_count": 0,
+  "adopted_static_context": 0,
+  "adopted_mono_limits": {},
+  "states": {
+    "scan_stale": 3,
+    "nav_stale": 17,
+    "social_projection_stale": 179,
+    "ABORT_SERVICE_LOST": 11
+  },
+  "static_alignment_turns": 0,
+  "laser_requests_at_static_turn": 0,
+  "passed": false,
+  "navigation_passed": false,
+  "roles_match_world": false
+}

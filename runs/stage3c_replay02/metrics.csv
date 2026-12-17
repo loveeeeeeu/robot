@@ -1,0 +1,2 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,actor_offset_p95_m,yield_observed,release_observed,passed
+ep01,crossing,0.5,1,abort_tracking,8.113976492000006,50.58081800001446,2.2049326339281916,0.017175150753751048,False,False,False

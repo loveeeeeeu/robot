@@ -1,0 +1,2 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,passed
+ep01,refresh,,1,abort_refresh,28.68029873399999,50.39429400000017,0.7807241718681925,False

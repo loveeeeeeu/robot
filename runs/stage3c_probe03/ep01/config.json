@@ -1,0 +1,13 @@
+{
+  "STAGE3B_SOCIAL_LAYER": "true",
+  "STAGE2_ACCEPT": "real",
+  "STAGE2_TEST_ENABLED": "false",
+  "STAGE2_FEEDBACK_ENABLED": "false",
+  "STAGE3B_SIM_JUDGE": "true",
+  "STAGE2_URL": "http://host.docker.internal:53223/decide",
+  "STAGE3B_FAST_REFRESH": "true",
+  "STAGE3B_OPEN_CORRIDOR": "true",
+  "STAGE3B_CAMERA_PROP": "true",
+  "STAGE3C_PROBE_FIXTURE": "true",
+  "STAGE2_STOP_RELEASE": "false"
+}

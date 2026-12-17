@@ -1,0 +1,4 @@
+﻿run,scenario,speed_m_s,exit_code,outcome,elapsed_s,control_p95_ms,min_dist_m,gesture_evidence,passed,crossing_sim_s,crossing_robot_y_m,crossing_gap_m,min_actor_m,first_right_lead_s,true_speed_m_s,estimated_speed_m_s,position_p95_m,max_track_gap_s,track_hz,tracking_samples,dual_map_confirmations,actor_offset_p95_m,geometry,roles_matched
+ep01,gesture,,0,gesture_hold,7.013727574998484,50.255006997758755,2.100000786280783,True,True,,,,,,,,,,,,,,,
+ep02,oncoming,0.5,0,goal_reached,28.66202250400238,50.84461799924611,0.9539380403106439,,True,13.889,-0.6689476203982563,0.9578055561178904,0.9534780462389281,2.773999999999999,0.4964769778303249,0.49059111847855696,0.06388644980685795,0.05799999999999983,19.83173988698903,59,61,0.01711909750221891,,
+ep03,photo_wall,,0,social_hold,7.322668965996854,50.40434200054733,1.5695087931792395,,True,,,,,,,,,,,,,,passage_not_proven,True

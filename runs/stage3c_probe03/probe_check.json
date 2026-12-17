@@ -1,0 +1,22 @@
+{
+  "run": "ep01",
+  "scenario": "probe_fixture",
+  "speed_m_s": null,
+  "exit_code": 1,
+  "outcome": "abort_refresh",
+  "elapsed_s": 16.329989388999934,
+  "control_p95_ms": 50.49258600001849,
+  "min_dist_m": 2.3603664091741474,
+  "passed": false,
+  "probe_ticks": 22,
+  "independent_failures": 3,
+  "requests": 4,
+  "final_request_delay_s": 1.5647035289999849,
+  "delayed_decisions": 4,
+  "service_errors": 0,
+  "expired_projections": 3,
+  "peak_probe_m_s": 0.04,
+  "probe_span_s": 1.4546426099999508,
+  "aborted_at_rest": true,
+  "fault_test_passed": true
+}
