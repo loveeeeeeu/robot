@@ -1,0 +1,30 @@
+﻿# profile: D:\论文框架代码/runs/stage3b_comparison/figure_sources/control_ticks.csv  (1830 rows x 3 cols)
+
+## columns
+  t_s                                continuous   uniq=1830    range=[0, 91.77] med=45.9
+  substate                           categorical  uniq=6     
+  v_m_s                              continuous   uniq=18      range=[-0.02026, 0.08] med=0  signed
+
+## candidate grouping columns (group sizes, no cutoff applied)
+  substate                           6 levels   n = 1575, 138, 64, 29, 20, 4
+  -> no threshold is applied here on purpose. Pick one in Step 2
+     against these counts and record it with its reason.
+
+## measures taking both signs (zero may be a real threshold)
+  v_m_s
+
+## intents this table can express
+  comparison         1 categorical column(s) x 2 measure(s)
+  distribution       per-group distributions of any measure; check group sizes before choosing a form
+  relationship       2 measures can be crossed
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [split:substate] substate has 6 levels, group n runs 4-1575 (median 64)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [marks] smallest substate group has n = 4, largest n = 1575
+      opens: how each group is drawn. A fitted density needs enough points to be credible and the threshold is a judgement call, so decide it against these counts; showing the observations as well as the summary avoids the question entirely
+  [zero:v_m_s] v_m_s takes both signs (-0.02026 to 0.08)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+

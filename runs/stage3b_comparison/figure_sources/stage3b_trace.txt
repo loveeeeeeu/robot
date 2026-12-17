@@ -1,0 +1,77 @@
+﻿# profile: D:\论文框架代码/runs/stage3b_comparison/stage3b_trace.csv  (5 rows x 28 cols)
+
+## columns
+  run                                categorical  uniq=5     
+  service                            categorical  uniq=3     
+  episode_id                         categorical  uniq=5     
+  epoch_id                           temporal     uniq=1       range=[0, 0] med=0
+  request_seq                        continuous   uniq=2       range=[1, 2] med=1
+  outcome                            categorical  uniq=2     
+  elapsed_s                          continuous   uniq=5       range=[6.914, 63.75] med=47.19
+  control_p95_ms                     continuous   uniq=5       range=[50.31, 51.17] med=50.63
+  min_center_m                       continuous   uniq=5       range=[0.6951, 1.938] med=0.8361
+  source                             categorical  uniq=2     
+  model                              categorical  uniq=1       missing=1
+  decision_s                         continuous   uniq=5       range=[0.3368, 5.507] med=4.775
+  action                             categorical  uniq=2     
+  projection                         categorical  uniq=3     
+  role_index                         continuous   uniq=1       range=[1, 1] med=1  missing=3
+  gate                               categorical  uniq=1       missing=3
+  reason                             categorical  uniq=5     
+  cache                              categorical  uniq=1       missing=4
+  lesson                             categorical  uniq=1       missing=4
+  adopted_lesson                     continuous   uniq=2       range=[0, 1] med=0
+  trial                              categorical  uniq=1       missing=4
+  anomaly                            categorical  uniq=1       missing=4
+  attributable                       categorical  uniq=1       missing=1
+  completed                          categorical  uniq=1       missing=1
+  physical_ok                        categorical  uniq=2       missing=1
+  social                             categorical  uniq=1       missing=1
+  min_front_laser_m                  continuous   uniq=4       range=[0.439, 0.9663] med=0.801  missing=1
+  wall_clearance_m                   continuous   uniq=1       range=[0.575, 0.575] med=0.575  missing=4
+
+## candidate grouping columns (group sizes, no cutoff applied)
+  run                                5 levels   n = 1, 1, 1, 1, 1
+  service                            3 levels   n = 2, 2, 1
+  episode_id                         5 levels   n = 1, 1, 1, 1, 1
+  outcome                            2 levels   n = 4, 1
+  source                             2 levels   n = 4, 1
+  action                             2 levels   n = 4, 1
+  projection                         3 levels   n = 2, 2, 1
+  reason                             5 levels   n = 1, 1, 1, 1, 1
+  physical_ok                        2 levels   n = 3, 1
+  -> no threshold is applied here on purpose. Pick one in Step 2
+     against these counts and record it with its reason.
+
+## intents this table can express
+  comparison         9 categorical column(s) x 9 measure(s)
+  distribution       per-group distributions of any measure; check group sizes before choosing a form
+  relationship       9 measures can be crossed
+  trend              temporal column(s): epoch_id
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [split:run] run has 5 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:service] service has 3 levels, group n runs 1-2 (median 2)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:episode_id] episode_id has 5 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:outcome] outcome has 2 levels, group n runs 1-4 (median 4)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:source] source has 2 levels, group n runs 1-4 (median 4)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:action] action has 2 levels, group n runs 1-4 (median 4)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:projection] projection has 3 levels, group n runs 1-2 (median 2)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:reason] reason has 5 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:physical_ok] physical_ok has 2 levels, group n runs 1-3 (median 3)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [marks] smallest run group has n = 1, largest n = 1
+      opens: how each group is drawn. A fitted density needs enough points to be credible and the threshold is a judgement call, so decide it against these counts; showing the observations as well as the summary avoids the question entirely
+  [time:epoch_id] temporal column epoch_id
+      opens: the resolution to plot it at; the native resolution is rarely the right one and aggregating is a decision, not a default
+

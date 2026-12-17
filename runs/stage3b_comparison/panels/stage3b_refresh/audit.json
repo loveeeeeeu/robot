@@ -1,0 +1,132 @@
+{
+  "a": {
+    "x_mm": 0,
+    "y_mm": 0,
+    "placed_mm": [
+      180,
+      29
+    ],
+    "drawn_mm": [
+      180,
+      29
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "a",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        24,
+        "0",
+        "ok"
+      ]
+    ]
+  },
+  "b": {
+    "x_mm": 0,
+    "y_mm": 30,
+    "placed_mm": [
+      180,
+      26
+    ],
+    "drawn_mm": [
+      180,
+      26
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "b",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        24,
+        "0",
+        "ok"
+      ]
+    ]
+  },
+  "c": {
+    "x_mm": 0,
+    "y_mm": 57,
+    "placed_mm": [
+      180,
+      44
+    ],
+    "drawn_mm": [
+      180,
+      44
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "c",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        34,
+        "Time since first control sample (s)",
+        "ok"
+      ]
+    ]
+  },
+  "outcomes": {
+    "x_mm": 0,
+    "y_mm": 102,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        3,
+        "Stale frame (17)",
+        "ok"
+      ]
+    ]
+  },
+  "final": {
+    "mm": [
+      180,
+      112
+    ],
+    "png_px": [
+      4252,
+      2646
+    ],
+    "font_pt": [
+      6.3,
+      9.0,
+      11.0
+    ],
+    "fonts": [
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "vector_paths": 84,
+    "raster_objects": 0
+  }
+}

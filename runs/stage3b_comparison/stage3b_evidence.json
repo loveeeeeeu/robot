@@ -1,0 +1,359 @@
+{
+  "scope": "selected static Gazebo fixtures only",
+  "checks": {
+    "alignment_stress_mock": true,
+    "alignment_live": true,
+    "original_corridor_arrival_and_distance_only": true,
+    "delayed_refresh_mock": true,
+    "simulation_runs": true,
+    "baseline_arrivals": true,
+    "candidate_created": true,
+    "trial_verified": true,
+    "cache_reused": true,
+    "crossings": true,
+    "role_and_hold": true
+  },
+  "cases": [
+    {
+      "run": "lesson02a",
+      "service": "lesson02",
+      "episode_id": "stage2-1797225905090062642",
+      "epoch_id": 0,
+      "request_seq": 2,
+      "outcome": "goal_reached",
+      "elapsed_s": 63.74733018899997,
+      "control_p95_ms": 50.6307470000138,
+      "min_center_m": 0.6950525885273886,
+      "source": "qwen_vl",
+      "model": "qwen3-vl-plus",
+      "decision_s": 4.775338300009025,
+      "action": "RIGHT",
+      "projection": "RIGHT",
+      "role_index": null,
+      "gate": null,
+      "reason": "行人静止站立于走廊中央，未示意停止；依据L1静态礼仪，应减速并从通道较宽一侧绕行；图像中右侧通道视觉上略宽，故选择靠右绕行。",
+      "cache": null,
+      "lesson": null,
+      "adopted_lesson": false,
+      "trial": null,
+      "anomaly": "Obstacle_Too_Close",
+      "attributable": true,
+      "completed": true,
+      "physical_ok": false,
+      "social": "compliant",
+      "min_front_laser_m": 0.4390232651181039,
+      "wall_clearance_m": null
+    },
+    {
+      "run": "lesson03b",
+      "service": "lesson03",
+      "episode_id": "stage2-1797226198265564048",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "outcome": "goal_reached",
+      "elapsed_s": 47.192976746999875,
+      "control_p95_ms": 50.30830099985906,
+      "min_center_m": 0.8360948765831479,
+      "source": "qwen_vl",
+      "model": "qwen3-vl-plus",
+      "decision_s": 5.506832499988377,
+      "action": "LEFT",
+      "projection": "LEFT",
+      "role_index": null,
+      "gate": null,
+      "reason": "走廊中单人迎面静止站立，未示意停止；依据L2动态避坑建议，左侧净距（1.45m）显著宽于右侧（0.95m），差值≥0.5m，应优先选择LEFT绕行以避免右侧Obstacle_Too_Close风险；符合L1静态礼仪中‘减速并从通道较宽一侧绕行’原则。",
+      "cache": null,
+      "lesson": "L2_01",
+      "adopted_lesson": true,
+      "trial": "promoted",
+      "anomaly": null,
+      "attributable": true,
+      "completed": true,
+      "physical_ok": true,
+      "social": "compliant",
+      "min_front_laser_m": 0.9589900431897738,
+      "wall_clearance_m": null
+    },
+    {
+      "run": "lesson03c",
+      "service": "lesson03",
+      "episode_id": "stage2-1797226393648507527",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "outcome": "goal_reached",
+      "elapsed_s": 42.804940246000115,
+      "control_p95_ms": 50.48280599999089,
+      "min_center_m": 0.8348825550229578,
+      "source": "cache",
+      "model": null,
+      "decision_s": 0.33676169998943806,
+      "action": "LEFT",
+      "projection": "LEFT",
+      "role_index": null,
+      "gate": null,
+      "reason": "复用已验证经验 [CACHE_001]",
+      "cache": "CACHE_001",
+      "lesson": null,
+      "adopted_lesson": false,
+      "trial": null,
+      "anomaly": null,
+      "attributable": true,
+      "completed": true,
+      "physical_ok": true,
+      "social": "compliant",
+      "min_front_laser_m": 0.9662685142099501,
+      "wall_clearance_m": null
+    },
+    {
+      "run": "photo_auto05",
+      "service": "photo_live02",
+      "episode_id": "stage2-1797226356667067864",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "outcome": "goal_reached",
+      "elapsed_s": 58.34786258000008,
+      "control_p95_ms": 50.78316200001609,
+      "min_center_m": 0.8652448240214712,
+      "source": "qwen_vl",
+      "model": "qwen3-vl-plus",
+      "decision_s": 5.413816899992526,
+      "action": "LEFT",
+      "projection": "PHOTO_BYPASS",
+      "role_index": 1,
+      "gate": "clip_margin_below_threshold",
+      "reason": "PERSON_2持相机正对PERSON_1拍摄，形成明确视线走廊；根据L1礼仪应避免穿越该走廊。左侧通道（相对于相机朝向）为安全绕行侧，故选择LEFT并SLOW_DOWN以礼让。",
+      "cache": null,
+      "lesson": null,
+      "adopted_lesson": false,
+      "trial": null,
+      "anomaly": null,
+      "attributable": true,
+      "completed": true,
+      "physical_ok": true,
+      "social": "compliant",
+      "min_front_laser_m": 0.6430729203309875,
+      "wall_clearance_m": null
+    },
+    {
+      "run": "photo_auto_wall02",
+      "service": "photo_live02",
+      "episode_id": "stage2-1797226225983706826",
+      "epoch_id": 0,
+      "request_seq": 1,
+      "outcome": "social_hold",
+      "elapsed_s": 6.913867629999913,
+      "control_p95_ms": 51.17385300013666,
+      "min_center_m": 1.9383059346806646,
+      "source": "qwen_vl",
+      "model": "qwen3-vl-plus",
+      "decision_s": 3.9191511000099126,
+      "action": "LEFT",
+      "projection": "PHOTO_BYPASS",
+      "role_index": 1,
+      "gate": "clip_margin_below_threshold",
+      "reason": "PERSON_2 持相机对准 PERSON_1，构成明确拍照场景；视线走廊位于两人之间（中线偏右），应避免穿越；左侧通道空旷，可安全绕行；未见停车手势或完全阻塞，故不停车。",
+      "cache": null,
+      "lesson": null,
+      "adopted_lesson": false,
+      "trial": null,
+      "anomaly": null,
+      "attributable": null,
+      "completed": null,
+      "physical_ok": null,
+      "social": null,
+      "min_front_laser_m": null,
+      "wall_clearance_m": 0.5750000085681677
+    }
+  ],
+  "historical_runs": {
+    "real_refresh02": {
+      "outcome": "timeout",
+      "elapsed_s": 90.57856810999999,
+      "control_p95_ms": 50.355287000002136,
+      "min_center_to_person_m": 0.9823571447029639,
+      "skip_reasons": {
+        "reuse_fresh": 4,
+        "min_interval": 4
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1,
+        "request_timeout": 1,
+        "server_busy": 1
+      },
+      "passed": false
+    },
+    "static_scan01": {
+      "outcome": "goal_reached",
+      "elapsed_s": 56.239475882999955,
+      "control_p95_ms": 50.31847099996867,
+      "min_center_to_person_m": 0.7295248520353197,
+      "skip_reasons": {
+        "no_social_need": 12,
+        "no_social_need_untrusted": 11
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": true
+    },
+    "static_scan02": {
+      "outcome": "goal_reached",
+      "elapsed_s": 54.30247933999999,
+      "control_p95_ms": 50.308249999943655,
+      "min_center_to_person_m": 0.6955463994872817,
+      "skip_reasons": {
+        "no_social_need": 10,
+        "no_social_need_untrusted": 11
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": true
+    },
+    "lesson02b": {
+      "outcome": "timeout",
+      "elapsed_s": 90.52078469600019,
+      "control_p95_ms": 50.74186100000588,
+      "min_center_to_person_m": 0.8347928205974012,
+      "skip_reasons": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": false
+    },
+    "photo_auto01": {
+      "outcome": "timeout",
+      "elapsed_s": 90.536807812,
+      "control_p95_ms": 50.47922500011737,
+      "min_center_to_person_m": 2.4026063841848697,
+      "skip_reasons": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": false
+    },
+    "photo_auto02": {
+      "outcome": "timeout",
+      "elapsed_s": 90.54895780400011,
+      "control_p95_ms": 50.95176199984053,
+      "min_center_to_person_m": 0.6809380540938658,
+      "skip_reasons": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 2
+      },
+      "passed": false
+    },
+    "photo_auto04": {
+      "outcome": "timeout",
+      "elapsed_s": 90.504530338,
+      "control_p95_ms": 50.827145999846834,
+      "min_center_to_person_m": 0.8587215856825248,
+      "skip_reasons": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": false
+    },
+    "photo_auto_wall01": {
+      "outcome": "social_hold",
+      "elapsed_s": 60.12459941099996,
+      "control_p95_ms": 50.45475599990823,
+      "min_center_to_person_m": 1.9383058879415764,
+      "skip_reasons": {},
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "passed": true
+    },
+    "goal_real01": {
+      "outcome": "goal_reached",
+      "elapsed_s": 49.479889415000116,
+      "control_p95_ms": 50.28925099986736,
+      "min_center_to_person_m": 0.8352740011862572,
+      "static_alignment_turns": 0,
+      "skip_reasons": {
+        "no_social_need": 8,
+        "no_social_need_untrusted": 18
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1,
+        "yaw_age": 1
+      },
+      "laser_requests_at_static_turn": 0,
+      "passed": false
+    },
+    "goal_real02": {
+      "outcome": "goal_reached",
+      "elapsed_s": 62.0304396800002,
+      "control_p95_ms": 50.3389780001271,
+      "min_center_to_person_m": 0.8370910817124478,
+      "static_alignment_turns": 2,
+      "skip_reasons": {
+        "min_interval": 16,
+        "no_social_need": 6,
+        "no_social_need_untrusted": 7
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1,
+        "request_timeout": 2,
+        "server_busy": 8
+      },
+      "laser_requests_at_static_turn": 0,
+      "passed": true
+    },
+    "goal_real03": {
+      "outcome": "goal_reached",
+      "elapsed_s": 47.01233718599997,
+      "control_p95_ms": 50.21905499984314,
+      "min_center_to_person_m": 0.8363288592003931,
+      "static_alignment_turns": 2,
+      "skip_reasons": {
+        "no_social_need": 14,
+        "no_social_need_untrusted": 13
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1
+      },
+      "laser_requests_at_static_turn": 0,
+      "passed": true
+    },
+    "goal_real04": {
+      "outcome": "goal_reached",
+      "elapsed_s": 48.37738279300015,
+      "control_p95_ms": 50.3222139996069,
+      "min_center_to_person_m": 0.8332235812651271,
+      "static_alignment_turns": 0,
+      "skip_reasons": {
+        "no_social_need": 14,
+        "no_social_need_untrusted": 12,
+        "goal_static_wall_approach_deferred": 3
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1,
+        "yaw_age": 1
+      },
+      "laser_requests_at_static_turn": 0,
+      "passed": false
+    },
+    "goal_real05": {
+      "outcome": "goal_reached",
+      "elapsed_s": 62.34307109300016,
+      "control_p95_ms": 50.25281000007453,
+      "min_center_to_person_m": 0.6961850341131383,
+      "static_alignment_turns": 2,
+      "skip_reasons": {
+        "no_social_need": 18,
+        "min_interval": 4,
+        "no_social_need_untrusted": 3
+      },
+      "drop_reasons": {
+        "frame_or_pose_unavailable": 1,
+        "request_timeout": 1,
+        "server_busy": 3,
+        "yaw_age": 1
+      },
+      "laser_requests_at_static_turn": 0,
+      "passed": true
+    }
+  }
+}

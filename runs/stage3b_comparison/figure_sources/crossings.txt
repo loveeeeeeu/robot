@@ -1,0 +1,37 @@
+﻿# profile: D:\论文框架代码/runs/stage3b_comparison/figure_sources/crossings.csv  (3 rows x 7 cols)
+
+## columns
+  run                                categorical  uniq=3     
+  coordinates                        categorical  uniq=2     
+  samples                            continuous   uniq=3       range=[483, 1276] med=1177
+  section_x_m                        continuous   uniq=1       range=[1.53, 1.53] med=1.53
+  crossing_y_m                       continuous   uniq=3       range=[-1.373, 1.047] med=1.014  signed
+  nearest_center_m                   continuous   uniq=3       range=[0.6563, 0.8652] med=0.6972
+  crossed_sight_line                 continuous   uniq=1       range=[0, 0] med=0
+
+## candidate grouping columns (group sizes, no cutoff applied)
+  run                                3 levels   n = 1, 1, 1
+  coordinates                        2 levels   n = 2, 1
+  -> no threshold is applied here on purpose. Pick one in Step 2
+     against these counts and record it with its reason.
+
+## measures taking both signs (zero may be a real threshold)
+  crossing_y_m
+
+## intents this table can express
+  comparison         2 categorical column(s) x 5 measure(s)
+  distribution       per-group distributions of any measure; check group sizes before choosing a form
+  relationship       5 measures can be crossed
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [split:run] run has 3 levels, group n runs 1-1 (median 1)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:coordinates] coordinates has 2 levels, group n runs 1-2 (median 2)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [marks] smallest run group has n = 1, largest n = 1
+      opens: how each group is drawn. A fitted density needs enough points to be credible and the threshold is a judgement call, so decide it against these counts; showing the observations as well as the summary avoids the question entirely
+  [zero:crossing_y_m] crossing_y_m takes both signs (-1.373 to 1.047)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+

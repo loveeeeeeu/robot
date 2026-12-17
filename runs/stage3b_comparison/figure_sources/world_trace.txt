@@ -1,0 +1,27 @@
+﻿# profile: D:\论文框架代码/runs/stage3b_photo_auto05/world_trace.csv  (1276 rows x 7 cols)
+
+## columns
+  mono                               continuous   uniq=1276    range=[1568, 1627] med=1597
+  x                                  continuous   uniq=1276    range=[-0.009542, 3.977] med=1.127  signed
+  y                                  continuous   uniq=1276    range=[-1.376, 0.0001469] med=-0.7327  signed
+  person_x                           continuous   uniq=1       range=[1.53, 1.53] med=1.53
+  person_y                           continuous   uniq=1       range=[-0.5, -0.5] med=-0.5  signed
+  subject_x                          continuous   uniq=1       range=[1.53, 1.53] med=1.53
+  subject_y                          continuous   uniq=1       range=[0.35, 0.35] med=0.35
+
+## measures taking both signs (zero may be a real threshold)
+  x, y, person_y
+
+## intents this table can express
+  relationship       7 measures can be crossed
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [zero:x] x takes both signs (-0.009542 to 3.977)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+  [zero:y] y takes both signs (-1.376 to 0.0001469)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+  [zero:person_y] person_y takes both signs (-0.5 to -0.5)
+      opens: whether zero is a real threshold in this quantity -- if it is, it needs a reference line and a diverging ramp centred on it
+

@@ -1,0 +1,29 @@
+﻿# profile: D:\论文框架代码/runs/stage3b_comparison/figure_sources/projection_events.csv  (24 rows x 5 cols)
+
+## columns
+  t_s                                continuous   uniq=24      range=[4.399, 91.66] med=55.87
+  seq                                identifier   uniq=24    
+  decision_seq                       identifier   uniq=24    
+  direction                          categorical  uniq=2     
+  result                             categorical  uniq=3     
+
+## candidate grouping columns (group sizes, no cutoff applied)
+  direction                          2 levels   n = 15, 9
+  result                             3 levels   n = 17, 6, 1
+  -> no threshold is applied here on purpose. Pick one in Step 2
+     against these counts and record it with its reason.
+
+## intents this table can express
+  comparison         2 categorical column(s) x 1 measure(s)
+  distribution       per-group distributions of any measure; check group sizes before choosing a form
+
+## open choices -- the user decides these.
+## Phrase each in their language using these column names and
+## numbers. Do not ask about anything not listed here.
+  [split:direction] direction has 2 levels, group n runs 9-15 (median 15)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [split:result] result has 3 levels, group n runs 1-17 (median 6)
+      opens: whether to split on it or pool over it, and -- if the group sizes above are uneven -- whether to drop the small ones, pool them, or keep them all. There is no default cutoff: any cutoff changes how many levels survive and therefore what number the figure states, so it is a decision to record, not one to inherit
+  [marks] smallest result group has n = 1, largest n = 17
+      opens: how each group is drawn. A fitted density needs enough points to be credible and the threshold is a judgement call, so decide it against these counts; showing the observations as well as the summary avoids the question entirely
+

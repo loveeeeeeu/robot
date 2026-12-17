@@ -1,0 +1,4 @@
+﻿run,coordinates,samples,section_x_m,crossing_y_m,nearest_center_m,crossed_sight_line
+photo_camera_pure01,odom,483,1.53,1.0474440542237213,0.6971631733632042,False
+photo_camera_slow01,odom,1177,1.53,1.0142201265476756,0.6563437344390495,False
+photo_auto05,world,1276,1.53,-1.372786991379607,0.8652441525918496,False

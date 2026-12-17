@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="25.511811pt" viewBox="0 0 510.23622 25.511811" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T18:23:20.848106</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Stage 3B</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 25.511811 
+L 510.23622 25.511811 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_1">
+    <defs>
+     <path id="m45ab1b231c" d="M 0 3.889087 
+L 3.889087 0 
+L 0 -3.889087 
+L -3.889087 0 
+z
+" style="stroke: #824779; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m45ab1b231c" x="104.222563" y="11.934656" style="fill: #824779; stroke: #824779; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="117.677563" y="15.084656" transform="rotate(-0 117.677563 15.084656)">Photographer</text>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="mad63d97128" d="M 0 2.75 
+C 0.729309 2.75 1.428845 2.460243 1.944544 1.944544 
+C 2.460243 1.428845 2.75 0.729309 2.75 0 
+C 2.75 -0.729309 2.460243 -1.428845 1.944544 -1.944544 
+C 1.428845 -2.460243 0.729309 -2.75 0 -2.75 
+C -0.729309 -2.75 -1.428845 -2.460243 -1.944544 -1.944544 
+C -2.460243 -1.428845 -2.75 -0.729309 -2.75 0 
+C -2.75 0.729309 -2.460243 1.428845 -1.944544 1.944544 
+C -1.428845 2.460243 -0.729309 2.75 0 2.75 
+z
+" style="stroke: #824779"/>
+    </defs>
+    <g>
+     <use xlink:href="#mad63d97128" x="193.138345" y="11.934656" style="fill: #824779; stroke: #824779"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="206.593345" y="15.084656" transform="rotate(-0 206.593345 15.084656)">Subject</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 248.761157 11.934656 
+L 257.536157 11.934656 
+L 266.311157 11.934656 
+" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #824779; stroke-width: 1.5"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="270.991157" y="15.084656" transform="rotate(-0 270.991157 15.084656)">Sight line</text>
+   </g>
+   <g id="line2d_4">
+    <defs>
+     <path id="m9e02c27ac2" d="M 2.75 0 
+L -2.75 -2.75 
+L -2.75 2.75 
+z
+" style="stroke: #24303c; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m9e02c27ac2" x="328.938501" y="11.934656" style="fill: #ffffff; stroke: #24303c; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="342.393501" y="15.084656" transform="rotate(-0 342.393501 15.084656)">Start</text>
+   </g>
+   <g id="line2d_5">
+    <defs>
+     <path id="me078ff54f7" d="M -2.75 2.75 
+L 2.75 2.75 
+L 2.75 -2.75 
+L -2.75 -2.75 
+z
+" style="stroke: #24303c; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#me078ff54f7" x="382.32397" y="11.934656" style="fill: #ffffff; stroke: #24303c; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #24303c" x="395.77897" y="15.084656" transform="rotate(-0 395.77897 15.084656)">Goal</text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,204 @@
+{
+  "a": {
+    "x_mm": 0,
+    "y_mm": 0,
+    "placed_mm": [
+      90,
+      77
+    ],
+    "drawn_mm": [
+      90,
+      77
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "a",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        18,
+        "Longitudinal position (m)",
+        "ok"
+      ]
+    ]
+  },
+  "b": {
+    "x_mm": 90,
+    "y_mm": 0,
+    "placed_mm": [
+      90,
+      77
+    ],
+    "drawn_mm": [
+      90,
+      77
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "b",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        18,
+        "Estimated gap 0.575 m",
+        "ok"
+      ]
+    ]
+  },
+  "routes": {
+    "x_mm": 0,
+    "y_mm": 77,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        4,
+        "DWA",
+        "ok"
+      ]
+    ]
+  },
+  "actors": {
+    "x_mm": 0,
+    "y_mm": 85,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        5,
+        "Photographer",
+        "ok"
+      ]
+    ]
+  },
+  "c": {
+    "x_mm": 0,
+    "y_mm": 96,
+    "placed_mm": [
+      90,
+      60
+    ],
+    "drawn_mm": [
+      90,
+      60
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "c",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        18,
+        "Longitudinal position (m)",
+        "ok"
+      ]
+    ]
+  },
+  "d": {
+    "x_mm": 90,
+    "y_mm": 96,
+    "placed_mm": [
+      90,
+      60
+    ],
+    "drawn_mm": [
+      90,
+      60
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "d",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        24,
+        "4.775",
+        "ok"
+      ]
+    ]
+  },
+  "memory": {
+    "x_mm": 0,
+    "y_mm": 156,
+    "placed_mm": [
+      98,
+      9
+    ],
+    "drawn_mm": [
+      98,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        3,
+        "Initial",
+        "ok"
+      ]
+    ]
+  },
+  "final": {
+    "mm": [
+      180,
+      166
+    ],
+    "png_px": [
+      4252,
+      3922
+    ],
+    "font_pt": [
+      9.0,
+      11.0
+    ],
+    "fonts": [
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "vector_paths": 94,
+    "raster_objects": 0
+  }
+}

@@ -1,0 +1,213 @@
+test_e2e_01_cold_start_and_cache_hit_speedup (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_01_cold_start_and_cache_hit_speedup) ... ok
+test_e2e_02_topology_change_triggers_safe_miss (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_02_topology_change_triggers_safe_miss) ... ok
+test_e2e_03_doorway_deadlock_reflection_and_evolution (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_03_doorway_deadlock_reflection_and_evolution) ... ok
+test_e2e_04_bad_cache_eviction_on_proxemics_violation (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_04_bad_cache_eviction_on_proxemics_violation) ... ok
+test_e2e_05_intentional_stop_not_misclassified_as_freezing (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_05_intentional_stop_not_misclassified_as_freezing) ... ok
+test_e2e_06_sudden_braking_triggers_anomaly_and_reflection (test_adapters_e2e.TestAdaptersFrameworkE2E.test_e2e_06_sudden_braking_triggers_anomaly_and_reflection) ... ok
+test_persistence_roundtrip (test_adapters_e2e.TestAdaptersFrameworkE2E.test_persistence_roundtrip) ... ok
+test_calibrate_separates_topology (test_adapters_e2e.TestThetaCalibration.test_calibrate_separates_topology) ... ok
+test_invalid_and_infinite_scan_cannot_imply_clear (test_arbiter_core.ArbiterCoreTests.test_invalid_and_infinite_scan_cannot_imply_clear) ... ok
+test_safety_override_immediately_zeros (test_arbiter_core.ArbiterCoreTests.test_safety_override_immediately_zeros) ... ok
+test_sensor_header_freshness_uses_only_simulation_clock (test_arbiter_core.ArbiterCoreTests.test_sensor_header_freshness_uses_only_simulation_clock) ... ok
+test_slow_scales_both_components_and_handles_rotation (test_arbiter_core.ArbiterCoreTests.test_slow_scales_both_components_and_handles_rotation) ... ok
+test_stop_expiry_holds_and_service_loss_latches (test_arbiter_core.ArbiterCoreTests.test_stop_expiry_holds_and_service_loss_latches) ... ok
+test_clean_window_attributable (test_attribution.AttributionTests.test_clean_window_attributable) ... ok
+test_compliance_fails_near (test_attribution.AttributionTests.test_compliance_fails_near) ... ok
+test_compliance_passes_at_safe_distance (test_attribution.AttributionTests.test_compliance_passes_at_safe_distance) ... ok
+test_empty_window_not_attributable (test_attribution.AttributionTests.test_empty_window_not_attributable) ... ok
+test_front_clear_does_not_prove_social_compliance (test_attribution.AttributionTests.test_front_clear_does_not_prove_social_compliance) ... ok
+test_independent_sim_geometry_and_partial_data (test_attribution.AttributionTests.test_independent_sim_geometry_and_partial_data) ... ok
+test_injected_proxemics_threshold (test_attribution.AttributionTests.test_injected_proxemics_threshold) ... ok
+test_proxemics_anomaly (test_attribution.AttributionTests.test_proxemics_anomaly) ... ok
+test_safety_override_not_attributable (test_attribution.AttributionTests.test_safety_override_not_attributable) ... ok
+test_window_overridden_by_clear_not_completed (test_attribution.AttributionTests.test_window_overridden_by_clear_not_completed) ... ok
+test_bge_failure_is_not_silent (test_photo_pipeline.PhotoPipelineBoundaryTests.test_bge_failure_is_not_silent) ... ok
+test_cross_detector_conflict_forces_miss_even_with_high_margin_and_gate_disabled (test_photo_pipeline.PhotoPipelineBoundaryTests.test_cross_detector_conflict_forces_miss_even_with_high_margin_and_gate_disabled) ... ok
+test_guard_rejects_high_similarity_with_different_people_count (test_photo_pipeline.PhotoPipelineBoundaryTests.test_guard_rejects_high_similarity_with_different_people_count) ... ok
+test_low_or_missing_clip_margin_forces_miss_even_on_exact_match (test_photo_pipeline.PhotoPipelineBoundaryTests.test_low_or_missing_clip_margin_forces_miss_even_on_exact_match) ... ok
+test_margin_threshold_must_be_finite_and_nonnegative (test_photo_pipeline.PhotoPipelineBoundaryTests.test_margin_threshold_must_be_finite_and_nonnegative) ... ok
+test_no_detected_person_and_two_person_photo_is_uncertain (test_photo_pipeline.PhotoPipelineBoundaryTests.test_no_detected_person_and_two_person_photo_is_uncertain) ... ok
+test_simulated_cache_requires_explicit_opt_in (test_photo_pipeline.PhotoPipelineBoundaryTests.test_simulated_cache_requires_explicit_opt_in) ... ok
+test_stop_direction_maps_to_neutral_direction (test_photo_pipeline.PhotoPipelineBoundaryTests.test_stop_direction_maps_to_neutral_direction) ... ok
+test_strict_vlm_does_not_use_mock (test_photo_pipeline.PhotoPipelineBoundaryTests.test_strict_vlm_does_not_use_mock) ... ok
+test_strict_vlm_rejects_missing_image (test_photo_pipeline.PhotoPipelineBoundaryTests.test_strict_vlm_rejects_missing_image) ... ok
+test_uncertain_anomaly_reflects_without_persisting_l2 (test_photo_pipeline.PhotoPipelineBoundaryTests.test_uncertain_anomaly_reflects_without_persisting_l2) ... ok
+test_uncertain_step_passes_original_image_to_slow_path (test_photo_pipeline.PhotoPipelineBoundaryTests.test_uncertain_step_passes_original_image_to_slow_path) ... ok
+test_uncertain_success_is_not_written_to_cache (test_photo_pipeline.PhotoPipelineBoundaryTests.test_uncertain_success_is_not_written_to_cache) ... ok
+test_requires_explicit_scene_role_and_visible_camera (test_photo_roles.PhotoRolesTests.test_requires_explicit_scene_role_and_visible_camera) ... ok
+test_late_or_cross_episode_receipt_cannot_revive_zone (test_projection_lease.ProjectionLeaseTests.test_late_or_cross_episode_receipt_cannot_revive_zone) ... ok
+test_refresh_preserves_only_unexpired_confirmed_lease (test_projection_lease.ProjectionLeaseTests.test_refresh_preserves_only_unexpired_confirmed_lease) ... ok
+test_reset_and_only_explicit_clear_release (test_projection_lease.ProjectionLeaseTests.test_reset_and_only_explicit_clear_release) ... ok
+test_unconfirmed_and_expired_hold_until_fresh_confirmation (test_projection_lease.ProjectionLeaseTests.test_unconfirmed_and_expired_hold_until_fresh_confirmation) ... ok
+test_final_approach_is_bounded_and_never_hides_unmatched_or_close_hits (test_reprobe_filter.GoalReprobeTests.test_final_approach_is_bounded_and_never_hides_unmatched_or_close_hits) ... ok
+test_goal_alignment_requires_known_wall_and_low_measured_speed (test_reprobe_filter.GoalReprobeTests.test_goal_alignment_requires_known_wall_and_low_measured_speed) ... ok
+test_only_static_alignment_reprobe_is_suppressed (test_reprobe_filter.GoalReprobeTests.test_only_static_alignment_reprobe_is_suppressed) ... ok
+test_rotating_residual_command_requires_low_actual_speed_and_known_distant_wall (test_reprobe_filter.GoalReprobeTests.test_rotating_residual_command_requires_low_actual_speed_and_known_distant_wall) ... ok
+test_static_map_overlap_and_dynamic_return (test_reprobe_filter.GoalReprobeTests.test_static_map_overlap_and_dynamic_return) ... ok
+test_behind_photographer_and_distance (test_social_judge.PhotoJudgeTests.test_behind_photographer_and_distance) ... ok
+test_corridor_judge_requires_correct_side_and_complete_sampled_pass (test_social_judge.PhotoJudgeTests.test_corridor_judge_requires_correct_side_and_complete_sampled_pass) ... ok
+test_interpolated_segment_distance_catches_between_samples (test_social_judge.PhotoJudgeTests.test_interpolated_segment_distance_catches_between_samples) ... ok
+test_photo_line_or_person_proximity_violation (test_social_judge.PhotoJudgeTests.test_photo_line_or_person_proximity_violation) ... ok
+test_subject_side_incomplete_and_gaps_are_not_passes (test_social_judge.PhotoJudgeTests.test_subject_side_incomplete_and_gaps_are_not_passes) ... ok
+test_e2e_01_cold_start_and_cache_hit_speedup (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_01_cold_start_and_cache_hit_speedup) ... ok
+test_e2e_02_topology_change_triggers_safe_miss (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_02_topology_change_triggers_safe_miss) ... ok
+test_e2e_03_doorway_deadlock_reflection_and_evolution (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_03_doorway_deadlock_reflection_and_evolution) ... ok
+test_e2e_04_bad_cache_eviction_on_proxemics_violation (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_04_bad_cache_eviction_on_proxemics_violation) ... ok
+test_e2e_05_intentional_stop_not_misclassified_as_freezing (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_05_intentional_stop_not_misclassified_as_freezing) ... ok
+test_e2e_06_sudden_braking_triggers_anomaly_and_reflection (test_social_nav_e2e.TestSocialNavFrameworkE2E.test_e2e_06_sudden_braking_triggers_anomaly_and_reflection) ... ok
+test_depth_patch_rejects_missing_and_mixed_data (test_social_projection.SocialProjectionTests.test_depth_patch_rejects_missing_and_mixed_data) ... ok
+test_photo_back_clearance_rejects_unknown_map (test_social_projection.SocialProjectionTests.test_photo_back_clearance_rejects_unknown_map) ... ok
+test_photo_line_requires_distinct_explicit_roles (test_social_projection.SocialProjectionTests.test_photo_line_requires_distinct_explicit_roles) ... ok
+test_right_blocks_left_and_left_blocks_right (test_social_projection.SocialProjectionTests.test_right_blocks_left_and_left_blocks_right) ... ok
+test_identity_future_sequence_and_episode (test_stage2.GateTests.test_identity_future_sequence_and_episode) ... ok
+test_pose_translation_and_wrapped_rotation (test_stage2.GateTests.test_pose_translation_and_wrapped_rotation) ... ok
+test_reset_and_time_domains (test_stage2.GateTests.test_reset_and_time_domains) ... ok
+test_static_context_extends_mono_age_but_keeps_pose_limits (test_stage2.GateTests.test_static_context_extends_mono_age_but_keeps_pose_limits) ... ok
+test_uncertainty_preserves_stop_and_clear_interrupt (test_stage2.GateTests.test_uncertainty_preserves_stop_and_clear_interrupt) ... ok
+test_busy_returns_without_waiting_and_identity_is_echoed (test_stage2.ServerTests.test_busy_returns_without_waiting_and_identity_is_echoed) ... ok
+test_health_reports_warming_until_flag_flips (test_stage2.ServerTests.test_health_reports_warming_until_flag_flips) ... ok
+test_read_only_path_sends_gate_warning_and_original_image_to_a2 (test_stage2.ServerTests.test_read_only_path_sends_gate_warning_and_original_image_to_a2) ... ok
+test_missing_ambiguous_or_moved_target (test_static_passage.StaticPassageTests.test_missing_ambiguous_or_moved_target) ... ok
+test_occlusion_requires_confirmed_near_actor_behind_and_clearance (test_static_passage.StaticPassageTests.test_occlusion_requires_confirmed_near_actor_behind_and_clearance) ... ok
+test_photo_disk_extends_behind_both_people (test_static_passage.StaticPassageTests.test_photo_disk_extends_behind_both_people) ... ok
+test_scan_wrap_and_transform (test_static_passage.StaticPassageTests.test_scan_wrap_and_transform) ... ok
+test_demote_stop_without_evidence (test_stop_evidence.StopEvidenceTests.test_demote_stop_without_evidence) ... ok
+test_gesture_without_yolo_conflict (test_stop_evidence.StopEvidenceTests.test_gesture_without_yolo_conflict) ... ok
+test_keep_stop_with_laser_near (test_stop_evidence.StopEvidenceTests.test_keep_stop_with_laser_near) ... ok
+test_non_stop_passthrough (test_stop_evidence.StopEvidenceTests.test_non_stop_passthrough) ... ok
+test_refine_clip_stop_keeps_strong (test_stop_evidence.StopEvidenceTests.test_refine_clip_stop_keeps_strong) ... ok
+test_refine_clip_stop_low_margin (test_stop_evidence.StopEvidenceTests.test_refine_clip_stop_low_margin) ... ok
+test_strong_gesture_keeps_stop (test_stop_evidence.StopEvidenceTests.test_strong_gesture_keeps_stop) ... ok
+test_weak_gesture_margin_demotes (test_stop_evidence.StopEvidenceTests.test_weak_gesture_margin_demotes) ... ok
+test_yolo_alone_demotes_to_slow (test_stop_evidence.StopEvidenceTests.test_yolo_alone_demotes_to_slow) ... ok
+test_gesture_release_uses_lower_cap (test_stop_release.ArbiterReleaseTests.test_gesture_release_uses_lower_cap) ... ok
+test_release_moves_slowly_from_stop (test_stop_release.ArbiterReleaseTests.test_release_moves_slowly_from_stop) ... ok
+test_release_refused_after_abort (test_stop_release.ArbiterReleaseTests.test_release_refused_after_abort) ... ok
+test_safety_still_overrides_release (test_stop_release.ArbiterReleaseTests.test_safety_still_overrides_release) ... ok
+test_candidate_without_adoption_or_judge_remains_candidate (test_stop_release.CandidateLessonTests.test_candidate_without_adoption_or_judge_remains_candidate) ... ok
+test_explicit_candidate_recommendation_is_unambiguous (test_stop_release.CandidateLessonTests.test_explicit_candidate_recommendation_is_unambiguous) ... ok
+test_feedback_promotes_or_rejects_candidate (test_stop_release.CandidateLessonTests.test_feedback_promotes_or_rejects_candidate) ... ok
+test_lesson_scope_filters_before_ranking (test_stop_release.CandidateLessonTests.test_lesson_scope_filters_before_ranking) ... ok
+test_qwen_reports_candidate_use_only_when_l2_exists (test_stop_release.CandidateLessonTests.test_qwen_reports_candidate_use_only_when_l2_exists) ... ok
+test_verified_preferred_over_candidate_and_rejected_hidden (test_stop_release.CandidateLessonTests.test_verified_preferred_over_candidate_and_rejected_hidden) ... ok
+test_release_window_flag_propagates (test_stop_release.ReleaseAttributionTests.test_release_window_flag_propagates) ... ok
+test_anomaly_with_certain_label_allows_l2 (test_stop_release.ReleaseFeedbackTests.test_anomaly_with_certain_label_allows_l2) ... ok
+test_completed_compliant_window_cacheable (test_stop_release.ReleaseFeedbackTests.test_completed_compliant_window_cacheable) ... ok
+test_incomplete_window_not_cacheable (test_stop_release.ReleaseFeedbackTests.test_incomplete_window_not_cacheable) ... ok
+test_missing_physical_evidence_and_override_cannot_change_memory (test_stop_release.ReleaseFeedbackTests.test_missing_physical_evidence_and_override_cannot_change_memory) ... ok
+test_partial_anomaly_allows_eviction_but_not_lesson_creation (test_stop_release.ReleaseFeedbackTests.test_partial_anomaly_allows_eviction_but_not_lesson_creation) ... ok
+test_release_window_anomaly_still_reaches_a4_uncacheable (test_stop_release.ReleaseFeedbackTests.test_release_window_anomaly_still_reaches_a4_uncacheable) ... ok
+test_release_window_skips_cache_backfill (test_stop_release.ReleaseFeedbackTests.test_release_window_skips_cache_backfill) ... ok
+test_unverified_compliance_is_not_cacheable (test_stop_release.ReleaseFeedbackTests.test_unverified_compliance_is_not_cacheable) ... ok
+test_gesture_stop_waits_longer (test_stop_release.StopReleaseMonitorTests.test_gesture_stop_waits_longer) ... ok
+test_no_release_when_pedestrian_moving (test_stop_release.StopReleaseMonitorTests.test_no_release_when_pedestrian_moving) ... ok
+test_no_release_when_too_close (test_stop_release.StopReleaseMonitorTests.test_no_release_when_too_close) ... ok
+test_no_release_while_robot_moving (test_stop_release.StopReleaseMonitorTests.test_no_release_while_robot_moving) ... ok
+test_no_release_without_side_space (test_stop_release.StopReleaseMonitorTests.test_no_release_without_side_space) ... ok
+test_ordinary_stop_kind (test_stop_release.StopReleaseMonitorTests.test_ordinary_stop_kind) ... ok
+test_releases_after_wait_when_static_with_side_space (test_stop_release.StopReleaseMonitorTests.test_releases_after_wait_when_static_with_side_space) ... ok
+test_wait_restarts_when_stop_interrupted (test_stop_release.StopReleaseMonitorTests.test_wait_restarts_when_stop_interrupted) ... ok
+test_only_fresh_matching_observation_renews (test_tracking_guard.TrackingGuardTests.test_only_fresh_matching_observation_renews) ... ok
+test_refresh_never_extends_original_semantic_lifetime (test_tracking_guard.TrackingGuardTests.test_refresh_never_extends_original_semantic_lifetime) ... ok
+test_combo_makes_fewer_calls_than_naive_warmup (test_vlm_policy_benchmark.VlmPolicyBenchmarkTests.test_combo_makes_fewer_calls_than_naive_warmup) ... ok
+test_warmup_improves_first_accept_vs_naive (test_vlm_policy_benchmark.VlmPolicyBenchmarkTests.test_warmup_improves_first_accept_vs_naive) ... ok
+test_busy_retries_only_once_and_does_not_refresh_liveness (test_vlm_request_policy.VlmRequestPolicyTests.test_busy_retries_only_once_and_does_not_refresh_liveness) ... ok
+test_combo_can_reuse_stop_when_enabled (test_vlm_request_policy.VlmRequestPolicyTests.test_combo_can_reuse_stop_when_enabled) ... ok
+test_combo_reuses_fresh_slow_not_stop (test_vlm_request_policy.VlmRequestPolicyTests.test_combo_reuses_fresh_slow_not_stop) ... ok
+test_empty_reprobe_after_interval (test_vlm_request_policy.VlmRequestPolicyTests.test_empty_reprobe_after_interval) ... ok
+test_expired_projection_reprobes_even_after_untrusted_empty (test_vlm_request_policy.VlmRequestPolicyTests.test_expired_projection_reprobes_even_after_untrusted_empty) ... ok
+test_less_respects_min_interval (test_vlm_request_policy.VlmRequestPolicyTests.test_less_respects_min_interval) ... ok
+test_naive_always_launches (test_vlm_request_policy.VlmRequestPolicyTests.test_naive_always_launches) ... ok
+test_preemptive_slow_on_launch_or_persons (test_vlm_request_policy.VlmRequestPolicyTests.test_preemptive_slow_on_launch_or_persons) ... ok
+test_reset_episode_clears_warmup (test_vlm_request_policy.VlmRequestPolicyTests.test_reset_episode_clears_warmup) ... ok
+test_skip_can_be_disabled (test_vlm_request_policy.VlmRequestPolicyTests.test_skip_can_be_disabled) ... ok
+test_strict_social_skips_clip_without_yolo (test_vlm_request_policy.VlmRequestPolicyTests.test_strict_social_skips_clip_without_yolo) ... ok
+test_targeted_launches_when_persons (test_vlm_request_policy.VlmRequestPolicyTests.test_targeted_launches_when_persons) ... ok
+test_targeted_skips_empty_corridor (test_vlm_request_policy.VlmRequestPolicyTests.test_targeted_skips_empty_corridor) ... ok
+test_untrusted_empty_frame_laser_reprobe (test_vlm_request_policy.VlmRequestPolicyTests.test_untrusted_empty_frame_laser_reprobe) ... ok
+test_untrusted_empty_frame_skips_timed_reprobe (test_vlm_request_policy.VlmRequestPolicyTests.test_untrusted_empty_frame_skips_timed_reprobe) ... ok
+
+----------------------------------------------------------------------
+Ran 128 tests in 5.896s
+
+OK
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_002
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ⚠️ 捕获异常 [Freezing_Deadlock]，启动后台异步复盘...
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "狭窄门洞遇迎面行人时靠右减速易死锁，须提前在门外靠右执行STOP完全让行。"
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+  [A4 后台进化] 🗑️ 已从语义缓存淘汰失效条目: CACHE_001
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "该地形通道受限，切勿贴近行人强行绕行，应提前减速并拉大横向距离。"
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ⚠️ 捕获异常 [Sudden_Braking]，启动后台异步复盘...
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "针对[社交活动:十字路口交汇 | 布局:右]执行[Move RIGHT with SLOW_DOWN]触发Sudden_Braking，下次需提前降速礼让。"
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+[adapters] QwenVLClient 已就绪: qwen:text=qwen-plus|vl=qwen3-vl-plus
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] 已从 C:\Users\H\AppData\Local\Temp\tmpk6y97d3f\memory_store.json 恢复记忆 (cache=1, L2=0)
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] SemanticCache 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+  [A4 后台进化] 场景标签不确定，反思结果不写入可检索 L2。
+
+==============================================================================
+▶ uncertain
+------------------------------------------------------------------------------
+  [A1 感知路由] 描述符: 社交活动:行人交谈 | 布局:检测人数1 | 物理拓扑:未知
+  [A1 感知路由] 最高缓存相似度: 1.000 (阈值 0.90) | 耗时: 0.04 ms
+  [🐢 慢通道 MISS] 路由至 A2 (Dynamic RAG + VLM) 进行深度常识推理...
+  [A2 动态RAG]  L1 静态礼仪: None
+  [A2 动态RAG]  L2 动态经验: 无匹配 (尚未沉淀)
+  [A2 VLM决策]  输出: Move STRAIGHT with STOP (v_h=0.00, w_h=0.00) | 总决策耗时: 1.0 ms
+  [A2 推理依据] 
+  [A3 物理监控] ✅ 物理执行平稳零异常
+  [A4 后台进化] 不确定场景不回填语义缓存。
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_002
+  [A4 后台进化] ⚠️ 捕获异常 [Freezing_Deadlock]，启动后台异步复盘...
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "狭窄门洞遇迎面行人时靠右减速易死锁，须提前在门外靠右执行STOP完全让行。"
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ✅ 快通道缓存 [CACHE_001] 再次验真成功，置信度 +1
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ⚠️ 捕获异常 [Proxemics_Violation]，启动后台异步复盘...
+  [A4 后台进化] 🗑️ 已从语义缓存淘汰失效条目: CACHE_001
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "该地形通道受限，切勿贴近行人强行绕行，应提前减速并拉大横向距离。"
+  [A4 后台进化] ✅ 物理执行零异常，已盖章 Verified 回填语义缓存 -> CACHE_001
+  [A4 后台进化] ⚠️ 捕获异常 [Sudden_Braking]，启动后台异步复盘...
+  [A4 后台进化] 🧠 蒸馏新避坑经验写入 L2 动态库 [L2_01]: "针对[社交活动:十字路口交汇 | 布局:右]执行[Move RIGHT with SLOW_DOWN]触发Sudden_Braking，下次需提前降速礼让。"
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP
+[adapters] DualLayerMemory 检索后端: faiss.IndexFlatIP

@@ -1,0 +1,183 @@
+{
+  "a": {
+    "x_mm": 0,
+    "y_mm": 0,
+    "placed_mm": [
+      96,
+      90
+    ],
+    "drawn_mm": [
+      96,
+      90
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "a",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        18,
+        "Longitudinal position (m)",
+        "ok"
+      ]
+    ]
+  },
+  "b": {
+    "x_mm": 96,
+    "y_mm": 0,
+    "placed_mm": [
+      84,
+      26
+    ],
+    "drawn_mm": [
+      84,
+      26
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "b",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        24,
+        "0",
+        "ok"
+      ]
+    ]
+  },
+  "c": {
+    "x_mm": 96,
+    "y_mm": 26,
+    "placed_mm": [
+      84,
+      26
+    ],
+    "drawn_mm": [
+      84,
+      26
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "c",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        25,
+        "0",
+        "ok"
+      ]
+    ]
+  },
+  "d": {
+    "x_mm": 96,
+    "y_mm": 52,
+    "placed_mm": [
+      84,
+      38
+    ],
+    "drawn_mm": [
+      84,
+      38
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        11.0,
+        11.0,
+        1,
+        "d",
+        "ok"
+      ],
+      [
+        9.0,
+        9.0,
+        25,
+        "Elapsed time (s)",
+        "ok"
+      ]
+    ]
+  },
+  "methods": {
+    "x_mm": 0,
+    "y_mm": 91,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        3,
+        "DWA",
+        "ok"
+      ]
+    ]
+  },
+  "actors": {
+    "x_mm": 0,
+    "y_mm": 100,
+    "placed_mm": [
+      180,
+      9
+    ],
+    "drawn_mm": [
+      180,
+      9
+    ],
+    "scale": 1.0,
+    "landed_report": [
+      [
+        9.0,
+        9.0,
+        5,
+        "Photographer",
+        "ok"
+      ]
+    ]
+  },
+  "final": {
+    "mm": [
+      180,
+      111
+    ],
+    "png_px": [
+      4252,
+      2623
+    ],
+    "font_pt": [
+      6.3,
+      9.0,
+      11.0
+    ],
+    "fonts": [
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "vector_paths": 86,
+    "raster_objects": 0
+  }
+}
