@@ -1,0 +1,6 @@
+/workspace/ros1_nav/dynamic_pilot.py:142: RuntimeWarning: invalid value encountered in greater
+  coverage=float((np.isfinite(center) & (center>.8)).mean())
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in greater_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]
+/workspace/ros1_nav/rgbd_projection.py:20: RuntimeWarning: invalid value encountered in less_equal
+  valid = patch[np.isfinite(patch) & (patch >= .1) & (patch <= 5.0)]
